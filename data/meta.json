@@ -1,9 +1,16 @@
 {
   "app": "Paso del Norte // Corridor Compass",
   "edition": "1.1.0",
-  "lastUpdated": "2026-12-10T20:45:00-07:00",
+  "lastUpdated": "2026-12-11T15:35:00-07:00",
   "staleAfterDays": 180,
   "changelog": [
+    {
+      "version": "1.1.1",
+      "date": "2026-12-11",
+      "changes": [
+        "Corrected the Nov 2026 Juárez Abitalia raid cocaine figure from 5.4 kg to 4.94 kg per FGR's Dec 10 statement."
+      ]
+    },
     {
       "version": "1.1.0",
       "date": "2026-12-10",
