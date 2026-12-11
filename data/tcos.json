@@ -1,0 +1,95 @@
+{
+  "tcos": [
+    {
+      "id": "TCO-01",
+      "name": "Juárez Cartel / La Línea (incl. Barrio Azteca, VCFO)",
+      "status": "FTO + SDGT (16 JUL 2026)",
+      "corridor": "Ciudad Juárez – El Paso / Valle de Juárez / Ojinaga",
+      "isRecent": false,
+      "summary": "Primary plaza organization across from El Paso; contests Los Cabrera (Mayos-linked) in the Aldama–Ojinaga–Coyame corridor. Nov 2026 Juárez Abitalia raid seized ~5M MXN, 5.4 kg cocaine, and 4.8 kg meth attributed by Defensa to La Línea; 28 Oct arrest of Rosales plaza boss \"El Señor de la A\".",
+      "aliases": "La Línea, Barrio Azteca, Vicente Carrillo Fuentes Organization (VCFO)",
+      "source": "State Dept (91 FR 43721, 16 Jul 2026); OFAC SDN; Defensa / FGR releases (Oct–Nov 2026)",
+      "added": "2026-12-10",
+      "updated": "2026-12-10",
+      "sourceDate": "2026-11-30"
+    },
+    {
+      "id": "TCO-02",
+      "name": "Cártel de Jalisco Nueva Generación (CJNG)",
+      "status": "FTO + SDGT (20 FEB 2025) · OFAC 09 DEC 2026",
+      "corridor": "Transnational / El Paso Stolen-Vehicle & Precursor Nexus",
+      "isRecent": true,
+      "summary": "Post-El Mencho (killed Feb 2026), DOJ/State identify Juan Carlos Valencia González (\"Pelón\", $25M reward) as successor. On 9 Dec 2026, OFAC (sb0708) designated 34 Mexican individuals and entities tied to Audias Flores Silva (\"El Jardinero\")—including corrupt Jalisco/Nayarit officials, Kovay Gardens timeshare fraud companies, and currency exchange Centro Cambiario Tío Sam—following the 2 Dec capture of \"Tagayas\" and 1 Dec El Paso material-support indictment of Jaleel Adonis Davis.",
+      "aliases": "CJNG, Cuatro Letras [UNVERIFIED], Los Rs, Los Deltas",
+      "source": "U.S. Treasury OFAC sb0708 (9 Dec 2026); DOJ W.D. Tex. 3:26-cr-03033 (1 Dec 2026); State Dept (20 Feb 2025)",
+      "added": "2026-12-10",
+      "updated": "2026-12-10",
+      "sourceDate": "2026-12-09"
+    },
+    {
+      "id": "TCO-03",
+      "name": "Sinaloa Cartel (La Chapiza vs. La Mayiza / Mayito Flaco)",
+      "status": "FTO + SDGT (20 FEB 2025)",
+      "corridor": "Sonora/AZ, Baja California, Chihuahua / Juárez Street Cells",
+      "isRecent": false,
+      "summary": "Primary fentanyl/methamphetamine producer; locked in internal civil war since Sep 2024. Los Mayos (led by Ismael Zambada Sicairos, \"Mayito Flaco\", OFAC-sanctioned 29 Sep 2026) operates in Juárez via Sinaloa-linked street cells (Artistas Asesinos, Mexicles) and in Ojinaga/Valle de Juárez via Los Cabrera. Nov–Dec 2026 captures include \"Chapo Isidro\" (20 Nov), \"Chapo Félix\" (26 Nov), and \"El Doctor\" (28 Nov).",
+      "aliases": "Cártel de Sinaloa, La Chapiza, La Mayiza, Los Cabrera, Los Rusos, Los Rugrats",
+      "source": "State Dept (90 FR 10030, 20 Feb 2025); OFAC sb0636 (29 Sep 2026); SSPC / SEMAR (Nov–Dec 2026)",
+      "added": "2026-12-10",
+      "updated": "2026-12-10",
+      "sourceDate": "2026-12-10"
+    },
+    {
+      "id": "TCO-04",
+      "name": "Cártel del Noreste (CDN) & Gulf Cartel (CDG)",
+      "status": "FTO + SDGT (20 FEB 2025)",
+      "corridor": "Tamaulipas – South Texas (Laredo / McAllen / Brownsville)",
+      "isRecent": false,
+      "summary": "CDN (ex-Los Zetas, armed wing Tropa del Infierno) controls Nuevo Laredo (\"Nectar Lima\"); OFAC sanctioned 4 individuals and 11 entities tied to CDN plaza boss \"El Takia\" on 13 Oct 2026. Gulf Cartel factions (Ciclones, Escorpiones, Metros) control Matamoros–Reynosa; 29 Oct capture of Ciclones #2 \"Axel\" triggered 12 highway blockades.",
+      "aliases": "CDN, Tropa del Infierno, La Última Letra [C3], CDG, Los Ciclones, Escorpiones, Metros",
+      "source": "State Dept (20 Feb 2025); OFAC sb0656 (13 Oct 2026); Defensa / SSPC (Oct–Nov 2026)",
+      "added": "2026-12-10",
+      "updated": "2026-12-10",
+      "sourceDate": "2026-11-30"
+    },
+    {
+      "id": "TCO-05",
+      "name": "La Nueva Familia Michoacana (LNFM)",
+      "status": "FTO + SDGT (20 FEB 2025)",
+      "corridor": "Michoacán / State of Mexico / Del Río–Texas Smuggling Cases",
+      "isRecent": false,
+      "summary": "Led by Hurtado Olascoaga brothers (\"Pez\" and \"Fresa\"). On 20 Nov 2026, W.D. Tex. (Del Río) unsealed a 14-count RICO indictment against 21 LNFM members/associates for drug/firearms/migrant smuggling and material support to an FTO. On 3 Dec 2026, Mexican Operación Enjambre detained four sitting State of Mexico mayors.",
+      "aliases": "LNFM, La Familia Michoacana",
+      "source": "State Dept (20 Feb 2025); USAO W.D. Tex. DR:26-CR-03395 (20 Nov 2026); SSPC (3 Dec 2026)",
+      "added": "2026-12-10",
+      "updated": "2026-12-10",
+      "sourceDate": "2026-12-03"
+    },
+    {
+      "id": "TCO-06",
+      "name": "Tren de Aragua (TdA) & Mara Salvatrucha (MS-13)",
+      "status": "FTO + SDGT (20 FEB 2025)",
+      "corridor": "Border Migrant Screening & U.S. Domestic Gang Alliances",
+      "isRecent": false,
+      "summary": "Relevant on the southern border in screening and U.S. federal prosecutions. On 3 Dec 2026, DOJ (S.D. Ind.) indicted 13 alleged \"Los Mata Fathers\" members in a RICO case alleging alliances with Tren de Aragua. U.S. offers up to $50M in rewards (5 Nov 2026) for three TdA leaders charged in S.D. Tex.",
+      "aliases": "TdA, Anti-Tren (splinter), MS-13, Ranfla Nacional",
+      "source": "State Dept (20 Feb 2025); DOJ OPA (5 Nov & 3 Dec 2026)",
+      "added": "2026-12-10",
+      "updated": "2026-12-10",
+      "sourceDate": "2026-12-03"
+    },
+    {
+      "id": "TCO-07",
+      "name": "Los Lorenzanas, Los Huistas & Los Mendoza (Guatemala Supply Chain)",
+      "status": "FTO (16 NOV 2026) / SDGT (13 NOV 2026)",
+      "corridor": "Guatemala–Chiapas Border Supply Chain Feeding Mexican Cartels",
+      "isRecent": false,
+      "summary": "State designated Los Lorenzanas an FTO/SDGT (91 FR 73631, effective 16 Nov 2026), while OFAC designated Los Huistas and Los Mendoza as SDGTs (13 Nov 2026) for providing logistical and material support to the Sinaloa Cartel and CJNG along Guatemala’s borders with Mexico and Honduras.",
+      "aliases": "Los Lorenzanas, Los Huistas, Los Mendoza",
+      "source": "State Dept & Federal Register 91 FR 73631 (13–16 Nov 2026); OFAC sb0689",
+      "added": "2026-12-10",
+      "updated": "2026-12-10",
+      "sourceDate": "2026-11-16"
+    }
+  ]
+}

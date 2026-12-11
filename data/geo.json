@@ -1,0 +1,60 @@
+{
+  "center": [
+    31.7485,
+    -106.4869
+  ],
+  "zoom": 11,
+  "tfr": {
+    "id": "ZAB 6/9978",
+    "floor": "SFC",
+    "ceiling": "400 FT AGL",
+    "width": "1 NM north of the border",
+    "through": "2027-10-19"
+  },
+  "points": [
+    {
+      "id": "AREA-URBAN",
+      "name": "Urban POE & Binational Metro Belt",
+      "type": "OPEN-SOURCE AREA REFERENCE POINT",
+      "lat": 31.7485,
+      "lng": -106.4514,
+      "cues": "Spanglish [in English], garita, clavo, cocina/ollas/hoyos/cajas, BOTA / PDN / Ysleta",
+      "summary": "High-density binational metro area spanning Paso del Norte, Stanton–Lerdo, BOTA, and Ysleta–Zaragoza POEs inside the FAA 1-NM UAS TFR (ZAB 6/9978). Open-source DOJ/CBP cases document bulk fentanyl powder concealment, southbound stolen-vehicle transfers, and cross-border comms/drone watch.",
+      "added": "2026-12-10",
+      "updated": "2026-12-10"
+    },
+    {
+      "id": "AREA-NM",
+      "name": "New Mexico Border Strip (Santa Teresa – Columbus)",
+      "type": "OPEN-SOURCE AREA REFERENCE POINT",
+      "lat": 31.7839,
+      "lng": -106.6794,
+      "cues": "Anapra, San Jerónimo, mochileros, halcón/ventana, bordo, Santa Teresa",
+      "summary": "Federal borderland strip extending west from the NM/TX line past Santa Teresa POE toward Columbus/Palomas.",
+      "added": "2026-12-10",
+      "updated": "2026-12-10"
+    },
+    {
+      "id": "AREA-VALLE",
+      "name": "Valle de Juárez Rural Stretch (Clint – Tornillo – Fort Hancock)",
+      "type": "OPEN-SOURCE AREA REFERENCE POINT",
+      "lat": 31.535,
+      "lng": -106.225,
+      "cues": "Valle de Juárez, Guadalupe, Práxedis, pájaro/mosca, La Línea vs. Los Cabrera",
+      "summary": "Rural river area east of El Paso toward Tornillo–Guadalupe POE and Fort Hancock. Open-source reporting documents scout networks and 5–15 lb payload drones displacing east onto ranchland.",
+      "added": "2026-12-10",
+      "updated": "2026-12-10"
+    },
+    {
+      "id": "POE-BOTA",
+      "name": "Bridge of the Americas (BOTA) & Ysleta–Zaragoza Commercial Lanes",
+      "type": "PUBLIC POE FACILITIES [OBSERVED]",
+      "lat": 31.6711,
+      "lng": -106.338,
+      "cues": "tractocamión, caja refrigerada, inspección no intrusiva, numerario",
+      "summary": "Primary El Paso commercial cargo crossings where FY26 CBP fentanyl seizures rose +119% by weight with a marked shift from pills to bulk powder.",
+      "added": "2026-12-10",
+      "updated": "2026-12-10"
+    }
+  ]
+}

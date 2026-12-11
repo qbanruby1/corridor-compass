@@ -1,0 +1,211 @@
+{
+  "reporting": [
+    {
+      "id": "REP-01",
+      "category": "JUÁREZ–EL PASO CORRIDOR",
+      "date": "05 DEC 2026",
+      "title": "Juárez Fifth December Homicide in Riberas del Bravo; Witnesses Cite Texas-Plated Truck",
+      "rating": "B2",
+      "confidence": "Moderate",
+      "observed": "On the afternoon of 5 Dec 2026, a man was fatally shot in etapa V of Riberas del Bravo, Ciudad Juárez (the city’s fifth intentional homicide in five days of December). Witnesses told El Diario two men fled in a black truck with Texas plates; police later recovered an abandoned black 2006 Acura MDX containing hoods in colonia El Papalote (AEI Zona Norte processed the vehicle; Texas plates on the recovered MDX were not confirmed). No TCO affiliation was stated.",
+      "judgment": "[INFERRED — Low confidence] The targeted street shooting and abandoned getaway vehicle with hoods fit retail drug or migrant-smuggling disputes previously documented by Chihuahua FGE, though no official cartel tie exists in this case. Texas plate claim remains [UNVERIFIED].",
+      "source": "El Diario de Juárez (5 Dec 2026, two reports)",
+      "watchTerms": [
+        "masculinos",
+        "placas del estado de Texas",
+        "homicidios dolosos",
+        "capuchas (hoods)",
+        "AEI Zona Norte"
+      ],
+      "added": "2026-12-10",
+      "updated": "2026-12-10",
+      "sourceDate": "2026-12-05"
+    },
+    {
+      "id": "REP-02",
+      "category": "JUÁREZ–EL PASO CORRIDOR",
+      "date": "02 OCT – 07 DEC 2026",
+      "title": "FGR Juárez–El Paso Tunnel Investigation (\"El Chivo\") Exposes Kitchen & Container Wiretap Codes",
+      "rating": "B2",
+      "confidence": "Moderate",
+      "observed": "At a federal hearing reported by El Diario against Armando M. L. (\"El Chivo\", named by FGR as leader of a cell linked to La Línea), FEMDO prosecutors played intercepted calls in which callers used \"cocina\" (kitchen) and \"ollas\" (pots) for drug labs, plus \"hoyos\" (holes) and \"cajas\" (boxes) for drugs, migrants, and cross-border tunnels between Ciudad Juárez and El Paso, charging $6,000 USD per migrant.",
+      "judgment": "[INFERRED — Moderate confidence] Juárez–El Paso smuggling cells likely (55–80%) continue using kitchen and container vocabulary (\"cocina\", \"ollas\", \"hoyos\", \"cajas\") on voice lines through early 2027. Note: the court grounded charges in organized crime (3+ persons), not formal cartel membership.",
+      "source": "El Diario de Chihuahua / El Diario de Juárez (2 Oct 2026); Threat & Exposure Brief (7 Dec 2026)",
+      "watchTerms": [
+        "cocina",
+        "ollas",
+        "hoyos",
+        "cajas",
+        "FEMDO",
+        "La Línea [UNVERIFIED link]"
+      ],
+      "added": "2026-12-10",
+      "updated": "2026-12-10",
+      "sourceDate": "2026-12-07"
+    },
+    {
+      "id": "REP-03",
+      "category": "JUÁREZ–EL PASO CORRIDOR",
+      "date": "26–29 NOV 2026",
+      "title": "Juárez Fracc. Abitalia Raid Seizes ~5M Pesos, Cocaine & Meth Attributed to La Línea",
+      "rating": "B2",
+      "confidence": "Moderate",
+      "observed": "On 26 Nov 2026, Mexican Army, Chihuahua FGE, and AEI personnel executed a search in fraccionamiento Abitalia, Ciudad Juárez, detaining Mónica R. A., 46, and seizing ~5.4–5.6 kg of suspected cocaine, 4.8 kg of suspected methamphetamine, 5,009,200 pesos, $3,174 USD, a vehicle, and a property. Defensa stated the detainee belonged to La Línea (Nuevo Cártel de Juárez).",
+      "judgment": "[INFERRED — Moderate confidence] Co-location of multi-kilogram cocaine/methamphetamine stocks with >5 million pesos in cash inside residential Juárez neighborhoods indicates active local plaza treasury and distribution staging across from El Paso.",
+      "source": "El Universal (27 Nov 2026); Norte Digital / Defensa (29 Nov 2026)",
+      "watchTerms": [
+        "cateo",
+        "numerario",
+        "Nuevo Cártel de Juárez",
+        "La Línea",
+        "FGR"
+      ],
+      "added": "2026-12-10",
+      "updated": "2026-12-10",
+      "sourceDate": "2026-11-29"
+    },
+    {
+      "id": "REP-04",
+      "category": "UAS & LOOKOUT SURVEILLANCE",
+      "date": "16 OCT – 10 DEC 2026",
+      "title": "FAA 1-NM Southern Border UAS TFR (ZAB 6/9978) & DHS/CBP Passive RF Baselining",
+      "rating": "B2",
+      "confidence": "High",
+      "observed": "Federal UAS flight restrictions (NOTAM ZAB 6/9978, effective Oct 2026 through 19 Oct 2027) bar unauthorized drone operations from surface to 400 ft AGL within 1 NM north of the border, supporting DHS/CBP passive RF pattern-of-life baselining. El Paso sector leadership ranks TCO drones as the primary persistent threat (5–15 lb payloads), while agents report scouts (\"halcones\") and drones tracking patrols and displacing east toward Clint and Fort Hancock ranchland.",
+      "judgment": "[INFERRED — High confidence] It is almost certain (95–99%) that TCO drones and lookouts will continue watching border personnel and patrol spacing through 7 Mar 2027, shifting crossings toward rural ranchland east of El Paso. Raw DHS/FAA drone tracks remain [NOT YET COLLECTED].",
+      "source": "Border Report (16 & 20 Oct 2026); DHS/CBP Public Reporting (Dec 2026); Threat & Exposure Brief (7 Dec 2026)",
+      "watchTerms": [
+        "pájaro",
+        "mosca",
+        "halcón / ventana",
+        "bordo",
+        "mochila antidrones"
+      ],
+      "added": "2026-12-10",
+      "updated": "2026-12-10",
+      "sourceDate": "2026-12-10"
+    },
+    {
+      "id": "REP-05",
+      "category": "POE SMUGGLING & STASH",
+      "date": "01–05 DEC 2026",
+      "title": "El Paso Indictment of Florida Man for Delivering Stolen Rental Cars to CJNG in Juárez",
+      "rating": "A2",
+      "confidence": "Moderate",
+      "observed": "On 1 Dec 2026, U.S. Attorney Justin R. Simmons (W.D. Tex.) announced a six-count El Paso grand jury indictment (case 3:26-cr-03033) against Jaleel Adonis Davis, 29, of Titusville, FL, for conspiracy and providing material support to a designated FTO (CJNG) and interstate transport of stolen property. Prosecutors allege he rented vehicles under false pretenses in Florida (2022 Corvette, 2026 Jeep Wrangler, 2026 Toyota Tacoma) and delivered them to CJNG co-conspirators in Ciudad Juárez via El Paso in Oct 2026 for ~$30,000; he was arrested walking back through Paso del Norte POE.",
+      "judgment": "[INFERRED — Moderate confidence] Federal prosecutors are increasingly applying FTO material-support statutes (at least eight Texas cases since 2025 designations) against U.S.-based logistics suppliers moving vehicles southbound through El Paso POEs.",
+      "source": "DHS Release (4 Dec 2026); CBS12 (1 Dec 2026); Yahoo News (5 Dec 2026)",
+      "watchTerms": [
+        "apoyo material a una organización terrorista extranjera",
+        "rentados bajo falsas pretensiones",
+        "puesto fronterizo"
+      ],
+      "added": "2026-12-10",
+      "updated": "2026-12-10",
+      "sourceDate": "2026-12-05"
+    },
+    {
+      "id": "REP-06",
+      "category": "POE SMUGGLING & STASH",
+      "date": "23 OCT – 07 DEC 2026",
+      "title": "El Paso Encounters Drop Below 50/Day While POE Fentanyl Seizures Surge +119% (Shift to Powder)",
+      "rating": "A2",
+      "confidence": "High",
+      "observed": "CBP FY2026 reporting shows El Paso Sector apprehensions fell below 20,000 (averaging <50/day, vs. 420,000+ in FY2023; Oct 2026 USBP apprehensions: 1,396). Concurrently, El Paso Field Office fentanyl seizures rose +119% with a notable shift from counterfeit pills to bulk powder concealed in vehicles and commercial cargo at POEs, alongside 26 firearms and 16,000+ rounds stopped southbound (Oct 2025–Mar 2026).",
+      "judgment": "[INFERRED — High confidence] It is almost certain (95–99%) that fentanyl continues moving primarily through El Paso land Ports of Entry rather than between-POE foot corridors. Note: seizure statistics measure enforcement, not total flow.",
+      "source": "CBP National Media Release (23 Oct 2026); KFOX14/CBS4 (23 Oct 2026); KVIA (7 Dec 2026)",
+      "watchTerms": [
+        "clavo",
+        "garita",
+        "M30 / azules",
+        "polvo",
+        "parque (ammunition)"
+      ],
+      "added": "2026-12-10",
+      "updated": "2026-12-10",
+      "sourceDate": "2026-12-07"
+    },
+    {
+      "id": "REP-07",
+      "category": "INSIDER, EXPOSURE & CUSTODY",
+      "date": "09 DEC 2026",
+      "title": "OFAC Sanctions 34 Mexican Targets Tied to CJNG Leader \"El Jardinero\" & Currency Exchanges",
+      "rating": "A1",
+      "confidence": "High",
+      "observed": "On 9 Dec 2026, Treasury’s OFAC (sb0708) designated 34 Mexican individuals and entities under E.O. 14059 and E.O. 13224 linked to senior CJNG figure Audias Flores Silva (\"El Jardinero\"), targeting corrupt Jalisco/Nayarit officials, timeshare fraud firms, and currency exchange Centro Cambiario Tío Sam S.A. de C.V., coordinated with Mexico’s UIF. Follows the 2 Dec capture of CJNG operator \"Tagayas\" in Nayarit.",
+      "judgment": "[INFERRED — Moderate confidence] Currency exchange houses (\"casas de cambio\") and timeshare fraud networks remain key CJNG financial laundering mechanisms; analysts should flag references to Nayarit/Jalisco exchange houses and \"Tagayas\" / \"El Jardinero\" aliases.",
+      "source": "U.S. Department of the Treasury OFAC Press Release sb0708 (9 Dec 2026)",
+      "watchTerms": [
+        "casa de cambio",
+        "fraude de tiempos compartidos",
+        "testaferros",
+        "UIF",
+        "El Jardinero"
+      ],
+      "added": "2026-12-10",
+      "updated": "2026-12-10",
+      "sourceDate": "2026-12-09"
+    },
+    {
+      "id": "REP-08",
+      "category": "INSIDER, EXPOSURE & CUSTODY",
+      "date": "03–07 DEC 2026",
+      "title": "Custody Terminology Alert (\"Expulsión\" vs. Extradition) & Personnel Exposure Watch",
+      "rating": "B2",
+      "confidence": "Moderate",
+      "observed": "On 4 Dec 2026, DEA announced alleged CJNG operator Johan Paniagua was \"expelled\" (\"expulsado\") from Mexico on 3 Dec without a judicial extradition order (one of 92 executive national-security transfers in 2025–2026). Separately, Threat & Exposure tracking notes adjudicated 2025–2026 El Paso corruption/insider smuggling cases, social-media recruitment of U.S. drivers, and a 6 Dec FGR denial of an anonymous X rumor claiming Mexico was probing the \"El Paso FBI\" (rated F6, UNVERIFIED).",
+      "judgment": "[INFERRED — Moderate confidence] A new public corruption or insider-smuggling case in W.D. Tex. or D.N.M. is likely (55–80%) within 90 days based on recurring base rates. Analysts must preserve exact Spanish custody verbs (\"expulsado\" vs. \"extraditado\") in all transcripts.",
+      "source": "Infobae (4–5 Dec 2026); El Financiero (6 Dec 2026); Threat & Exposure Brief (7 Dec 2026)",
+      "watchTerms": [
+        "expulsado",
+        "extraditado",
+        "deportado",
+        "entregado / trasladado",
+        "doxxing / exposición"
+      ],
+      "added": "2026-12-10",
+      "updated": "2026-12-10",
+      "sourceDate": "2026-12-07"
+    }
+  ],
+  "qc": [
+    {
+      "title": "14.1 Transcript Quality Control",
+      "items": [
+        "Every turn has a speaker label (A:/B:) and timestamp.",
+        "All unclear speech marked [UI]; best guesses shown and explicitly marked.",
+        "Names, places, and numbers rendered exactly as heard; spelling variants noted.",
+        "Language switches ([in English] / [in Portuguese]) and non-speech events marked.",
+        "No grammar, profanity, or regional slang cleaned up."
+      ]
+    },
+    {
+      "title": "14.2 Translation Quality Control",
+      "items": [
+        "Same structure, turn order, and speaker labels as the source transcript.",
+        "Register and tone preserved (formal, informal, joking, threatening).",
+        "Code words kept in Spanish/Portuguese quotes with [TN:] literal + suspected meaning + basis.",
+        "No analyst interpretation inserted inside the translated text itself.",
+        "Second-reader peer check completed on key passages when time allows."
+      ]
+    },
+    {
+      "title": "14.3 Gist Quality Control",
+      "items": [
+        "Who, what, where, when, and how much stated in the opening 1–2 lines.",
+        "Imminent threat to life or time-sensitive crossing activity flagged at top.",
+        "Key Spanish/Portuguese terms quoted inline.",
+        "Confidence level and information gaps stated separately."
+      ]
+    },
+    {
+      "title": "14.4 Report & Hand-Off Quality Control",
+      "items": [
+        "U.S. person check completed per DoDM 5240.01 / USSID SP0018; identities masked as required.",
+        "Identity claims supported by 2+ independent identifiers (or explicitly labeled \"claimed\").",
+        "Group names match official State FTO / OFAC SDN legal names and aliases.",
+        "OBSERVED vs. INFERRED tagged; likelihood uses ATP 2-33.4 Fig. C-1 first-row terms with Confidence separate."
+      ]
+    }
+  ]
+}
