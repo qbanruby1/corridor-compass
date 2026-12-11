@@ -1,9 +1,16 @@
 {
   "app": "Paso del Norte // Corridor Compass",
-  "edition": "1.1.0",
-  "lastUpdated": "2026-12-11T15:35:00-07:00",
+  "edition": "1.2.0",
+  "lastUpdated": "2026-12-11T15:40:00-07:00",
   "staleAfterDays": 180,
   "changelog": [
+    {
+      "version": "1.2.0",
+      "date": "2026-12-11",
+      "changes": [
+        "Added Near me mode: on-device location sorts TCOs, code words and reference points by distance and updates as you move."
+      ]
+    },
     {
       "version": "1.1.1",
       "date": "2026-12-11",

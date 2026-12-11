@@ -56,5 +56,29 @@
       "added": "2026-12-10",
       "updated": "2026-12-10"
     }
-  ]
+  ],
+  "nearMe": {
+    "coverageKm": 50,
+    "rerankKm": 1,
+    "minIntervalMs": 5000,
+    "areaRules": [
+      {
+        "area": "AREA-URBAN",
+        "pattern": "Ju[aá]rez|El Paso|Paso del Norte"
+      },
+      {
+        "area": "AREA-VALLE",
+        "pattern": "Valle de Ju[aá]rez|Clint|Tornillo|Fort Hancock|Pr[aá]xedis"
+      },
+      {
+        "area": "AREA-NM",
+        "pattern": "Santa Teresa|Anapra|San Jer[oó]nimo|Columbus|Palomas|New Mexico|D\\.N\\.M\\."
+      },
+      {
+        "area": "POE-BOTA",
+        "pattern": "BOTA|Bridge of the Americas|Ysleta|Zaragoza"
+      }
+    ],
+    "borderWidePattern": "MX/US Border"
+  }
 }
