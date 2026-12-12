@@ -47,14 +47,15 @@
     },
     {
       "id": "POE-BOTA",
-      "name": "Bridge of the Americas (BOTA) & Ysleta–Zaragoza Commercial Lanes",
+      "name": "Bridge of the Americas (BOTA) commercial crossing",
       "type": "PUBLIC POE FACILITIES [OBSERVED]",
-      "lat": 31.6711,
-      "lng": -106.338,
+      "lat": 31.7647,
+      "lng": -106.451,
       "cues": "tractocamión, caja refrigerada, inspección no intrusiva, numerario",
       "summary": "Primary El Paso commercial cargo crossings where FY26 CBP fentanyl seizures rose +119% by weight with a marked shift from pills to bulk powder.",
       "added": "2026-12-10",
-      "updated": "2026-12-10"
+      "updated": "2026-12-11",
+      "coordSource": "Wikidata Q4966455 (P625); moved 11 Dec 2026 from 31.6711, -106.338, which is the Ysleta–Zaragoza bridge"
     }
   ],
   "nearMe": {
@@ -76,9 +77,801 @@
       },
       {
         "area": "POE-BOTA",
-        "pattern": "BOTA|Bridge of the Americas|Ysleta|Zaragoza"
+        "pattern": "BOTA|Bridge of the Americas|C[oó]rdova"
+      },
+      {
+        "area": "PORT-YSZ",
+        "pattern": "Ysleta|Zaragoza"
+      },
+      {
+        "area": "PORT-STL",
+        "pattern": "Stanton|Lerdo"
+      },
+      {
+        "area": "PORT-PDN",
+        "pattern": "Paso del Norte|Santa Fe"
+      },
+      {
+        "area": "PORT-STT",
+        "pattern": "Santa Teresa|San Jer[oó]nimo"
+      },
+      {
+        "area": "PORT-TOR",
+        "pattern": "Tornillo|Marcelino Serna"
       }
     ],
     "borderWidePattern": "MX/US Border"
+  },
+  "ports": [
+    {
+      "id": "PORT-STT",
+      "name": "Santa Teresa – San Jerónimo",
+      "nameEs": "Cruce internacional San Jerónimo – Santa Teresa",
+      "crossingType": "Land port (no bridge): commercial, passenger vehicles, pedestrians",
+      "region": "Santa Teresa, NM / San Jerónimo, Chihuahua (AREA-NM)",
+      "coord": {
+        "lat": 31.7859,
+        "lng": -106.68,
+        "source": "Wikidata (CC0), coordinate statement P625 (Q7419955); Wikipedia \"Santa Teresa Port of Entry\" gives 31.785877, -106.680315",
+        "url": "https://www.wikidata.org/wiki/Q7419955",
+        "rating": "B2",
+        "eisp": "OBSERVED",
+        "note": "Bridge or port point as published by Wikidata; not a surveyed lane position."
+      },
+      "mx": {
+        "officialName": "San Jerónimo (cruce internacional Jerónimo–Santa Teresa); official Mexican designation NOT YET COLLECTED",
+        "authorities": "ANAM customs and INM migration presence NOT YET COLLECTED for this crossing (owner: ANAM / INM)",
+        "hours": "NOT YET COLLECTED (Mexican side)",
+        "lanes": "NOT YET COLLECTED",
+        "tolls": "NOT YET COLLECTED (not listed among Fideicomiso toll bridges in the 28 Nov 2026 tariff report)",
+        "reports": [],
+        "sources": [
+          {
+            "name": "Puente Libre (Mauricio Munguía Loya), \"Incrementan las tarifas en peajes de puentes internacionales\"",
+            "url": "https://puentelibre.mx/local/incrementan-las-tarifas-en-peajes-de-puentes-internacionales-para-2027-fideicomiso-de-puentes-fronterizos-ciudad-juarez-28-noviembre-2026/",
+            "rating": "B2",
+            "date": "2026-11-28"
+          }
+        ]
+      },
+      "us": {
+        "cbpPort": "Santa Teresa (port 2408)",
+        "bwtCode": "240801",
+        "operator": "Federal port of entry (CBP); bridge/owner details NOT YET COLLECTED",
+        "hours": "BWT feed: 6 am–10 pm. City of El Paso page: 6:00 AM–midnight daily, commercial 6:00 AM–8:00 PM Mon–Fri (sources disagree; check BWT live).",
+        "lanes": "BWT max lanes: commercial 3, passenger 4, pedestrian 2. FAST lane for qualified commercial drivers (City of El Paso).",
+        "tolls": "No toll listed in collected sources (NOT YET COLLECTED)",
+        "notes": "CBP: all vehicle exports for the El Paso port are processed at Santa Teresa.",
+        "reports": [],
+        "sources": [
+          {
+            "name": "CBP Border Wait Times feed (bwt.cbp.gov/api/bwtnew)",
+            "url": "https://bwt.cbp.gov/",
+            "rating": "A1",
+            "date": "2026-12-11"
+          },
+          {
+            "name": "City of El Paso, International Bridges Department",
+            "url": "https://www.elpasotexas.gov/international-bridges/",
+            "rating": "A2",
+            "date": "2026-12-11"
+          },
+          {
+            "name": "CBP, El Paso, Texas – 2402 port page",
+            "url": "https://www.cbp.gov/contact/ports/el-paso",
+            "rating": "A1",
+            "date": "2026-12-11"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PORT-PDN",
+      "name": "Paso del Norte (Santa Fe)",
+      "nameEs": "Puente Internacional Paso del Norte (Juárez–Santa Fe)",
+      "crossingType": "Bridge: pedestrians both ways; passenger vehicles northbound; no commercial",
+      "region": "Downtown El Paso / Centro Juárez (AREA-URBAN)",
+      "coord": {
+        "lat": 31.74765,
+        "lng": -106.486978,
+        "source": "Wikidata (CC0), coordinate statement P625 (Q2691052)",
+        "url": "https://www.wikidata.org/wiki/Q2691052",
+        "rating": "B2",
+        "eisp": "OBSERVED",
+        "note": "Bridge or port point as published by Wikidata; not a surveyed lane position."
+      },
+      "mx": {
+        "officialName": "Puente Internacional Paso del Norte; Wikidata Spanish label \"puente Juárez-Santa Fe\"; locally \"Puente Santa Fe (Centro)\" (Netnoticias)",
+        "authorities": "Fideicomiso de Puentes Fronterizos de Chihuahua (toll operator, under SICT concession). Customs: Aduana de Ciudad Juárez (ANAM), bridge-level detail NOT YET COLLECTED",
+        "hours": "NOT YET COLLECTED (Mexican side)",
+        "lanes": "NOT YET COLLECTED",
+        "tolls": "From 30 Nov 2026: car 42 MXN, motorcycle 21, pedestrian 7, bus 76, truck 2–3 axles 78, extra axle (car) 21. Línea Exprés: 7,818 MXN/yr for one bridge, 11,651 for PDN + Lerdo + Zaragoza.",
+        "reports": [
+          {
+            "date": "2026-12-11",
+            "source": "Netnoticias (Dámaris Arellanes), \"Registran espera de más de una hora para cruzar a El Paso\"",
+            "url": "https://netnoticias.mx/juarez/registran-esperas-de-hasta-mas-de-una-hora-para-cruzar-a-el-paso",
+            "rating": "B2",
+            "eisp": "OBSERVED",
+            "es": "En el Puente Santa Fe (Centro), la espera es de 45 minutos en Ready Lane y 55 minutos en los carriles estándar.",
+            "en": "At the Santa Fe Bridge (Downtown), the wait is 45 minutes in Ready Lane and 55 minutes in standard lanes."
+          }
+        ],
+        "sources": [
+          {
+            "name": "Fideicomiso de Puentes Fronterizos de Chihuahua (official site)",
+            "url": "https://puentesfronterizos.gob.mx/",
+            "rating": "A2",
+            "date": "2026-12-11"
+          },
+          {
+            "name": "Puente Libre (Mauricio Munguía Loya), \"Incrementan las tarifas en peajes de puentes internacionales\"",
+            "url": "https://puentelibre.mx/local/incrementan-las-tarifas-en-peajes-de-puentes-internacionales-para-2027-fideicomiso-de-puentes-fronterizos-ciudad-juarez-28-noviembre-2026/",
+            "rating": "B2",
+            "date": "2026-11-28"
+          }
+        ]
+      },
+      "us": {
+        "cbpPort": "El Paso (port 2402), Paso del Norte crossing",
+        "bwtCode": "240202",
+        "operator": "City of El Paso International Bridges Department (U.S. side owned by the City)",
+        "hours": "24 hours, 7 days (CBP, City of El Paso)",
+        "lanes": "Pedestrians north and south; passenger vehicles northbound; Ready Lanes for RFID documents (City of El Paso).",
+        "tolls": "City of El Paso toll applies; amounts NOT YET COLLECTED",
+        "reports": [
+          {
+            "date": "2026-11-05",
+            "source": "El Diario de Juárez (Hérika Martínez Prado), \"Alertan por demoras en el Paso del Norte\"",
+            "url": "https://diario.mx/juarez/2026/nov/05/alertan-por-demoras-en-el-paso-del-norte-1147180.html",
+            "rating": "B2",
+            "eisp": "OBSERVED",
+            "es": "…la Oficina de Aduanas y Protección Fronteriza (CBP…) alertó de posibles retrasos en los tiempos de cruce hacia El Paso… las obras culminarán hasta el primer trimestre de 2027.",
+            "en": "CBP warned of delays crossing into El Paso while advanced scanning technology is installed at Paso del Norte; officials said work runs through the first quarter of 2027, with lane closures through the holiday season."
+          }
+        ],
+        "sources": [
+          {
+            "name": "City of El Paso, International Bridges Department",
+            "url": "https://www.elpasotexas.gov/international-bridges/",
+            "rating": "A2",
+            "date": "2026-12-11"
+          },
+          {
+            "name": "CBP, El Paso, Texas – 2402 port page",
+            "url": "https://www.cbp.gov/contact/ports/el-paso",
+            "rating": "A1",
+            "date": "2026-12-11"
+          },
+          {
+            "name": "CBP Border Wait Times feed (bwt.cbp.gov/api/bwtnew)",
+            "url": "https://bwt.cbp.gov/",
+            "rating": "A1",
+            "date": "2026-12-11"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PORT-STL",
+      "name": "Stanton – Lerdo",
+      "nameEs": "Puente Internacional Lerdo – Stanton",
+      "crossingType": "Bridge: southbound passenger vehicles; northbound SENTRI/DCL only",
+      "region": "Downtown El Paso / Centro Juárez (AREA-URBAN)",
+      "coord": {
+        "lat": 31.748072,
+        "lng": -106.482717,
+        "source": "Wikidata (CC0), coordinate statement P625 (Q2114896)",
+        "url": "https://www.wikidata.org/wiki/Q2114896",
+        "rating": "B2",
+        "eisp": "OBSERVED",
+        "note": "Bridge or port point as published by Wikidata; not a surveyed lane position."
+      },
+      "mx": {
+        "officialName": "Puente Lerdo (name as used by the Fideicomiso live-camera list)",
+        "authorities": "Fideicomiso de Puentes Fronterizos de Chihuahua (Línea Exprés program covers Lerdo)",
+        "hours": "NOT YET COLLECTED (Mexican side)",
+        "lanes": "NOT YET COLLECTED",
+        "tolls": "Línea Exprés: 7,818 MXN/yr for one bridge, 11,651 for PDN + Lerdo + Zaragoza (from 30 Nov 2026). Per-crossing car toll NOT YET COLLECTED.",
+        "reports": [],
+        "sources": [
+          {
+            "name": "Fideicomiso de Puentes Fronterizos de Chihuahua (official site)",
+            "url": "https://puentesfronterizos.gob.mx/",
+            "rating": "A2",
+            "date": "2026-12-11"
+          },
+          {
+            "name": "Puente Libre (Mauricio Munguía Loya), \"Incrementan las tarifas en peajes de puentes internacionales\"",
+            "url": "https://puentelibre.mx/local/incrementan-las-tarifas-en-peajes-de-puentes-internacionales-para-2027-fideicomiso-de-puentes-fronterizos-ciudad-juarez-28-noviembre-2026/",
+            "rating": "B2",
+            "date": "2026-11-28"
+          }
+        ]
+      },
+      "us": {
+        "cbpPort": "El Paso (port 2402), Stanton Dedicated Commuter Lanes",
+        "bwtCode": "240204",
+        "operator": "City of El Paso International Bridges Department",
+        "hours": "DCL: 6:00 AM–midnight Mon–Fri, 8:00 AM–midnight Sat–Sun (CBP). BWT feed: 6 am–midnight.",
+        "lanes": "Three southbound passenger lanes and one northbound SENTRI (DCL) lane (City of El Paso).",
+        "tolls": "City of El Paso toll applies; amounts NOT YET COLLECTED",
+        "reports": [],
+        "sources": [
+          {
+            "name": "City of El Paso, International Bridges Department",
+            "url": "https://www.elpasotexas.gov/international-bridges/",
+            "rating": "A2",
+            "date": "2026-12-11"
+          },
+          {
+            "name": "CBP, El Paso, Texas – 2402 port page",
+            "url": "https://www.cbp.gov/contact/ports/el-paso",
+            "rating": "A1",
+            "date": "2026-12-11"
+          },
+          {
+            "name": "CBP Border Wait Times feed (bwt.cbp.gov/api/bwtnew)",
+            "url": "https://bwt.cbp.gov/",
+            "rating": "A1",
+            "date": "2026-12-11"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PORT-BOTA",
+      "name": "Bridge of the Americas (Córdova–Américas)",
+      "nameEs": "Puente Internacional Córdova – Las Américas",
+      "crossingType": "Bridge: passenger vehicles, pedestrians, commercial cargo, rail operations nearby",
+      "region": "Central El Paso / Juárez (AREA-URBAN, BOTA)",
+      "coord": {
+        "lat": 31.7647,
+        "lng": -106.451,
+        "source": "Wikidata (CC0), coordinate statement P625 (Q4966455); Wikipedia gives 31.76466944, -106.45135556",
+        "url": "https://www.wikidata.org/wiki/Q4966455",
+        "rating": "B2",
+        "eisp": "OBSERVED",
+        "note": "Bridge or port point as published by Wikidata; not a surveyed lane position."
+      },
+      "mx": {
+        "officialName": "Puente Internacional Córdova – Las Américas (Wikidata Spanish label); locally \"Puente Américas (Libre)\" (Netnoticias)",
+        "authorities": "Fideicomiso live camera covers \"Córdoba-Américas\"; Mexican operator and toll status NOT YET COLLECTED (local name \"Libre\" suggests no toll; not confirmed)",
+        "hours": "NOT YET COLLECTED (Mexican side)",
+        "lanes": "NOT YET COLLECTED",
+        "tolls": "NOT YET COLLECTED",
+        "reports": [
+          {
+            "date": "2026-12-11",
+            "source": "Netnoticias (Dámaris Arellanes), \"Registran espera de más de una hora para cruzar a El Paso\"",
+            "url": "https://netnoticias.mx/juarez/registran-esperas-de-hasta-mas-de-una-hora-para-cruzar-a-el-paso",
+            "rating": "B2",
+            "eisp": "OBSERVED",
+            "es": "En el Puente Américas (Libre), los automovilistas enfrentan tiempos de hasta 90 minutos en Ready Lane y 60 minutos en los carriles estándar, mientras que el cruce peatonal registra apenas cinco minutos de espera.",
+            "en": "At the Americas Bridge (Free), drivers face up to 90 minutes in Ready Lane and 60 minutes in standard lanes, while pedestrians wait only five minutes."
+          }
+        ],
+        "sources": [
+          {
+            "name": "Fideicomiso de Puentes Fronterizos de Chihuahua (official site)",
+            "url": "https://puentesfronterizos.gob.mx/",
+            "rating": "A2",
+            "date": "2026-12-11"
+          }
+        ]
+      },
+      "us": {
+        "cbpPort": "El Paso (port 2402), Bridge of the Americas",
+        "bwtCode": "240201",
+        "operator": "Federal port of entry (CBP port 2402 headquarters address: 3600 E. Paisano); not a City of El Paso toll bridge (City lists it under \"Other Area Ports of Entry\")",
+        "hours": "Passenger and pedestrian: 24 hours, 7 days. Commercial: CBP page 6:00 AM–2:00 PM Mon–Fri; City page 6:00 AM–6:00 PM Mon–Fri and 6:00 AM–2:00 PM Sat; BWT notice (11 Dec 2026) Mon–Fri 6 am–4 pm, Sat–Sun closed. Sources disagree; BWT notice is the most recent.",
+        "lanes": "BWT max lanes: commercial 3 (RFID), passenger 14, pedestrian 4.",
+        "tolls": "No toll listed in collected sources (NOT YET COLLECTED)",
+        "reports": [
+          {
+            "date": "2026-10-23",
+            "source": "CBP release, \"CBP highlights end-of-year border security successes in El Paso\"",
+            "url": "https://www.cbp.gov/newsroom/national-media-release/cbp-highlights-end-year-border-security-successes-el-paso",
+            "rating": "A1",
+            "eisp": "OBSERVED",
+            "es": "",
+            "en": "CBP held its end-of-fiscal-year press conference at the Bridge of the Americas port; the El Paso Field Office reported seizing two to three times more narcotics in some categories than the prior year and conducting southbound inspections for currency, firearms and ammunition."
+          }
+        ],
+        "sources": [
+          {
+            "name": "CBP, El Paso, Texas – 2402 port page",
+            "url": "https://www.cbp.gov/contact/ports/el-paso",
+            "rating": "A1",
+            "date": "2026-12-11"
+          },
+          {
+            "name": "City of El Paso, International Bridges Department",
+            "url": "https://www.elpasotexas.gov/international-bridges/",
+            "rating": "A2",
+            "date": "2026-12-11"
+          },
+          {
+            "name": "CBP Border Wait Times feed (bwt.cbp.gov/api/bwtnew)",
+            "url": "https://bwt.cbp.gov/",
+            "rating": "A1",
+            "date": "2026-12-11"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PORT-YSZ",
+      "name": "Ysleta – Zaragoza",
+      "nameEs": "Puente Internacional Zaragoza – Ysleta",
+      "crossingType": "Bridge: passenger vehicles, pedestrians, commercial cargo (FAST)",
+      "region": "Ysleta, El Paso / Zaragoza, Juárez (AREA-URBAN, Ysleta, Zaragoza)",
+      "coord": {
+        "lat": 31.6705,
+        "lng": -106.338,
+        "source": "Wikidata (CC0), coordinate statement P625 (Q8059787); Wikipedia gives 31.6711, -106.338; OSM way 43999711 \"Puente Internacional Zaragoza Waterfill\" 31.67118, -106.33830 (Nominatim)",
+        "url": "https://www.wikidata.org/wiki/Q8059787",
+        "rating": "B2",
+        "eisp": "OBSERVED",
+        "note": "Bridge or port point as published by Wikidata; not a surveyed lane position."
+      },
+      "mx": {
+        "officialName": "Puente Internacional Zaragoza (Fideicomiso; OSM name \"Puente Internacional Zaragoza Waterfill\")",
+        "authorities": "Fideicomiso de Puentes Fronterizos de Chihuahua (offices at Puente Zaragoza, Calle Río Usumacinta #102, Col. Waterfill Río Bravo)",
+        "hours": "NOT YET COLLECTED (Mexican side)",
+        "lanes": "NOT YET COLLECTED",
+        "tolls": "From 30 Nov 2026: car 42 MXN, motorcycle 21, pedestrian 10, bus 138; trucks 141 (2–3 axles), 298 (4–5), 474 (6–9); extra axle 69 cargo / 26 car. Línea Exprés valid here.",
+        "reports": [
+          {
+            "date": "2026-12-11",
+            "source": "Netnoticias (Dámaris Arellanes), \"Registran espera de más de una hora para cruzar a El Paso\"",
+            "url": "https://netnoticias.mx/juarez/registran-esperas-de-hasta-mas-de-una-hora-para-cruzar-a-el-paso",
+            "rating": "B2",
+            "eisp": "OBSERVED",
+            "es": "El Puente Zaragoza (Ysleta) registra una demora para cruzar en vehículo, de una hora en los carriles Ready Lane.",
+            "en": "The Zaragoza (Ysleta) Bridge shows a one-hour vehicle delay in Ready Lanes."
+          }
+        ],
+        "sources": [
+          {
+            "name": "Fideicomiso de Puentes Fronterizos de Chihuahua (official site)",
+            "url": "https://puentesfronterizos.gob.mx/",
+            "rating": "A2",
+            "date": "2026-12-11"
+          },
+          {
+            "name": "Puente Libre (Mauricio Munguía Loya), \"Incrementan las tarifas en peajes de puentes internacionales\"",
+            "url": "https://puentelibre.mx/local/incrementan-las-tarifas-en-peajes-de-puentes-internacionales-para-2027-fideicomiso-de-puentes-fronterizos-ciudad-juarez-28-noviembre-2026/",
+            "rating": "B2",
+            "date": "2026-11-28"
+          }
+        ]
+      },
+      "us": {
+        "cbpPort": "Ysleta crossing (BWT lists it under El Paso)",
+        "bwtCode": "240203",
+        "operator": "City of El Paso International Bridges Department",
+        "hours": "24 hours, 7 days (City of El Paso; BWT)",
+        "lanes": "SENTRI and FAST lanes northbound; E-Fast Pass lane southbound by car (City of El Paso). BWT max commercial lanes 8 (RFID).",
+        "tolls": "City of El Paso toll applies; amounts NOT YET COLLECTED",
+        "reports": [],
+        "sources": [
+          {
+            "name": "City of El Paso, International Bridges Department",
+            "url": "https://www.elpasotexas.gov/international-bridges/",
+            "rating": "A2",
+            "date": "2026-12-11"
+          },
+          {
+            "name": "CBP Border Wait Times feed (bwt.cbp.gov/api/bwtnew)",
+            "url": "https://bwt.cbp.gov/",
+            "rating": "A1",
+            "date": "2026-12-11"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PORT-TOR",
+      "name": "Tornillo – Guadalupe (Marcelino Serna)",
+      "nameEs": "Puente Internacional Guadalupe – Tornillo",
+      "crossingType": "Bridge: commercial, passenger vehicles, pedestrians (replaced the Fabens–Caseta bridge)",
+      "region": "Tornillo, TX / Guadalupe D.B., Chihuahua (AREA-VALLE)",
+      "coord": {
+        "lat": 31.432861,
+        "lng": -106.147917,
+        "source": "Wikidata (CC0), coordinate statement P625 (Q85810216)",
+        "url": "https://www.wikidata.org/wiki/Q85810216",
+        "rating": "B2",
+        "eisp": "OBSERVED",
+        "note": "Bridge or port point as published by Wikidata; not a surveyed lane position."
+      },
+      "mx": {
+        "officialName": "Puente Internacional Guadalupe (Fideicomiso camera and tariff lists)",
+        "authorities": "Fideicomiso de Puentes Fronterizos de Chihuahua",
+        "hours": "NOT YET COLLECTED (Mexican side)",
+        "lanes": "NOT YET COLLECTED",
+        "tolls": "From 30 Nov 2026: car 42 MXN, motorcycle 21, pedestrian 10, bus 138; trucks 70 (2–3 axles), 149 (4–5), 237 (6–9); extra axle 34 cargo / 26 car.",
+        "reports": [],
+        "sources": [
+          {
+            "name": "Fideicomiso de Puentes Fronterizos de Chihuahua (official site)",
+            "url": "https://puentesfronterizos.gob.mx/",
+            "rating": "A2",
+            "date": "2026-12-11"
+          },
+          {
+            "name": "Puente Libre (Mauricio Munguía Loya), \"Incrementan las tarifas en peajes de puentes internacionales\"",
+            "url": "https://puentelibre.mx/local/incrementan-las-tarifas-en-peajes-de-puentes-internacionales-para-2027-fideicomiso-de-puentes-fronterizos-ciudad-juarez-28-noviembre-2026/",
+            "rating": "B2",
+            "date": "2026-11-28"
+          }
+        ]
+      },
+      "us": {
+        "cbpPort": "Marcelino Serna port, Tornillo crossing",
+        "bwtCode": "240401",
+        "operator": "U.S.-side owner/operator NOT YET COLLECTED",
+        "hours": "BWT feed: 6 am–10 pm",
+        "lanes": "Commercial, passenger and pedestrian (City of El Paso).",
+        "tolls": "NOT YET COLLECTED",
+        "reports": [],
+        "sources": [
+          {
+            "name": "CBP Border Wait Times feed (bwt.cbp.gov/api/bwtnew)",
+            "url": "https://bwt.cbp.gov/",
+            "rating": "A1",
+            "date": "2026-12-11"
+          },
+          {
+            "name": "City of El Paso, International Bridges Department",
+            "url": "https://www.elpasotexas.gov/international-bridges/",
+            "rating": "A2",
+            "date": "2026-12-11"
+          }
+        ]
+      }
+    }
+  ],
+  "portNotes": [
+    {
+      "title": "No port of entry at Anapra / Cristo Rey",
+      "text": "Neither the CBP wait-times feed nor the City of El Paso list shows a crossing at Anapra or Cristo Rey (checked 11 Dec 2026). Crossings reported there are between ports, not at a port.",
+      "eisp": "OBSERVED",
+      "rating": "A1",
+      "source": "CBP BWT feed; City of El Paso",
+      "url": "https://bwt.cbp.gov/"
+    },
+    {
+      "title": "Aduana de Ciudad Juárez: 205 vapes seized (26 Nov 2026)",
+      "es": "En el Puente Internacional Reforma, personal de aduanas detectó un vehículo procedente de El Paso, Texas, que fue canalizado a una bahía de revisión.",
+      "en": "At the Reforma International Bridge, customs staff flagged a vehicle coming from El Paso, Texas, and sent it to an inspection bay.",
+      "text": "Official ANAM statement: ANAM with the Guardia Nacional and SSPC. Which bridge \"Puente Internacional Reforma\" refers to is NOT YET COLLECTED, so this item is not attached to a single crossing.",
+      "eisp": "OBSERVED",
+      "rating": "B2",
+      "date": "2026-11-26",
+      "source": "Netnoticias (Redacción), \"Aseguran 205 vapeadores en Aduana de Ciudad Juárez\"",
+      "url": "https://netnoticias.mx/juarez/aseguran-205-vapeadores-en-aduana-de-ciudad-juarez"
+    }
+  ],
+  "bwtSnapshot": {
+    "asOf": "2026-12-11T22:48:03-07:00",
+    "feedDate": "12/12/2026",
+    "feedTime": "00:48:02",
+    "source": "https://bwt.cbp.gov/api/bwtnew",
+    "ports": {
+      "240201": {
+        "crossing": "Bridge of the Americas (BOTA)",
+        "portName": "El Paso",
+        "hours": "24 hrs/day",
+        "status": "Open",
+        "notice": "BOTA Passenger/Ready Lanes is open west side of port; Passenger Hrs 24 hours/7days, BOTA CARGO Mon-FRI 6 am to 4 pm. SAT/SUN CLOSED. Tune into AM 1610 for info.",
+        "pvMax": "14",
+        "pvStd": {
+          "operational_status": "delay",
+          "delay_minutes": "45",
+          "lanes_open": "3",
+          "update_time": "At 11:00 pm MST"
+        },
+        "pvReady": {
+          "operational_status": "delay",
+          "delay_minutes": "43",
+          "lanes_open": "6",
+          "update_time": "At 11:00 pm MST"
+        },
+        "pvSentri": {
+          "operational_status": "N/A",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "pedMax": "4",
+        "pedStd": {
+          "operational_status": "no delay",
+          "delay_minutes": "2",
+          "lanes_open": "2",
+          "update_time": "At 11:00 pm MST"
+        },
+        "pedReady": {
+          "operational_status": "Lanes Closed",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "cvMax": "3",
+        "cvStd": {
+          "operational_status": "Lanes Closed",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "cvFast": {
+          "operational_status": "Lanes Closed",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        }
+      },
+      "240202": {
+        "crossing": "Paso Del Norte (PDN)",
+        "portName": "El Paso",
+        "hours": "24 hrs/day",
+        "status": "Open",
+        "notice": "Ready Lanes are open at PDN.  See www.getyouhome.gov for more information. Tune in to AM 1620 for border crossing information.",
+        "pvMax": "12",
+        "pvStd": {
+          "operational_status": "delay",
+          "delay_minutes": "45",
+          "lanes_open": "2",
+          "update_time": "At 10:00 pm MST"
+        },
+        "pvReady": {
+          "operational_status": "delay",
+          "delay_minutes": "30",
+          "lanes_open": "3",
+          "update_time": "At 10:00 pm MST"
+        },
+        "pvSentri": {
+          "operational_status": "no delay",
+          "delay_minutes": "3",
+          "lanes_open": "1",
+          "update_time": "At 10:00 pm MST"
+        },
+        "pedMax": "14",
+        "pedStd": {
+          "operational_status": "no delay",
+          "delay_minutes": "1",
+          "lanes_open": "1",
+          "update_time": "At 10:00 pm MST"
+        },
+        "pedReady": {
+          "operational_status": "no delay",
+          "delay_minutes": "1",
+          "lanes_open": "1",
+          "update_time": "At 10:00 pm MST"
+        },
+        "cvMax": "N/A",
+        "cvStd": {
+          "operational_status": "N/A",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "cvFast": {
+          "operational_status": "N/A",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        }
+      },
+      "240204": {
+        "crossing": "Stanton DCL",
+        "portName": "El Paso",
+        "hours": "6 am-Midnight",
+        "status": "Open",
+        "notice": "Be prepared for construction that may cause some delays in the southbound lanes of the Stanton bridge; early January - February.  Tune in to AM 1620 for border crossing information.",
+        "pvMax": "3",
+        "pvStd": {
+          "operational_status": "Lanes Closed",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "pvReady": {
+          "operational_status": "N/A",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "pvSentri": {
+          "operational_status": "no delay",
+          "delay_minutes": "1",
+          "lanes_open": "3",
+          "update_time": "At 10:00 pm MST"
+        },
+        "pedMax": "N/A",
+        "pedStd": {
+          "operational_status": "N/A",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "pedReady": {
+          "operational_status": "N/A",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "cvMax": "N/A",
+        "cvStd": {
+          "operational_status": "N/A",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "cvFast": {
+          "operational_status": "N/A",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        }
+      },
+      "240203": {
+        "crossing": "Ysleta",
+        "portName": "El Paso",
+        "hours": "24 hrs/day",
+        "status": "Open",
+        "notice": "YSL Passenger/Ready Lanes is open west side of port; Passenger Hrs. 24 hours / 7 days, YSL CARGO Mon-FRI 6 am to Midnight. SAT 6 am to 2 pm. Tune into AM 1610 for info.",
+        "pvMax": "13",
+        "pvStd": {
+          "operational_status": "Lanes Closed",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "pvReady": {
+          "operational_status": "delay",
+          "delay_minutes": "65",
+          "lanes_open": "2",
+          "update_time": "At 10:00 pm MST"
+        },
+        "pvSentri": {
+          "operational_status": "no delay",
+          "delay_minutes": "5",
+          "lanes_open": "1",
+          "update_time": "At 10:00 pm MST"
+        },
+        "pedMax": "4",
+        "pedStd": {
+          "operational_status": "no delay",
+          "delay_minutes": "1",
+          "lanes_open": "2",
+          "update_time": "At 10:00 pm MST"
+        },
+        "pedReady": {
+          "operational_status": "N/A",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "cvMax": "8",
+        "cvStd": {
+          "operational_status": "delay",
+          "delay_minutes": "55",
+          "lanes_open": "3",
+          "update_time": "At 10:00 pm MST"
+        },
+        "cvFast": {
+          "operational_status": "delay",
+          "delay_minutes": "25",
+          "lanes_open": "2",
+          "update_time": "At 10:00 pm MST"
+        }
+      },
+      "240401": {
+        "crossing": "Tornillo",
+        "portName": "Marcelino Serna",
+        "hours": "6 am-10 pm",
+        "status": "Open",
+        "notice": "CARGO Monday-Friday 8 am to 4 pm. Saturday/Sunday Closed.",
+        "pvMax": "4",
+        "pvStd": {
+          "operational_status": "no delay",
+          "delay_minutes": "5",
+          "lanes_open": "2",
+          "update_time": "At 9:00 pm MST"
+        },
+        "pvReady": {
+          "operational_status": "Lanes Closed",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "pvSentri": {
+          "operational_status": "Lanes Closed",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "pedMax": "2",
+        "pedStd": {
+          "operational_status": "no delay",
+          "delay_minutes": "0",
+          "lanes_open": "2",
+          "update_time": "At 9:00 pm MST"
+        },
+        "pedReady": {
+          "operational_status": "Lanes Closed",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "cvMax": "2",
+        "cvStd": {
+          "operational_status": "Lanes Closed",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "cvFast": {
+          "operational_status": "Lanes Closed",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        }
+      },
+      "240801": {
+        "crossing": "Santa Teresa Port of Entry",
+        "portName": "Santa Teresa",
+        "hours": "6 am-10 pm",
+        "status": "Open",
+        "notice": "",
+        "pvMax": "4",
+        "pvStd": {
+          "operational_status": "delay",
+          "delay_minutes": "35",
+          "lanes_open": "1",
+          "update_time": "At 9:00 pm MST"
+        },
+        "pvReady": {
+          "operational_status": "delay",
+          "delay_minutes": "30",
+          "lanes_open": "1",
+          "update_time": "At 9:00 pm MST"
+        },
+        "pvSentri": {
+          "operational_status": "N/A",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "pedMax": "2",
+        "pedStd": {
+          "operational_status": "no delay",
+          "delay_minutes": "0",
+          "lanes_open": "1",
+          "update_time": "At 9:00 pm MST"
+        },
+        "pedReady": {
+          "operational_status": "N/A",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "cvMax": "3",
+        "cvStd": {
+          "operational_status": "delay",
+          "delay_minutes": "25",
+          "lanes_open": "1",
+          "update_time": "At 9:00 pm MST"
+        },
+        "cvFast": {
+          "operational_status": "delay",
+          "delay_minutes": "20",
+          "lanes_open": "1",
+          "update_time": "At 9:00 pm MST"
+        }
+      }
+    }
   }
 }

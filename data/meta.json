@@ -1,9 +1,18 @@
 {
   "app": "Paso del Norte // Corridor Compass",
-  "edition": "1.3.0",
-  "lastUpdated": "2026-12-11T22:50:00-07:00",
+  "edition": "1.3.1",
+  "lastUpdated": "2026-12-11T23:30:00-07:00",
   "staleAfterDays": 180,
   "changelog": [
+    {
+      "version": "1.3.1",
+      "date": "2026-12-11",
+      "changes": [
+        "Ports of entry: all six El Paso–Juárez / Santa Teresa crossings (Santa Teresa, Paso del Norte, Stanton–Lerdo, Bridge of the Americas, Ysleta–Zaragoza, Tornillo) with a Mexican-side panel and a U.S.-side panel, cited coordinates, hours, lanes and tolls.",
+        "Wait times from the CBP Border Wait Times feed with an \"as of\" time; falls back to the cached snapshot if the live feed cannot be reached.",
+        "Fixed the Bridge of the Americas pin, which had been placed on the Ysleta–Zaragoza bridge."
+      ]
+    },
     {
       "version": "1.3.0",
       "date": "2026-12-11",
