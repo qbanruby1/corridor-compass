@@ -286,6 +286,16 @@
         "guide",
         "coyote",
         "trafficker of migrants"
+      ],
+      "sourceUrls": [
+        {
+          "label": "El Diario de Juárez, 21 Nov 2026",
+          "url": "https://diario.mx/juarez/2026/nov/21/guian-coyotes-a-migrantes-a-traves-de-un-celular-1149776.html"
+        },
+        {
+          "label": "El Diario de Juárez, 29 Dec 2025",
+          "url": "https://diario.mx/juarez/2025/dec/29/no-cesa-creatividad-de-coyotes-para-estafas-1099596.html"
+        }
       ]
     },
     {
@@ -864,6 +874,12 @@
         "search warrant",
         "raid",
         "raids"
+      ],
+      "sourceUrls": [
+        {
+          "label": "Calibre 800, 23 Oct 2026",
+          "url": "https://www.calibre800.com/2026/10/23/cateo-en-casa-de-la-col-anapra-deja-dos-detenidos/"
+        }
       ]
     },
     {
@@ -1538,6 +1554,12 @@
         "leak",
         "leaked operation",
         "warning of raid"
+      ],
+      "sourceUrls": [
+        {
+          "label": "El Diario / Agencia Reforma, 11 Nov 2026",
+          "url": "https://diario.mx/nacional/2026/nov/11/revelan-desde-eu-red-de-narco-pitazos-1148157.html"
+        }
       ]
     },
     {
@@ -1627,6 +1649,12 @@
         "breach",
         "opening in fence",
         "hole in fence"
+      ],
+      "sourceUrls": [
+        {
+          "label": "El Diario de Juárez, 8 Aug 2026",
+          "url": "https://diario.mx/juarez/2026/aug/08/cruzaban-a-migrantes-en-menos-de-un-minuto-1132219.html"
+        }
       ]
     },
     {
@@ -1656,6 +1684,16 @@
         "river levee",
         "staging area",
         "river edge"
+      ],
+      "sourceUrls": [
+        {
+          "label": "El Diario de Juárez, 15 Apr 2026",
+          "url": "https://diario.mx/juarez/2026/apr/15/coyotes-operan-a-plena-luz-del-dia-y-en-horas-pico-1114115.html"
+        },
+        {
+          "label": "El Diario de Juárez, 17 Jan 2026",
+          "url": "https://diario.mx/juarez/2026/jan/17/disfrazan-a-migrantes-para-cruzarlos-de-manera-ilegal-1102010.html"
+        }
       ]
     },
     {
@@ -1686,6 +1724,12 @@
         "transporter",
         "getaway driver",
         "load driver"
+      ],
+      "sourceUrls": [
+        {
+          "label": "El Diario de Juárez, 15 Apr 2026",
+          "url": "https://diario.mx/juarez/2026/apr/15/coyotes-operan-a-plena-luz-del-dia-y-en-horas-pico-1114115.html"
+        }
       ]
     },
     {
@@ -1715,6 +1759,12 @@
         "hideout",
         "safehouse",
         "migrant house"
+      ],
+      "sourceUrls": [
+        {
+          "label": "El Diario de Juárez, 21 Nov 2026",
+          "url": "https://diario.mx/juarez/2026/nov/21/guian-coyotes-a-migrantes-a-traves-de-un-celular-1149776.html"
+        }
       ]
     },
     {
@@ -1744,6 +1794,12 @@
         "preferential crossing",
         "port of entry bribe",
         "express crossing"
+      ],
+      "sourceUrls": [
+        {
+          "label": "El Diario de Juárez, 9 Dec 2026",
+          "url": "https://diario.mx/juarez/2026/dec/09/revela-detencion-pases-vip-de-polleros-1152417.html"
+        }
       ]
     },
     {
@@ -1775,6 +1831,12 @@
         "run",
         "scheduled crossing",
         "pass"
+      ],
+      "sourceUrls": [
+        {
+          "label": "El Diario de Juárez, 29 Dec 2025",
+          "url": "https://diario.mx/juarez/2025/dec/29/no-cesa-creatividad-de-coyotes-para-estafas-1099596.html"
+        }
       ]
     },
     {
@@ -1804,6 +1866,12 @@
         "travel",
         "smuggling trip",
         "run"
+      ],
+      "sourceUrls": [
+        {
+          "label": "El Diario de Juárez, 29 Dec 2025",
+          "url": "https://diario.mx/juarez/2025/dec/29/no-cesa-creatividad-de-coyotes-para-estafas-1099596.html"
+        }
       ]
     },
     {
@@ -1863,6 +1931,12 @@
         "checkpoint",
         "bridge crossing",
         "crossing point"
+      ],
+      "sourceUrls": [
+        {
+          "label": "El Diario de Juárez, 21 Nov 2026",
+          "url": "https://diario.mx/juarez/2026/nov/21/guian-coyotes-a-migrantes-a-traves-de-un-celular-1149776.html"
+        }
       ]
     },
     {
@@ -1895,11 +1969,32 @@
         "crossing methods",
         "climb the wall",
         "ladder"
+      ],
+      "sourceUrls": [
+        {
+          "label": "El Diario de Juárez, 29 Dec 2025",
+          "url": "https://diario.mx/juarez/2025/dec/29/no-cesa-creatividad-de-coyotes-para-estafas-1099596.html"
+        },
+        {
+          "label": "El Diario de Juárez, 21 Nov 2026",
+          "url": "https://diario.mx/juarez/2026/nov/21/guian-coyotes-a-migrantes-a-traves-de-un-celular-1149776.html"
+        }
       ]
     }
   ],
   "categoryNotes": {
     "MEXICAN MILITARY & SECURITY RADIO CODES": "No official Mexican military or police radio code list was found in open sources. Codes vary by state, agency and era, and agencies keep their claves unpublished (Jalisco classified its list in 2009). Entries are grouped: (a) standard alphabets, (b) civil-band trucker codes that are NOT police or military codes, (c) cartel lookout and alert terms for security forces. Circular reprints count as one source.",
     "SMUGGLING & CROSSING ROUTES": "Migrant-smuggler (coyote/pollero) and route language for the El Paso–Juárez corridor. Groups: (d) smuggler language, (e) route and orientation language. Ordinary words are flagged; a term is not a code unless its source says so."
+  },
+  "categoryRelated": {
+    "HUMAN SMUGGLING": [
+      "SMUGGLING & CROSSING ROUTES"
+    ],
+    "SMUGGLING & CROSSING ROUTES": [
+      "HUMAN SMUGGLING"
+    ],
+    "MEXICAN MILITARY & SECURITY RADIO CODES": [
+      "VIOLENCE & ROLES"
+    ]
   }
 }

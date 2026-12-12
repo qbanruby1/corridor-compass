@@ -1,9 +1,21 @@
 {
   "app": "Paso del Norte // Corridor Compass",
-  "edition": "1.4.1",
-  "lastUpdated": "2026-12-12T04:15:00-07:00",
+  "edition": "1.4.2",
+  "lastUpdated": "2026-12-12T00:50:00-07:00",
   "staleAfterDays": 180,
   "changelog": [
+    {
+      "version": "1.4.2",
+      "date": "2026-12-12",
+      "changes": [
+        "Fixed code-word category buttons that could show nothing on phones: filters now match by a normalized key, the list jumps back to the top, and an active search or filter is always shown with a CLEAR FILTERS button.",
+        "Every term card now has working buttons: its category, its group and related categories (for example Human smuggling links to Smuggling & crossing routes) open a filtered list of the matching terms. A category or group with no terms shows a clear empty state.",
+        "Group filter chips appear inside categories that have groups (for example the radio codes).",
+        "Picture-view term links now reset stale search language and category filters.",
+        "The offline cache now fetches fresh copies when updating, and the app offers a RELOAD button when a new version is ready.",
+        "Source links added to 12 code word cards, and an automated link audit now checks every internal and external link before each release."
+      ]
+    },
     {
       "version": "1.4.1",
       "date": "2026-12-12",
