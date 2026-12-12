@@ -1,9 +1,16 @@
 {
   "app": "Paso del Norte // Corridor Compass",
-  "edition": "1.4.0",
-  "lastUpdated": "2026-12-12T03:30:00-07:00",
+  "edition": "1.4.1",
+  "lastUpdated": "2026-12-12T04:15:00-07:00",
   "staleAfterDays": 180,
   "changelog": [
+    {
+      "version": "1.4.1",
+      "date": "2026-12-12",
+      "changes": [
+        "Border-wide corridors, central and east batch: Presidio–Ojinaga, Del Rio–Acuña, Eagle Pass–Piedras Negras, Laredo–Nuevo Laredo, McAllen/Hidalgo/Pharr–Reynosa and Brownsville–Matamoros, with cited bridge points and CBP wait times. All 13 corridors are now covered; the new ones carry thin data and say so."
+      ]
+    },
     {
       "version": "1.4.0",
       "date": "2026-12-12",

@@ -1447,6 +1447,630 @@
           "lanes_open": "",
           "update_time": ""
         }
+      },
+      "240301": {
+        "crossing": "Presidio PRESIDIO PORT OF ENTRY",
+        "hours": "24 hrs/day",
+        "status": "Open",
+        "notice": "",
+        "pvStd": {
+          "operational_status": "no delay",
+          "delay_minutes": "5",
+          "lanes_open": "1",
+          "update_time": "At 11:00 pm CST"
+        },
+        "pvReady": {
+          "operational_status": "N/A",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "pvSentri": {
+          "operational_status": "N/A",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "pedStd": {
+          "operational_status": "no delay",
+          "delay_minutes": "0",
+          "lanes_open": "1",
+          "update_time": "At 11:00 pm CST"
+        },
+        "pedReady": {
+          "operational_status": "Lanes Closed",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "cvStd": {
+          "operational_status": "Lanes Closed",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "cvFast": {
+          "operational_status": "N/A",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        }
+      },
+      "230201": {
+        "crossing": "Del Rio",
+        "hours": "24 hrs/day",
+        "status": "Open",
+        "notice": "Ready Lane is open from 6AM until MIDNIGHT seven days a week.  Ready Lane is on the far left as you approach.\r\n\r\nGo to www.GetYouHome.gov for more information.",
+        "pvStd": {
+          "operational_status": "no delay",
+          "delay_minutes": "1",
+          "lanes_open": "1",
+          "update_time": "At 10:00 pm CST"
+        },
+        "pvReady": {
+          "operational_status": "no delay",
+          "delay_minutes": "1",
+          "lanes_open": "2",
+          "update_time": "At 10:00 pm CST"
+        },
+        "pvSentri": {
+          "operational_status": "no delay",
+          "delay_minutes": "0",
+          "lanes_open": "1",
+          "update_time": "At 10:00 pm CST"
+        },
+        "pedStd": {
+          "operational_status": "N/A",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "pedReady": {
+          "operational_status": "N/A",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "cvStd": {
+          "operational_status": "no delay",
+          "delay_minutes": "0",
+          "lanes_open": "1",
+          "update_time": "At 10:00 pm CST"
+        },
+        "cvFast": {
+          "operational_status": "N/A",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        }
+      },
+      "230301": {
+        "crossing": "Eagle Pass Bridge I",
+        "hours": "7 am-11 pm",
+        "status": "Open",
+        "notice": "",
+        "pvStd": {
+          "operational_status": "Lanes Closed",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "pvReady": {
+          "operational_status": "delay",
+          "delay_minutes": "30",
+          "lanes_open": "2",
+          "update_time": "At 10:00 pm CST"
+        },
+        "pvSentri": {
+          "operational_status": "N/A",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "pedStd": {
+          "operational_status": "N/A",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "pedReady": {
+          "operational_status": "N/A",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "cvStd": {
+          "operational_status": "N/A",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "cvFast": {
+          "operational_status": "N/A",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        }
+      },
+      "230302": {
+        "crossing": "Eagle Pass Bridge II",
+        "hours": "24 hrs/day",
+        "status": "Open",
+        "notice": "File FinCEN105 - Currency and Monetary Instrument Report (CMIR)online at https://fincen105.cbp.dhs.gov/ Provide confirmation number to CBP Officer upon making entry or departing the U.S.",
+        "pvStd": {
+          "operational_status": "delay",
+          "delay_minutes": "45",
+          "lanes_open": "2",
+          "update_time": "At 11:00 pm CST"
+        },
+        "pvReady": {
+          "operational_status": "Lanes Closed",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "pvSentri": {
+          "operational_status": "no delay",
+          "delay_minutes": "1",
+          "lanes_open": "1",
+          "update_time": "At 11:00 pm CST"
+        },
+        "pedStd": {
+          "operational_status": "N/A",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "pedReady": {
+          "operational_status": "N/A",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "cvStd": {
+          "operational_status": "Lanes Closed",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "cvFast": {
+          "operational_status": "Lanes Closed",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        }
+      },
+      "230401": {
+        "crossing": "Laredo Bridge I",
+        "hours": "24 hrs/day",
+        "status": "Open",
+        "notice": "",
+        "pvStd": {
+          "operational_status": "Lanes Closed",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "pvReady": {
+          "operational_status": "Lanes Closed",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "pvSentri": {
+          "operational_status": "no delay",
+          "delay_minutes": "0",
+          "lanes_open": "3",
+          "update_time": "At 11:00 pm CST"
+        },
+        "pedStd": {
+          "operational_status": "no delay",
+          "delay_minutes": "0",
+          "lanes_open": "1",
+          "update_time": "At 11:00 pm CST"
+        },
+        "pedReady": {
+          "operational_status": "no delay",
+          "delay_minutes": "0",
+          "lanes_open": "2",
+          "update_time": "At 11:00 pm CST"
+        },
+        "cvStd": {
+          "operational_status": "N/A",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "cvFast": {
+          "operational_status": "N/A",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        }
+      },
+      "230402": {
+        "crossing": "Laredo Bridge II",
+        "hours": "24 hrs/day",
+        "status": "Open",
+        "notice": "Ready Lanes are open from 8AM - Midnight seven days a week.\r\n\r\nGo to www.GetYouHome.gov for more information.",
+        "pvStd": {
+          "operational_status": "delay",
+          "delay_minutes": "10",
+          "lanes_open": "6",
+          "update_time": "At 11:00 pm CST"
+        },
+        "pvReady": {
+          "operational_status": "no delay",
+          "delay_minutes": "5",
+          "lanes_open": "7",
+          "update_time": "At 11:00 pm CST"
+        },
+        "pvSentri": {
+          "operational_status": "N/A",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "pedStd": {
+          "operational_status": "N/A",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "pedReady": {
+          "operational_status": "N/A",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "cvStd": {
+          "operational_status": "N/A",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "cvFast": {
+          "operational_status": "N/A",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        }
+      },
+      "230403": {
+        "crossing": "Laredo Colombia Solidarity",
+        "hours": "8 am-Midnight",
+        "status": "Open",
+        "notice": "",
+        "pvStd": {
+          "operational_status": "Lanes Closed",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "pvReady": {
+          "operational_status": "Lanes Closed",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "pvSentri": {
+          "operational_status": "Lanes Closed",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "pedStd": {
+          "operational_status": "N/A",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "pedReady": {
+          "operational_status": "N/A",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "cvStd": {
+          "operational_status": "Lanes Closed",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "cvFast": {
+          "operational_status": "Lanes Closed",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        }
+      },
+      "230404": {
+        "crossing": "Laredo World Trade Bridge",
+        "hours": "7 am-Midnight",
+        "status": "Open",
+        "notice": "",
+        "pvStd": {
+          "operational_status": "N/A",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "pvReady": {
+          "operational_status": "N/A",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "pvSentri": {
+          "operational_status": "N/A",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "pedStd": {
+          "operational_status": "N/A",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "pedReady": {
+          "operational_status": "N/A",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "cvStd": {
+          "operational_status": "no delay",
+          "delay_minutes": "0",
+          "lanes_open": "14",
+          "update_time": "At 11:00 pm CST"
+        },
+        "cvFast": {
+          "operational_status": "no delay",
+          "delay_minutes": "0",
+          "lanes_open": "2",
+          "update_time": "At 11:00 pm CST"
+        }
+      },
+      "230501": {
+        "crossing": "Hidalgo/Pharr Hidalgo",
+        "hours": "24 hrs/day",
+        "status": "Open",
+        "notice": "",
+        "pvStd": {
+          "operational_status": "delay",
+          "delay_minutes": "90",
+          "lanes_open": "1",
+          "update_time": "At 11:00 pm CST"
+        },
+        "pvReady": {
+          "operational_status": "delay",
+          "delay_minutes": "85",
+          "lanes_open": "3",
+          "update_time": "At 11:00 pm CST"
+        },
+        "pvSentri": {
+          "operational_status": "no delay",
+          "delay_minutes": "5",
+          "lanes_open": "1",
+          "update_time": "At 11:00 pm CST"
+        },
+        "pedStd": {
+          "operational_status": "no delay",
+          "delay_minutes": "0",
+          "lanes_open": "3",
+          "update_time": "At 11:00 pm CST"
+        },
+        "pedReady": {
+          "operational_status": "N/A",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "cvStd": {
+          "operational_status": "N/A",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "cvFast": {
+          "operational_status": "N/A",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        }
+      },
+      "230502": {
+        "crossing": "Hidalgo/Pharr Pharr",
+        "hours": "6 am-Midnight",
+        "status": "Open",
+        "notice": "",
+        "pvStd": {
+          "operational_status": "Lanes Closed",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "pvReady": {
+          "operational_status": "Lanes Closed",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "pvSentri": {
+          "operational_status": "Lanes Closed",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "pedStd": {
+          "operational_status": "N/A",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "pedReady": {
+          "operational_status": "N/A",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "cvStd": {
+          "operational_status": "Lanes Closed",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "cvFast": {
+          "operational_status": "Lanes Closed",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        }
+      },
+      "230503": {
+        "crossing": "Hidalgo/Pharr Anzalduas International Bridge",
+        "hours": "6 am-10 pm",
+        "status": "Closed",
+        "notice": "",
+        "pvStd": {
+          "operational_status": "Lanes Closed",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "pvReady": {
+          "operational_status": "Lanes Closed",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "pvSentri": {
+          "operational_status": "Lanes Closed",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "pedStd": {
+          "operational_status": "N/A",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "pedReady": {
+          "operational_status": "N/A",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "cvStd": {
+          "operational_status": "N/A",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "cvFast": {
+          "operational_status": "N/A",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        }
+      },
+      "230103": {
+        "crossing": "Gateway",
+        "hours": "24 hrs/day",
+        "status": "Open",
+        "notice": "",
+        "pvStd": {
+          "operational_status": "Update Pending",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "pvReady": {
+          "operational_status": "Update Pending",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "pvSentri": {
+          "operational_status": "Update Pending",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "pedStd": {
+          "operational_status": "Update Pending",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "pedReady": {
+          "operational_status": "Update Pending",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "cvStd": {
+          "operational_status": "Update Pending",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "cvFast": {
+          "operational_status": "Update Pending",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        }
+      },
+      "230106": {
+        "crossing": "B&M Bridge B&M Bridge",
+        "hours": "24 hrs/day",
+        "status": "Open",
+        "notice": "",
+        "pvStd": {
+          "operational_status": "Update Pending",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "pvReady": {
+          "operational_status": "Update Pending",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "pvSentri": {
+          "operational_status": "Update Pending",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "pedStd": {
+          "operational_status": "Update Pending",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "pedReady": {
+          "operational_status": "Update Pending",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "cvStd": {
+          "operational_status": "Update Pending",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "cvFast": {
+          "operational_status": "Update Pending",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        }
       }
     }
   },
@@ -1896,6 +2520,369 @@
       "center": {
         "lat": 31.55906,
         "lng": -108.07898,
+        "basis": "Mean of the cited port points"
+      }
+    },
+    {
+      "id": "COR-PROJ",
+      "name": "Presidio – Ojinaga",
+      "batch": "central",
+      "radiusKm": 40,
+      "pattern": "Ojinaga|Presidio|Aldama|Coyame",
+      "ports": [
+        {
+          "id": "CP-PRE",
+          "name": "Presidio–Ojinaga bridge",
+          "bwtCode": "240301",
+          "cbpCrossing": "Presidio PRESIDIO PORT OF ENTRY",
+          "hours": "24 hrs/day",
+          "coord": {
+            "lat": 29.5428105,
+            "lng": -104.3776818,
+            "source": "OpenStreetMap way 1205983116 \"Puente Internacional Ojinaga - Presidio\" (Nominatim)",
+            "url": "https://www.openstreetmap.org/way/1205983116",
+            "rating": "B2",
+            "eisp": "OBSERVED",
+            "note": "Wikidata Q7241547 gives 29.5617, -104.3951, about 2.6 km away; sources disagree, so treat this pin as approximate."
+          },
+          "note": ""
+        }
+      ],
+      "tcos": [
+        "TCO-01",
+        "TCO-03"
+      ],
+      "tcoBasis": "TCO-01 and TCO-03 profiles name Ojinaga.",
+      "dataNote": "Thin data: ports, CBP wait times and links to existing TCO profiles only. Corridor-specific activity, Mexican-side port details and lexicon collection are NOT YET COLLECTED.",
+      "activity": [],
+      "summary": "Ports and CBP wait times only. See the data note.",
+      "center": {
+        "lat": 29.54281,
+        "lng": -104.37768,
+        "basis": "Mean of the cited port points"
+      }
+    },
+    {
+      "id": "COR-DRAC",
+      "name": "Del Rio – Ciudad Acuña",
+      "batch": "central",
+      "radiusKm": 35,
+      "pattern": "Acu[nñ]a|Del R[ií]o",
+      "ports": [
+        {
+          "id": "CP-DR",
+          "name": "Del Rio–Ciudad Acuña bridge",
+          "bwtCode": "230201",
+          "cbpCrossing": "Del Rio",
+          "hours": "24 hrs/day",
+          "coord": {
+            "lat": 29.32675556,
+            "lng": -100.92751389,
+            "source": "Wikidata Q5252993 \"Del Río – Ciudad Acuña International Bridge\" (P625)",
+            "url": "https://www.wikidata.org/wiki/Q5252993",
+            "rating": "B2",
+            "eisp": "OBSERVED",
+            "note": "Bridge point as published; not a surveyed lane position."
+          },
+          "note": ""
+        }
+      ],
+      "tcos": [
+        "TCO-05"
+      ],
+      "tcoBasis": "TCO-05 profile names Del Río smuggling cases.",
+      "dataNote": "Thin data: ports, CBP wait times and links to existing TCO profiles only. Corridor-specific activity, Mexican-side port details and lexicon collection are NOT YET COLLECTED.",
+      "activity": [],
+      "summary": "Ports and CBP wait times only. See the data note.",
+      "center": {
+        "lat": 29.32676,
+        "lng": -100.92751,
+        "basis": "Mean of the cited port points"
+      }
+    },
+    {
+      "id": "COR-EPPN",
+      "name": "Eagle Pass – Piedras Negras",
+      "batch": "central",
+      "radiusKm": 35,
+      "pattern": "Piedras Negras|Eagle Pass|Coahuila",
+      "ports": [
+        {
+          "id": "CP-EP1",
+          "name": "Eagle Pass Bridge I",
+          "bwtCode": "230301",
+          "cbpCrossing": "Eagle Pass Bridge I",
+          "hours": "7 am-11 pm",
+          "coord": {
+            "lat": 28.705556,
+            "lng": -100.511944,
+            "source": "Wikidata Q2735945 \"Eagle Pass – Piedras Negras International Bridge\" (P625)",
+            "url": "https://www.wikidata.org/wiki/Q2735945",
+            "rating": "B2",
+            "eisp": "OBSERVED",
+            "note": "Bridge point as published; not a surveyed lane position."
+          },
+          "note": ""
+        },
+        {
+          "id": "CP-EP2",
+          "name": "Eagle Pass Bridge II (Camino Real)",
+          "bwtCode": "230302",
+          "cbpCrossing": "Eagle Pass Bridge II",
+          "hours": "24 hrs/day",
+          "coord": {
+            "lat": 28.69777778,
+            "lng": -100.51055556,
+            "source": "Wikidata Q5026778 \"Camino Real International Bridge\" (P625)",
+            "url": "https://www.wikidata.org/wiki/Q5026778",
+            "rating": "B2",
+            "eisp": "OBSERVED",
+            "note": "Bridge point as published; not a surveyed lane position."
+          },
+          "note": ""
+        }
+      ],
+      "tcos": [],
+      "tcoBasis": "No TCO profile in this app names this corridor (NOT YET COLLECTED).",
+      "dataNote": "Thin data: ports, CBP wait times and links to existing TCO profiles only. Corridor-specific activity, Mexican-side port details and lexicon collection are NOT YET COLLECTED.",
+      "activity": [],
+      "summary": "Ports and CBP wait times only. See the data note.",
+      "center": {
+        "lat": 28.70167,
+        "lng": -100.51125,
+        "basis": "Mean of the cited port points"
+      }
+    },
+    {
+      "id": "COR-LRNL",
+      "name": "Laredo – Nuevo Laredo",
+      "batch": "east",
+      "radiusKm": 40,
+      "pattern": "Nuevo Laredo|Laredo|Colombia, Nuevo Le[oó]n",
+      "ports": [
+        {
+          "id": "CP-LR1",
+          "name": "Laredo Bridge I (Gateway to the Americas)",
+          "bwtCode": "230401",
+          "cbpCrossing": "Laredo Bridge I",
+          "hours": "24 hrs/day",
+          "coord": {
+            "lat": 27.4994,
+            "lng": -99.50742,
+            "source": "Wikipedia \"Gateway to the Americas International Bridge\" (pageid 11268888, Q594360) coordinates",
+            "url": "https://en.wikipedia.org/?curid=11268888",
+            "rating": "B2",
+            "eisp": "OBSERVED",
+            "note": "Bridge point as published; not a surveyed lane position."
+          },
+          "note": ""
+        },
+        {
+          "id": "CP-LR2",
+          "name": "Laredo Bridge II (Juárez–Lincoln)",
+          "bwtCode": "230402",
+          "cbpCrossing": "Laredo Bridge II",
+          "hours": "24 hrs/day",
+          "coord": {
+            "lat": 27.500216,
+            "lng": -99.502814,
+            "source": "Wikipedia \"Juárez–Lincoln International Bridge\" (pageid 11269195, Q3496608) coordinates",
+            "url": "https://en.wikipedia.org/?curid=11269195",
+            "rating": "B2",
+            "eisp": "OBSERVED",
+            "note": "Bridge point as published; not a surveyed lane position."
+          },
+          "note": ""
+        },
+        {
+          "id": "CP-LRC",
+          "name": "Colombia Solidarity",
+          "bwtCode": "230403",
+          "cbpCrossing": "Laredo Colombia Solidarity",
+          "hours": "8 am-Midnight",
+          "coord": {
+            "lat": 27.699716,
+            "lng": -99.745646,
+            "source": "Wikipedia \"Laredo–Colombia Solidarity International Bridge\" (pageid 11269341, Q5147918) coordinates",
+            "url": "https://en.wikipedia.org/?curid=11269341",
+            "rating": "B2",
+            "eisp": "OBSERVED",
+            "note": "Bridge point as published; not a surveyed lane position."
+          },
+          "note": ""
+        },
+        {
+          "id": "CP-LRW",
+          "name": "World Trade Bridge",
+          "bwtCode": "230404",
+          "cbpCrossing": "Laredo World Trade Bridge",
+          "hours": "7 am-Midnight",
+          "coord": {
+            "lat": 27.597291,
+            "lng": -99.537119,
+            "source": "Wikipedia \"World Trade International Bridge\" (pageid 11269618, Q8036352) coordinates",
+            "url": "https://en.wikipedia.org/?curid=11269618",
+            "rating": "B2",
+            "eisp": "OBSERVED",
+            "note": "Bridge point as published; not a surveyed lane position."
+          },
+          "note": ""
+        }
+      ],
+      "tcos": [
+        "TCO-04"
+      ],
+      "tcoBasis": "TCO-04 profile names Laredo.",
+      "dataNote": "Thin data: ports, CBP wait times and links to existing TCO profiles only. Corridor-specific activity, Mexican-side port details and lexicon collection are NOT YET COLLECTED.",
+      "activity": [],
+      "summary": "Ports and CBP wait times only. See the data note.",
+      "center": {
+        "lat": 27.57416,
+        "lng": -99.57325,
+        "basis": "Mean of the cited port points"
+      }
+    },
+    {
+      "id": "COR-MARE",
+      "name": "McAllen / Hidalgo / Pharr – Reynosa",
+      "batch": "east",
+      "radiusKm": 40,
+      "pattern": "Reynosa|McAllen|Hidalgo|Pharr|Anzald[uú]as",
+      "ports": [
+        {
+          "id": "CP-HID",
+          "name": "Hidalgo (McAllen–Hidalgo–Reynosa)",
+          "bwtCode": "230501",
+          "cbpCrossing": "Hidalgo/Pharr Hidalgo",
+          "hours": "24 hrs/day",
+          "coord": {
+            "lat": 26.095,
+            "lng": -98.27138889,
+            "source": "Wikipedia \"McAllen–Hidalgo–Reynosa International Bridge\" (pageid 7485871, Q6799912) coordinates",
+            "url": "https://en.wikipedia.org/?curid=7485871",
+            "rating": "B2",
+            "eisp": "OBSERVED",
+            "note": "Bridge point as published; not a surveyed lane position."
+          },
+          "note": ""
+        },
+        {
+          "id": "CP-PHR",
+          "name": "Pharr",
+          "bwtCode": "230502",
+          "cbpCrossing": "Hidalgo/Pharr Pharr",
+          "hours": "6 am-Midnight",
+          "coord": {
+            "lat": 26.06683,
+            "lng": -98.20518,
+            "source": "Wikipedia \"Pharr–Reynosa International Bridge\" (pageid 7485802, Q7180865) coordinates",
+            "url": "https://en.wikipedia.org/?curid=7485802",
+            "rating": "B2",
+            "eisp": "OBSERVED",
+            "note": "Bridge point as published; not a surveyed lane position."
+          },
+          "note": ""
+        },
+        {
+          "id": "CP-ANZ",
+          "name": "Anzalduas",
+          "bwtCode": "230503",
+          "cbpCrossing": "Hidalgo/Pharr Anzalduas International Bridge",
+          "hours": "6 am-10 pm",
+          "coord": {
+            "lat": 26.1165,
+            "lng": -98.3183,
+            "source": "Wikipedia \"Anzalduas International Bridge\" (pageid 13187669, Q4778427) coordinates",
+            "url": "https://en.wikipedia.org/?curid=13187669",
+            "rating": "B2",
+            "eisp": "OBSERVED",
+            "note": "Bridge point as published; not a surveyed lane position."
+          },
+          "note": ""
+        }
+      ],
+      "tcos": [
+        "TCO-04"
+      ],
+      "tcoBasis": "TCO-04 profile names McAllen.",
+      "dataNote": "Thin data: ports, CBP wait times and links to existing TCO profiles only. Corridor-specific activity, Mexican-side port details and lexicon collection are NOT YET COLLECTED.",
+      "activity": [],
+      "summary": "Ports and CBP wait times only. See the data note.",
+      "center": {
+        "lat": 26.09278,
+        "lng": -98.26496,
+        "basis": "Mean of the cited port points"
+      }
+    },
+    {
+      "id": "COR-BRMA",
+      "name": "Brownsville – Matamoros",
+      "batch": "east",
+      "radiusKm": 35,
+      "pattern": "Matamoros|Brownsville",
+      "ports": [
+        {
+          "id": "CP-GAT",
+          "name": "Gateway International Bridge",
+          "bwtCode": "230103",
+          "cbpCrossing": "Gateway",
+          "hours": "24 hrs/day",
+          "coord": {
+            "lat": 25.8984,
+            "lng": -97.4977,
+            "source": "Wikipedia \"Gateway International Bridge\" (pageid 7144936, Q5527254) coordinates",
+            "url": "https://en.wikipedia.org/?curid=7144936",
+            "rating": "B2",
+            "eisp": "OBSERVED",
+            "note": "Bridge point as published; not a surveyed lane position."
+          },
+          "note": ""
+        },
+        {
+          "id": "CP-BM",
+          "name": "B&M Bridge",
+          "bwtCode": "230106",
+          "cbpCrossing": "B&M Bridge B&M Bridge",
+          "hours": "24 hrs/day",
+          "coord": {
+            "lat": 25.89194444,
+            "lng": -97.50444444,
+            "source": "Wikipedia \"Brownsville & Matamoros International Bridge\" (pageid 7145039, Q15205193) coordinates",
+            "url": "https://en.wikipedia.org/?curid=7145039",
+            "rating": "B2",
+            "eisp": "OBSERVED",
+            "note": "Bridge point as published; not a surveyed lane position."
+          },
+          "note": ""
+        },
+        {
+          "id": "CP-VET",
+          "name": "Veterans (Los Tomates)",
+          "bwtCode": "",
+          "cbpCrossing": "",
+          "hours": "",
+          "coord": {
+            "lat": 25.88361111,
+            "lng": -97.47638889,
+            "source": "Wikipedia \"Veterans International Bridge at Los Tomates\" (pageid 7145053, Q14629021) coordinates",
+            "url": "https://en.wikipedia.org/?curid=7145053",
+            "rating": "B2",
+            "eisp": "OBSERVED",
+            "note": "Bridge point as published; not a surveyed lane position."
+          },
+          "note": "No matching record found in the CBP wait-times snapshot under this name."
+        }
+      ],
+      "tcos": [
+        "TCO-04"
+      ],
+      "tcoBasis": "TCO-04 profile names Brownsville.",
+      "dataNote": "Thin data: ports, CBP wait times and links to existing TCO profiles only. Corridor-specific activity, Mexican-side port details and lexicon collection are NOT YET COLLECTED.",
+      "activity": [],
+      "summary": "Ports and CBP wait times only. See the data note.",
+      "center": {
+        "lat": 25.89132,
+        "lng": -97.49284,
         "basis": "Mean of the cited port points"
       }
     }
