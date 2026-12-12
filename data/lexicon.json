@@ -5,7 +5,9 @@
     "MONEY LAUNDERING",
     "COMMS & CUSTODY",
     "VIOLENCE & ROLES",
-    "WEAPONS & PORTUGUESE"
+    "WEAPONS & PORTUGUESE",
+    "MEXICAN MILITARY & SECURITY RADIO CODES",
+    "SMUGGLING & CROSSING ROUTES"
   ],
   "terms": [
     {
@@ -25,7 +27,18 @@
       "variants": [],
       "added": "2026-12-10",
       "updated": "2026-12-10",
-      "sourceDate": "2026-10-02"
+      "sourceDate": "2026-10-02",
+      "englishKeywords": [
+        "kitchen",
+        "drug lab",
+        "lab",
+        "tunnel",
+        "smuggling load",
+        "pots",
+        "holes",
+        "boxes",
+        "load"
+      ]
     },
     {
       "id": "lx-frio-suave-soda",
@@ -50,7 +63,17 @@
       ],
       "added": "2026-12-10",
       "updated": "2026-12-10",
-      "sourceDate": "2026-11-01"
+      "sourceDate": "2026-11-01",
+      "englishKeywords": [
+        "cold",
+        "meth",
+        "methamphetamine",
+        "soft",
+        "soda",
+        "cocaine",
+        "coke",
+        "ice"
+      ]
     },
     {
       "id": "lx-pollo-pollos-vs-un-pollo",
@@ -69,7 +92,16 @@
       "variants": [],
       "added": "2026-12-10",
       "updated": "2026-12-10",
-      "sourceDate": "2026-12-04"
+      "sourceDate": "2026-12-04",
+      "englishKeywords": [
+        "chicken",
+        "smuggled migrant",
+        "migrant",
+        "migrants",
+        "smuggled person",
+        "kilo of cocaine",
+        "one kilo"
+      ]
     },
     {
       "id": "lx-expulsion-vs-extradicion-vs-deportacion",
@@ -88,7 +120,17 @@
       "variants": [],
       "added": "2026-12-10",
       "updated": "2026-12-10",
-      "sourceDate": "2026-12-05"
+      "sourceDate": "2026-12-05",
+      "englishKeywords": [
+        "expulsion",
+        "extradition",
+        "deportation",
+        "removal",
+        "transfer",
+        "handover",
+        "national security transfer",
+        "custody transfer"
+      ]
     },
     {
       "id": "lx-la-linea-la-empresa",
@@ -101,13 +143,22 @@
       "confidence": "High",
       "tag": "OBSERVED",
       "drift": "AMBIGUOUS: \"La línea\" can mean the physical border line (\"cruzar la línea\"), a phone line, or the Juárez Cartel armed wing.",
-      "notes": "Documented in Borderland Beat cartels glossary (Apr 2026) and State Dept FTO designation (16 Jul 2026).",
-      "source": "State Dept (16 Jul 2026); Borderland Beat Glossary (Apr 2026)",
+      "notes": "Documented in Borderland Beat cartels glossary (Apr 2026) and State Dept FTO designation (16 Jul 2026). Last seen 2026-09-21 (Milenio profile of La Línea, FTO/SDGT designation).",
+      "source": "State Dept (16 Jul 2026); Borderland Beat Glossary (Apr 2026); Milenio (21 Sep 2026)",
       "lang": "es",
       "variants": [],
       "added": "2026-12-10",
-      "updated": "2026-12-10",
-      "sourceDate": "2026-07-16"
+      "updated": "2026-12-11",
+      "sourceDate": "2026-09-21",
+      "englishKeywords": [
+        "the line",
+        "border line",
+        "phone line",
+        "juarez cartel",
+        "the company",
+        "cartel name",
+        "carrillo fuentes"
+      ]
     },
     {
       "id": "lx-halcon-halcones-exploradores-punteros",
@@ -120,8 +171,8 @@
       "confidence": "High",
       "tag": "OBSERVED",
       "drift": null,
-      "notes": "D.C. Circuit (U.S. v. Flores) and USAO-Arizona fact sheets confirm lookouts positioned on ridges, bridges, and highways to track Border Patrol and military movements.",
-      "source": "U.S. v. Flores, No. 19-3100 (D.C. Cir. 2021); USAO-Arizona",
+      "notes": "D.C. Circuit (U.S. v. Flores) and USAO-Arizona fact sheets confirm lookouts positioned on ridges, bridges, and highways to track Border Patrol and military movements. Last seen 2026-09-09 (Nogales, Sonora, radio use reported; not Juárez-specific). Press also uses 'puntos' (singular 'punto') for lookouts (kept out of the scanner: common word).",
+      "source": "U.S. v. Flores, No. 19-3100 (D.C. Cir. 2021); USAO-Arizona; Nuevo Día (9 Sep 2026, Nogales, Sonora: 'puntos' o 'halcones')",
       "lang": "es",
       "variants": [
         {
@@ -131,8 +182,26 @@
         }
       ],
       "added": "2026-12-10",
-      "updated": "2026-12-10",
-      "sourceDate": "2021-12-31"
+      "updated": "2026-12-11",
+      "sourceDate": "2026-09-09",
+      "englishKeywords": [
+        "lookout",
+        "lookouts",
+        "spotter",
+        "spotters",
+        "scout",
+        "scouts",
+        "hawk",
+        "hawks",
+        "watcher",
+        "watchers",
+        "surveillance",
+        "patrol spotter",
+        "checkpoint watcher",
+        "sentry",
+        "point man",
+        "radio lookout"
+      ]
     },
     {
       "id": "lx-mochileros-mulas",
@@ -162,7 +231,18 @@
       ],
       "added": "2026-12-10",
       "updated": "2026-12-10",
-      "sourceDate": "2019-12-31"
+      "sourceDate": "2019-12-31",
+      "englishKeywords": [
+        "backpacker",
+        "backpackers",
+        "courier",
+        "couriers",
+        "mule",
+        "mules",
+        "foot courier",
+        "drug carrier",
+        "carrier"
+      ]
     },
     {
       "id": "lx-coyote-pollero-guia",
@@ -170,13 +250,13 @@
       "gloss": "human smuggler / migrant smuggling guide",
       "literal": "lit. \"coyote\" / \"chicken herder\" / \"guide\"",
       "category": "HUMAN SMUGGLING",
-      "region": "MX/US Border — Generic",
+      "region": "MX/US Border — Generic; Ciudad Juárez / Anapra (2026 reporting)",
       "rating": "B2",
       "confidence": "High",
       "tag": "OBSERVED",
       "drift": "\"Guía\" is also the standard everyday Spanish word for tour or trail guide; confirm from context.",
-      "notes": "University of Arizona Binational Migration Institute research notes all three terms are used interchangeably in border corridors.",
-      "source": "Binational Migration Institute, Univ. of Arizona",
+      "notes": "University of Arizona Binational Migration Institute research notes all three terms are used interchangeably in border corridors. Last seen 2026-11-21 (Juárez/Anapra: coyote guiding migrants by phone).",
+      "source": "Binational Migration Institute, Univ. of Arizona; El Diario de Juárez (21 Nov 2026; 29 Dec 2025: 'coyotes, coyoteros o polleros')",
       "lang": "es",
       "variants": [
         {
@@ -188,11 +268,25 @@
           "text": "polleros",
           "type": "plural",
           "basis": "established-usage"
+        },
+        {
+          "text": "coyotero",
+          "type": "regional",
+          "basis": "cited-source"
         }
       ],
       "added": "2026-12-10",
-      "updated": "2026-12-10",
-      "sourceDate": null
+      "updated": "2026-12-11",
+      "sourceDate": "2026-11-21",
+      "englishKeywords": [
+        "smuggler",
+        "human smuggler",
+        "people smuggler",
+        "migrant smuggler",
+        "guide",
+        "coyote",
+        "trafficker of migrants"
+      ]
     },
     {
       "id": "lx-bajadores",
@@ -217,7 +311,17 @@
       ],
       "added": "2026-12-10",
       "updated": "2026-12-10",
-      "sourceDate": null
+      "sourceDate": null,
+      "englishKeywords": [
+        "bandit",
+        "bandits",
+        "rip crew",
+        "robber",
+        "robbers",
+        "border bandit",
+        "load thief",
+        "thieves"
+      ]
     },
     {
       "id": "lx-panal-panales",
@@ -236,7 +340,15 @@
       "variants": [],
       "added": "2026-12-10",
       "updated": "2026-12-10",
-      "sourceDate": "2026-10-05"
+      "sourceDate": "2026-10-05",
+      "englishKeywords": [
+        "wrapping",
+        "wrap",
+        "packaging",
+        "kilo wrapping",
+        "diaper",
+        "package"
+      ]
     },
     {
       "id": "lx-recamara",
@@ -255,7 +367,14 @@
       "variants": [],
       "added": "2026-12-10",
       "updated": "2026-12-10",
-      "sourceDate": "2020-12-31"
+      "sourceDate": "2020-12-31",
+      "englishKeywords": [
+        "quarter",
+        "quarter kilo",
+        "quarter kilogram",
+        "bedroom",
+        "quantity"
+      ]
     },
     {
       "id": "lx-abajo-arriba",
@@ -274,7 +393,16 @@
       "variants": [],
       "added": "2026-12-10",
       "updated": "2026-12-10",
-      "sourceDate": "2020-12-31"
+      "sourceDate": "2020-12-31",
+      "englishKeywords": [
+        "down",
+        "up",
+        "heroin",
+        "fentanyl",
+        "cocaine",
+        "downers",
+        "uppers"
+      ]
     },
     {
       "id": "lx-morenita-morenitas-chocolate",
@@ -293,7 +421,14 @@
       "variants": [],
       "added": "2026-12-10",
       "updated": "2026-12-10",
-      "sourceDate": "2020-12-31"
+      "sourceDate": "2020-12-31",
+      "englishKeywords": [
+        "little brown ones",
+        "fentanyl",
+        "heroin",
+        "chocolate",
+        "brown"
+      ]
     },
     {
       "id": "lx-palitos-palomita",
@@ -318,7 +453,16 @@
       ],
       "added": "2026-12-10",
       "updated": "2026-12-10",
-      "sourceDate": "2020-12-31"
+      "sourceDate": "2020-12-31",
+      "englishKeywords": [
+        "little sticks",
+        "sticks",
+        "grams of fentanyl",
+        "fentanyl grams",
+        "extra",
+        "extra amount",
+        "bonus"
+      ]
     },
     {
       "id": "lx-foto-tickets-papers",
@@ -337,7 +481,17 @@
       "variants": [],
       "added": "2026-12-10",
       "updated": "2026-12-10",
-      "sourceDate": "2007-12-31"
+      "sourceDate": "2007-12-31",
+      "englishKeywords": [
+        "photo",
+        "sample",
+        "drug sample",
+        "tickets",
+        "papers",
+        "proceeds",
+        "drug money",
+        "payment"
+      ]
     },
     {
       "id": "lx-cremita-azuquitar-talco-perico",
@@ -356,7 +510,15 @@
       "variants": [],
       "added": "2026-12-10",
       "updated": "2026-12-10",
-      "sourceDate": "2017-09-06"
+      "sourceDate": "2017-09-06",
+      "englishKeywords": [
+        "cocaine",
+        "coke",
+        "powder",
+        "talc",
+        "sugar",
+        "parrot"
+      ]
     },
     {
       "id": "lx-tusi-tusibi-cocaina-rosada",
@@ -375,7 +537,16 @@
       "variants": [],
       "added": "2026-12-10",
       "updated": "2026-12-10",
-      "sourceDate": "2026-06-30"
+      "sourceDate": "2026-06-30",
+      "englishKeywords": [
+        "pink cocaine",
+        "pink powder",
+        "tusi",
+        "synthetic powder",
+        "ketamine",
+        "mdma",
+        "designer drug"
+      ]
     },
     {
       "id": "lx-gancho-ciego-carton-impregnado",
@@ -394,7 +565,16 @@
       "variants": [],
       "added": "2026-12-10",
       "updated": "2026-12-10",
-      "sourceDate": "2026-12-07"
+      "sourceDate": "2026-12-07",
+      "englishKeywords": [
+        "blind hook",
+        "container contamination",
+        "soaked cardboard",
+        "impregnated cardboard",
+        "fruit cartons",
+        "port smuggling",
+        "cocaine soaked"
+      ]
     },
     {
       "id": "lx-narcotiendita-picadero",
@@ -424,7 +604,16 @@
       ],
       "added": "2026-12-10",
       "updated": "2026-12-10",
-      "sourceDate": "2026-12-10"
+      "sourceDate": "2026-12-10",
+      "englishKeywords": [
+        "drug shop",
+        "drug store",
+        "drug den",
+        "shooting gallery",
+        "retail drug outlet",
+        "drug house",
+        "crack house"
+      ]
     },
     {
       "id": "lx-clavo-clave",
@@ -443,7 +632,19 @@
       "variants": [],
       "added": "2026-12-10",
       "updated": "2026-12-10",
-      "sourceDate": "2026-04-15"
+      "sourceDate": "2026-04-15",
+      "englishKeywords": [
+        "hidden compartment",
+        "stash compartment",
+        "secret compartment",
+        "trap",
+        "vehicle stash",
+        "radio code",
+        "code",
+        "callsign",
+        "call sign",
+        "radio call sign"
+      ]
     },
     {
       "id": "lx-documentos",
@@ -462,7 +663,15 @@
       "variants": [],
       "added": "2026-12-10",
       "updated": "2026-12-10",
-      "sourceDate": "2026-10-06"
+      "sourceDate": "2026-10-06",
+      "englishKeywords": [
+        "dollars",
+        "us dollars",
+        "cash",
+        "documents",
+        "paperwork",
+        "money laundering code"
+      ]
     },
     {
       "id": "lx-mulas-de-dinero-transacciones-espejo",
@@ -481,7 +690,16 @@
       "variants": [],
       "added": "2026-12-10",
       "updated": "2026-12-10",
-      "sourceDate": "2025-08-28"
+      "sourceDate": "2025-08-28",
+      "englishKeywords": [
+        "money mule",
+        "money mules",
+        "mirror transaction",
+        "mirror transactions",
+        "value transfer",
+        "cash courier",
+        "launderer"
+      ]
     },
     {
       "id": "lx-pitufo-pitufeo",
@@ -506,7 +724,14 @@
       ],
       "added": "2026-12-10",
       "updated": "2026-12-10",
-      "sourceDate": null
+      "sourceDate": null,
+      "englishKeywords": [
+        "smurf",
+        "smurfing",
+        "structuring",
+        "small deposits",
+        "split deposits"
+      ]
     },
     {
       "id": "lx-extincion-de-dominio-testaferros",
@@ -531,7 +756,18 @@
       ],
       "added": "2026-12-10",
       "updated": "2026-12-10",
-      "sourceDate": "2026-11-30"
+      "sourceDate": "2026-11-30",
+      "englishKeywords": [
+        "asset forfeiture",
+        "forfeiture",
+        "seizure of assets",
+        "front man",
+        "front men",
+        "straw owner",
+        "straw owners",
+        "nominee",
+        "frontman"
+      ]
     },
     {
       "id": "lx-narcomanta-narcomensaje",
@@ -561,7 +797,16 @@
       ],
       "added": "2026-12-10",
       "updated": "2026-12-10",
-      "sourceDate": "2026-12-10"
+      "sourceDate": "2026-12-10",
+      "englishKeywords": [
+        "banner",
+        "cartel banner",
+        "threat message",
+        "written threat",
+        "message",
+        "narco banner",
+        "overpass banner"
+      ]
     },
     {
       "id": "lx-wila",
@@ -580,7 +825,15 @@
       "variants": [],
       "added": "2026-12-10",
       "updated": "2026-12-10",
-      "sourceDate": "2023-12-31"
+      "sourceDate": "2023-12-31",
+      "englishKeywords": [
+        "kite",
+        "prison message",
+        "prison note",
+        "smuggled note",
+        "coded letter",
+        "order from prison"
+      ]
     },
     {
       "id": "lx-abatidos-en-flagrancia-cateos",
@@ -588,18 +841,30 @@
       "gloss": "killed in an armed clash / caught in the act / court-authorized searches",
       "literal": "Mexican official security & judicial terms",
       "category": "COMMS & CUSTODY",
-      "region": "Mexico — Official SSPC / SEMAR / FGR Usage",
+      "region": "Mexico — Official SSPC / SEMAR / FGR Usage; Anapra, Juárez (FGR cateo 23 Oct 2026)",
       "rating": "B2",
       "confidence": "High",
       "tag": "OBSERVED",
       "drift": "Official Mexican government terminology—do not render \"abatidos\" as \"executed\" unless a source alleges extrajudicial killing.",
-      "notes": "Standard terms in SSPC/SEMAR communiqués (e.g., 5 Dec 2026 Concordia, Sinaloa clash).",
-      "source": "El Universal / SSPC Communiqués (5 Dec 2026)",
+      "notes": "Standard terms in SSPC/SEMAR communiqués (e.g., 5 Dec 2026 Concordia, Sinaloa clash). Last seen 2026-10-23 (FGR search, Av. Rancho Anapra, folio 230/2026, reported by witnesses).",
+      "source": "El Universal / SSPC Communiqués (5 Dec 2026); Calibre800 (23 Oct 2026, local outlet)",
       "lang": "es",
       "variants": [],
       "added": "2026-12-10",
-      "updated": "2026-12-10",
-      "sourceDate": "2026-12-05"
+      "updated": "2026-12-11",
+      "sourceDate": "2026-10-23",
+      "englishKeywords": [
+        "killed",
+        "killed in clash",
+        "shot dead",
+        "caught in the act",
+        "red handed",
+        "search",
+        "searches",
+        "search warrant",
+        "raid",
+        "raids"
+      ]
     },
     {
       "id": "lx-plaza-jefe-de-plaza-calentar-la-plaza",
@@ -624,7 +889,18 @@
       ],
       "added": "2026-12-10",
       "updated": "2026-12-10",
-      "sourceDate": "2021-12-31"
+      "sourceDate": "2021-12-31",
+      "englishKeywords": [
+        "territory",
+        "turf",
+        "plaza",
+        "plaza boss",
+        "territorial boss",
+        "local boss",
+        "heat",
+        "draw attention",
+        "stir up the territory"
+      ]
     },
     {
       "id": "lx-comandante-estacas-sicario",
@@ -654,7 +930,18 @@
       ],
       "added": "2026-12-10",
       "updated": "2026-12-10",
-      "sourceDate": "2021-12-31"
+      "sourceDate": "2021-12-31",
+      "englishKeywords": [
+        "commander",
+        "hit squad",
+        "hit squads",
+        "hitman",
+        "hit man",
+        "gunman",
+        "assassin",
+        "armed patrol",
+        "enforcer"
+      ]
     },
     {
       "id": "lx-chapulin-chapulines",
@@ -673,7 +960,16 @@
       "variants": [],
       "added": "2026-12-10",
       "updated": "2026-12-10",
-      "sourceDate": "2026-10-20"
+      "sourceDate": "2026-10-20",
+      "englishKeywords": [
+        "grasshopper",
+        "independent seller",
+        "unauthorized dealer",
+        "traitor",
+        "turncoat",
+        "deserter",
+        "defector"
+      ]
     },
     {
       "id": "lx-pollitos-de-color-pollitos-de-colores",
@@ -692,7 +988,16 @@
       "variants": [],
       "added": "2026-12-10",
       "updated": "2026-12-10",
-      "sourceDate": "2026-10-20"
+      "sourceDate": "2026-10-20",
+      "englishKeywords": [
+        "little chicks",
+        "recruits",
+        "new recruits",
+        "disposable youths",
+        "cannon fodder",
+        "front line youths",
+        "young recruits"
+      ]
     },
     {
       "id": "lx-cobro-de-piso-derecho-de-piso",
@@ -711,7 +1016,16 @@
       "variants": [],
       "added": "2026-12-10",
       "updated": "2026-12-10",
-      "sourceDate": "2026-12-10"
+      "sourceDate": "2026-12-10",
+      "englishKeywords": [
+        "extortion",
+        "protection money",
+        "protection fee",
+        "floor fee",
+        "plaza tax",
+        "tax on businesses",
+        "shakedown"
+      ]
     },
     {
       "id": "lx-levanton-encobijado-encajuelado-narcofosa",
@@ -730,7 +1044,17 @@
       "variants": [],
       "added": "2026-12-10",
       "updated": "2026-12-10",
-      "sourceDate": "2017-12-31"
+      "sourceDate": "2017-12-31",
+      "englishKeywords": [
+        "abduction",
+        "kidnapping",
+        "snatch",
+        "body wrapped in blanket",
+        "body in trunk",
+        "clandestine grave",
+        "mass grave",
+        "body dump"
+      ]
     },
     {
       "id": "lx-narcobloqueos-ponchallantas",
@@ -755,7 +1079,17 @@
       ],
       "added": "2026-12-10",
       "updated": "2026-12-10",
-      "sourceDate": "2026-12-01"
+      "sourceDate": "2026-12-01",
+      "englishKeywords": [
+        "roadblock",
+        "roadblocks",
+        "blockade",
+        "burning vehicles",
+        "caltrops",
+        "spike strips",
+        "tire spikes",
+        "road barricade"
+      ]
     },
     {
       "id": "lx-huachicol-huachicol-fiscal",
@@ -780,7 +1114,15 @@
       ],
       "added": "2026-12-10",
       "updated": "2026-12-10",
-      "sourceDate": "2026-04-22"
+      "sourceDate": "2026-04-22",
+      "englishKeywords": [
+        "fuel theft",
+        "pipeline theft",
+        "gasoline theft",
+        "fuel smuggling",
+        "oil theft",
+        "tax fraud fuel"
+      ]
     },
     {
       "id": "lx-ranfla-primera-palabra-renta",
@@ -799,7 +1141,15 @@
       "variants": [],
       "added": "2026-12-10",
       "updated": "2026-12-10",
-      "sourceDate": "2023-12-31"
+      "sourceDate": "2023-12-31",
+      "englishKeywords": [
+        "leadership body",
+        "clique leader",
+        "gang leader",
+        "extortion payments",
+        "rent",
+        "gang tax"
+      ]
     },
     {
       "id": "lx-cuerno-de-chivo",
@@ -824,7 +1174,16 @@
       ],
       "added": "2026-12-10",
       "updated": "2026-12-10",
-      "sourceDate": "2026-04-15"
+      "sourceDate": "2026-04-15",
+      "englishKeywords": [
+        "ak 47",
+        "ak47",
+        "kalashnikov",
+        "assault rifle",
+        "rifle",
+        "goat horn",
+        "curved magazine"
+      ]
     },
     {
       "id": "lx-cortas-largas-cuete",
@@ -843,7 +1202,17 @@
       "variants": [],
       "added": "2026-12-10",
       "updated": "2026-12-10",
-      "sourceDate": "2026-12-10"
+      "sourceDate": "2026-12-10",
+      "englishKeywords": [
+        "handguns",
+        "pistols",
+        "short guns",
+        "long guns",
+        "rifles",
+        "firearm",
+        "gun",
+        "weapons"
+      ]
     },
     {
       "id": "lx-salve-salve-geral",
@@ -862,7 +1231,14 @@
       "variants": [],
       "added": "2026-12-10",
       "updated": "2026-12-10",
-      "sourceDate": "2024-10-16"
+      "sourceDate": "2024-10-16",
+      "englishKeywords": [
+        "order",
+        "general order",
+        "communique",
+        "message from leadership",
+        "attack order"
+      ]
     },
     {
       "id": "lx-torre-ganso-berro-e-ferramenta",
@@ -881,7 +1257,649 @@
       "variants": [],
       "added": "2026-12-10",
       "updated": "2026-12-10",
-      "sourceDate": "2023-01-16"
+      "sourceDate": "2023-01-16",
+      "englishKeywords": [
+        "tower",
+        "leadership post",
+        "informant",
+        "police informant",
+        "snitch",
+        "weapons",
+        "guns",
+        "goose"
+      ]
+    },
+    {
+      "lang": "es",
+      "variants": [],
+      "added": "2026-12-11",
+      "updated": "2026-12-11",
+      "tag": "OBSERVED",
+      "confidence": "Moderate",
+      "drift": "A standard, not a secret code. Whether Mexican forces use any local variant is NOT YET COLLECTED.",
+      "literal": "lit. \"phonetic alphabet\"",
+      "notes": "Established 1956 (NATO/ICAO) per MercadoSeguridad.mx; ICAO table independently listed by Flightdemy. Used to spell plates and names (example in source: Mike-Romeo-Tango).",
+      "id": "lx-alfabeto-fonetico",
+      "term": "alfabeto fonético OTAN/OACI (Alfa, Bravo, Charlie…)",
+      "gloss": "international spelling alphabet used to spell letters over radio (armed forces, police, aviation, guards)",
+      "category": "MEXICAN MILITARY & SECURITY RADIO CODES",
+      "group": "(a) Standard spelling alphabet — Mexican armed-forces table not published",
+      "region": "International standard; Mexican SEDENA/SEMAR-specific table NOT YET COLLECTED",
+      "rating": "C2",
+      "source": "MercadoSeguridad.mx (5 Oct 2026, citing NATO); Flightdemy (7 Jun 2025, ICAO table)",
+      "sourceDate": "2026-10-05",
+      "englishKeywords": [
+        "phonetic alphabet",
+        "spelling alphabet",
+        "nato alphabet",
+        "icao alphabet",
+        "alpha bravo charlie",
+        "spell by radio",
+        "radio spelling"
+      ]
+    },
+    {
+      "lang": "es",
+      "variants": [],
+      "added": "2026-12-11",
+      "updated": "2026-12-11",
+      "tag": "OBSERVED",
+      "confidence": "Moderate",
+      "drift": "Published CB lists disagree on lower numbers, and one number can mean different things by agency (DHS 2008 guide: 10-88). Jalisco's state public-security body classified its operational claves as reserved for 10 years in 2009. No official Mexican police clave list was found for Chihuahua or Juárez.",
+      "literal": "lit. \"code 10\"",
+      "notes": "Reference for radio-traffic recognition only. Treat any police claves lists on Scribd/forums as unverified.",
+      "id": "lx-codigo-10-banda-civil",
+      "term": "código 10 (10-4 / 10-20 / 10-9 / 10-0 \"tirar los ceros\")",
+      "gloss": "civil-band (CB) trucker radio 10-codes: 10-4 acknowledged; 10-20 location; 10-9 repeat message; 10-0 caution",
+      "category": "MEXICAN MILITARY & SECURITY RADIO CODES",
+      "group": "(b) Civil-band trucker 10-codes — NOT a police or military code",
+      "region": "Mexico — civil-band (27 MHz) users; no Chihuahua/Juárez police list found",
+      "rating": "C2",
+      "source": "Transportes y Turismo (28 Jun 2022); MercadoSeguridad.mx (5 Oct 2026, compares TyT 2022 and Transporte.mx 2023)",
+      "sourceDate": "2026-10-05",
+      "englishKeywords": [
+        "10 code",
+        "ten code",
+        "radio code",
+        "received",
+        "acknowledged",
+        "roger",
+        "location",
+        "position",
+        "repeat message",
+        "caution",
+        "trucker code",
+        "cb radio"
+      ]
+    },
+    {
+      "lang": "es",
+      "variants": [],
+      "added": "2026-12-11",
+      "updated": "2026-12-11",
+      "tag": "OBSERVED",
+      "confidence": "Moderate",
+      "drift": "Trucker CB usage; not an official police clave.",
+      "literal": "lit. \"ten-two hundred\"",
+      "notes": "Listed as 'Policía, patrulla o solicitar policía' (TyT) and 'Policía en, patrulla en' (Transporte.mx).",
+      "id": "lx-10-200-policia",
+      "term": "10-200",
+      "gloss": "civil-band jargon for police, a patrol unit, or a request for police",
+      "category": "MEXICAN MILITARY & SECURITY RADIO CODES",
+      "group": "(b) Civil-band trucker 10-codes — NOT a police or military code",
+      "region": "Mexico — civil-band (27 MHz) users",
+      "rating": "C2",
+      "source": "Transportes y Turismo (28 Jun 2022); MercadoSeguridad.mx (5 Oct 2026)",
+      "sourceDate": "2026-10-05",
+      "englishKeywords": [
+        "police",
+        "patrol",
+        "police unit",
+        "police car",
+        "police nearby",
+        "request police",
+        "cops"
+      ]
+    },
+    {
+      "lang": "es",
+      "variants": [],
+      "added": "2026-12-11",
+      "updated": "2026-12-11",
+      "tag": "OBSERVED",
+      "confidence": "Low",
+      "drift": "Single trial witness, 2010-era network; current numbering NOT YET COLLECTED.",
+      "literal": "lit. \"radio one / radio 51\"",
+      "notes": "A telecom contractor testified the network used a digital radio system; leaders were addressed by radio number (example in testimony: radio 1 and radio 51) when passing orders.",
+      "id": "lx-radio-numerico-la-linea-ba",
+      "term": "radio uno / radio 51 (indicativo numérico)",
+      "gloss": "numeric radio IDs used as call signs on the 2010 La Línea / Barrio Azteca radio network",
+      "category": "MEXICAN MILITARY & SECURITY RADIO CODES",
+      "group": "(c) Cartel radio call-signs — La Línea / Barrio Azteca (2010 trial testimony)",
+      "region": "Juárez–El Paso Corridor (La Línea / Barrio Azteca)",
+      "rating": "B3",
+      "source": "UPI (11 Feb 2014) and El Paso Times (11 Feb 2014), one trial testimony",
+      "sourceDate": "2014-02-11",
+      "englishKeywords": [
+        "radio number",
+        "radio id",
+        "callsign",
+        "call sign",
+        "radio call sign",
+        "numbered radio",
+        "radio network",
+        "cartel radio"
+      ]
+    },
+    {
+      "lang": "es",
+      "variants": [],
+      "added": "2026-12-11",
+      "updated": "2026-12-11",
+      "tag": "OBSERVED",
+      "confidence": "Low",
+      "drift": "Color terms are common; require lookout/radio context. Single local report.",
+      "literal": "lit. \"the greens / the blues\"",
+      "notes": "A suspected lookout's phone held audio about movements of 'los verdes' and 'los azules'.",
+      "id": "lx-verdes-azules",
+      "term": "los verdes / los azules",
+      "gloss": "\"verdes\" = soldiers and marines; \"azules\" = state police (halcón audio)",
+      "category": "MEXICAN MILITARY & SECURITY RADIO CODES",
+      "group": "(c) Lookout terms for security forces",
+      "region": "Veracruz (Cardel); Juárez use NOT YET COLLECTED",
+      "rating": "C3",
+      "source": "e-veracruz (15 Aug 2020)",
+      "sourceDate": "2020-08-15",
+      "englishKeywords": [
+        "soldiers",
+        "soldier",
+        "marines",
+        "military",
+        "army",
+        "state police",
+        "police",
+        "greens",
+        "blues",
+        "security forces",
+        "troops"
+      ]
+    },
+    {
+      "lang": "es",
+      "variants": [],
+      "added": "2026-12-11",
+      "updated": "2026-12-11",
+      "tag": "OBSERVED",
+      "confidence": "Low",
+      "drift": "Witness testimony; era 2000s–2010s; use in current Juárez traffic NOT YET COLLECTED.",
+      "literal": "lit. \"big shoes\"",
+      "notes": "Vicente Zambada Niebla testified the term referred to high-ranking military and soldiers.",
+      "id": "lx-zapatones",
+      "term": "zapatones",
+      "gloss": "senior military officers and soldiers (Sinaloa Cartel code term in bribery testimony)",
+      "category": "MEXICAN MILITARY & SECURITY RADIO CODES",
+      "group": "(c) Cartel code terms for security forces",
+      "region": "Mexico — Sinaloa Cartel (U.S. v. Guzmán trial testimony)",
+      "rating": "B3",
+      "source": "Diario Basta! reprint of La Razón (8 Jan 2020), trial testimony of 3 Jan 2019",
+      "sourceDate": "2020-01-08",
+      "englishKeywords": [
+        "soldiers",
+        "military officers",
+        "army officers",
+        "military",
+        "army",
+        "generals",
+        "troops"
+      ]
+    },
+    {
+      "lang": "es",
+      "variants": [],
+      "added": "2026-12-11",
+      "updated": "2026-12-11",
+      "tag": "OBSERVED",
+      "confidence": "Low",
+      "drift": "Ordinary word; the federal highway police force has since been folded into the Guardia Nacional.",
+      "literal": "lit. \"cougar\"",
+      "notes": "Jesús Zambada testified 'Puma' referred to federal highway police paid to let ground shipments pass.",
+      "id": "lx-puma-policia-federal",
+      "term": "puma",
+      "gloss": "federal highway police (Sinaloa Cartel code term in bribery testimony)",
+      "category": "MEXICAN MILITARY & SECURITY RADIO CODES",
+      "group": "(c) Cartel code terms for security forces",
+      "region": "Mexico — Sinaloa Cartel (U.S. v. Guzmán trial testimony)",
+      "rating": "B3",
+      "source": "Diario Basta! reprint of La Razón (8 Jan 2020), trial testimony of 15 Nov 2018",
+      "sourceDate": "2020-01-08",
+      "englishKeywords": [
+        "highway police",
+        "federal police",
+        "road police",
+        "federal highway police",
+        "cops"
+      ]
+    },
+    {
+      "lang": "es",
+      "variants": [],
+      "added": "2026-12-11",
+      "updated": "2026-12-11",
+      "tag": "INFERRED",
+      "confidence": "Low",
+      "drift": "Dictionary sense only. Also means other things in other countries. Lookout use is NOT YET COLLECTED.",
+      "literal": "lit. \"guacho\"",
+      "notes": "Crowd-edited dictionary lists 'militar, soldado' for Mexico (sense 15). The Colegio de México dictionary (dem.colmex.mx) blocked automated retrieval; not checked.",
+      "id": "lx-guacho",
+      "term": "guacho / guachos",
+      "gloss": "soldier or militia member (Mexican colloquial)",
+      "category": "MEXICAN MILITARY & SECURITY RADIO CODES",
+      "group": "(c) General Mexican slang — use in lookout radio traffic NOT YET COLLECTED",
+      "region": "Mexico — colloquial",
+      "rating": "D4",
+      "source": "Wiktionary (es), 'guacho', sense 15, Ámbito: México (retrieved 11 Dec 2026)",
+      "sourceDate": "2026-12-11",
+      "englishKeywords": [
+        "soldier",
+        "soldiers",
+        "militiaman",
+        "military",
+        "army",
+        "troops",
+        "private"
+      ]
+    },
+    {
+      "lang": "es",
+      "variants": [],
+      "added": "2026-12-11",
+      "updated": "2026-12-11",
+      "tag": "OBSERVED",
+      "confidence": "Moderate",
+      "drift": "Also an everyday word for any tip. Context decides.",
+      "literal": "lit. \"whistle blast\"",
+      "notes": "Reforma/El Diario headline 'red de narco-pitazos' describes officials and military allegedly alerting criminals to operations (U.S. indictment filed 30 Sep 2026). Glossary blog defines pitazo as a tip-off about incoming operations or movements.",
+      "id": "lx-pitazo",
+      "term": "pitazo / narco-pitazo",
+      "gloss": "tip-off to criminals about security operations or military movements",
+      "category": "MEXICAN MILITARY & SECURITY RADIO CODES",
+      "group": "(c) Alert terms for security-force activity",
+      "region": "Mexico — generic (Nov 2026 reporting on a U.S. indictment of officials and military selling operational alerts)",
+      "rating": "C2",
+      "source": "El Diario / Agencia Reforma (11 Nov 2026); Borderland Beat glossary (Apr 2026, blog)",
+      "sourceDate": "2026-11-11",
+      "englishKeywords": [
+        "tip off",
+        "tip-off",
+        "tipoff",
+        "warning",
+        "alert",
+        "heads up",
+        "leak",
+        "leaked operation",
+        "warning of raid"
+      ]
+    },
+    {
+      "lang": "es",
+      "variants": [],
+      "added": "2026-12-11",
+      "updated": "2026-12-11",
+      "tag": "OBSERVED",
+      "confidence": "Low",
+      "drift": "Allegation from a confidential state prosecutor report; one outlet.",
+      "literal": "lit. \"black Thursday / black weekend\"",
+      "notes": "A detainee reportedly told investigators his group planned the 'fin negro' / 'black fin'. A defendant was sentenced to 28 years on weapons and narcotics counts (FGR, Oct 2026). Last seen 2026-10-03.",
+      "id": "lx-jueves-negro-black-fin",
+      "term": "jueves negro / black fin / fin negro",
+      "gloss": "planned coordinated-attack days against civilians and police attributed to Artistas Asesinos",
+      "category": "VIOLENCE & ROLES",
+      "group": "(f) Current TCO language — Artistas Asesinos (Juárez)",
+      "region": "Ciudad Juárez (Artistas Asesinos, Barrio Azteca-linked)",
+      "rating": "B3",
+      "source": "El Diario de Chihuahua (3 Oct 2026)",
+      "sourceDate": "2026-10-03",
+      "englishKeywords": [
+        "black thursday",
+        "black weekend",
+        "coordinated attack",
+        "attack day",
+        "planned attacks",
+        "attack plan",
+        "violence day"
+      ]
+    },
+    {
+      "lang": "es",
+      "variants": [],
+      "added": "2026-12-11",
+      "updated": "2026-12-11",
+      "tag": "OBSERVED",
+      "confidence": "Low",
+      "drift": "'Por el río' / 'cruzar por el Río Bravo' is plain geographic wording in press and U.S. Embassy warnings, not a documented code.",
+      "literal": "lit. \"hop / jump\"",
+      "notes": "Glossary: used by migrants and coyotes for the leg that crosses the river. Press headline wording 'cruzar por el Río Bravo' seen 11 Jan 2026. Phrases 'por el río' and 'cruzar por el Río Bravo' appear as plain route wording (kept out of the scanner to avoid false hits).",
+      "id": "lx-brinco-del-rio",
+      "term": "brinco / brinco del río",
+      "gloss": "the river-crossing leg of a smuggling trip (jumping the Río Bravo/Rio Grande)",
+      "category": "SMUGGLING & CROSSING ROUTES",
+      "group": "(e) Route & orientation language — river crossing",
+      "region": "MX/US Border — generic (documented South Texas–NE Mexico); Juárez–El Paso use NOT YET COLLECTED",
+      "rating": "B3",
+      "source": "Spener, Trinity University glossary (28 Dec 2009); 24 Horas (11 Jan 2026)",
+      "sourceDate": "2026-01-11",
+      "englishKeywords": [
+        "river crossing",
+        "cross the river",
+        "crossing",
+        "river jump",
+        "jump the river",
+        "cross by river",
+        "rio grande crossing",
+        "rio bravo crossing",
+        "by the river"
+      ]
+    },
+    {
+      "lang": "es",
+      "variants": [],
+      "added": "2026-12-11",
+      "updated": "2026-12-11",
+      "tag": "OBSERVED",
+      "confidence": "Moderate",
+      "drift": "Ordinary word; quoted in press in the fence-cut sense only.",
+      "literal": "lit. \"window\"",
+      "notes": "A U.S. agent described smugglers cutting the fence with a saw to create a 'ventana' and passing migrants in under a minute. Last seen 2026-08-08.",
+      "id": "lx-ventana-malla",
+      "term": "ventana",
+      "gloss": "cut opening in the border fence or mesh used to pass migrants quickly",
+      "category": "SMUGGLING & CROSSING ROUTES",
+      "group": "(e) Route & orientation language — fence breach",
+      "region": "Ciudad Juárez west side — Anapra / San Jerónimo–Santa Teresa fence",
+      "rating": "B3",
+      "source": "El Diario de Juárez (8 Aug 2026)",
+      "sourceDate": "2026-08-08",
+      "englishKeywords": [
+        "window",
+        "fence cut",
+        "cut fence",
+        "fence breach",
+        "breach",
+        "opening in fence",
+        "hole in fence"
+      ]
+    },
+    {
+      "lang": "es",
+      "variants": [],
+      "added": "2026-12-11",
+      "updated": "2026-12-11",
+      "tag": "OBSERVED",
+      "confidence": "Moderate",
+      "drift": "Geographic word, not a code.",
+      "literal": "lit. \"embankment\"",
+      "notes": "Press describes people crawling or hiding on the 'bordo del río Bravo' and smugglers carrying ladders along it. Last seen 2026-04-15.",
+      "id": "lx-bordo",
+      "term": "bordo",
+      "gloss": "raised bank or levee of the Río Bravo where crossers stage, hide and climb",
+      "category": "SMUGGLING & CROSSING ROUTES",
+      "group": "(e) Route & orientation language — key terrain",
+      "region": "Ciudad Juárez — Río Bravo levee (Córdova–Américas, Juan Pablo II, Norzagaray)",
+      "rating": "B2",
+      "source": "El Diario de Juárez (15 Apr 2026; 17 Jan 2026)",
+      "sourceDate": "2026-04-15",
+      "englishKeywords": [
+        "levee",
+        "river bank",
+        "riverbank",
+        "embankment",
+        "river levee",
+        "staging area",
+        "river edge"
+      ]
+    },
+    {
+      "lang": "es",
+      "variants": [],
+      "added": "2026-12-11",
+      "updated": "2026-12-11",
+      "tag": "OBSERVED",
+      "confidence": "Low",
+      "drift": "Everyday word for people who give rides.",
+      "literal": "lit. \"ride-givers\"",
+      "notes": "Migrants described running to 'raiteros' who collect them in vehicles after crossing. Last seen 2026-04-15.",
+      "id": "lx-raiteros",
+      "term": "raiteros",
+      "gloss": "drivers who pick up migrants after they cross the wall or river",
+      "category": "SMUGGLING & CROSSING ROUTES",
+      "group": "(d) Migrant-smuggler language",
+      "region": "Juárez–El Paso Corridor (as described by migrants)",
+      "rating": "B3",
+      "source": "El Diario de Juárez (15 Apr 2026)",
+      "sourceDate": "2026-04-15",
+      "englishKeywords": [
+        "pickup driver",
+        "pick up driver",
+        "drivers",
+        "ride",
+        "rides",
+        "transporter",
+        "getaway driver",
+        "load driver"
+      ]
+    },
+    {
+      "lang": "es",
+      "variants": [],
+      "added": "2026-12-11",
+      "updated": "2026-12-11",
+      "tag": "OBSERVED",
+      "confidence": "Moderate",
+      "drift": "Also used by authorities for protected houses; context decides.",
+      "literal": "lit. \"safe house\"",
+      "notes": "A coyote took a couple to a 'casa de seguridad', moved them near Anapra the next day, then guided them by phone. Last seen 2026-11-21.",
+      "id": "lx-casa-de-seguridad",
+      "term": "casa de seguridad",
+      "gloss": "stash house where smugglers hold migrants before crossing",
+      "category": "SMUGGLING & CROSSING ROUTES",
+      "group": "(d) Migrant-smuggler language",
+      "region": "Ciudad Juárez — Anapra / west side (Nov 2026 case)",
+      "rating": "B2",
+      "source": "El Diario de Juárez (21 Nov 2026)",
+      "sourceDate": "2026-11-21",
+      "englishKeywords": [
+        "stash house",
+        "safe house",
+        "drop house",
+        "holding house",
+        "hideout",
+        "safehouse",
+        "migrant house"
+      ]
+    },
+    {
+      "lang": "es",
+      "variants": [],
+      "added": "2026-12-11",
+      "updated": "2026-12-11",
+      "tag": "UNVERIFIED",
+      "confidence": "Low",
+      "drift": "Allegation; charges only. Sources are anonymous.",
+      "literal": "lit. \"VIP pass\"",
+      "notes": "Press reports a federal investigation into 'VIP' passes allegedly involving a U.S. officer and municipal police; the defendant was charged, not convicted. Last seen 2026-12-09.",
+      "id": "lx-pase-vip",
+      "term": "pase VIP",
+      "gloss": "alleged paid preferential crossing through a port of entry with official complicity (up to US$18,000)",
+      "category": "SMUGGLING & CROSSING ROUTES",
+      "group": "(d) Migrant-smuggler language",
+      "region": "Ciudad Juárez–El Paso (FGR case 424/2025)",
+      "rating": "C3",
+      "source": "El Diario de Juárez (9 Dec 2026)",
+      "sourceDate": "2026-12-09",
+      "englishKeywords": [
+        "vip pass",
+        "paid crossing",
+        "bribed crossing",
+        "corrupt crossing",
+        "preferential crossing",
+        "port of entry bribe",
+        "express crossing"
+      ]
+    },
+    {
+      "lang": "es",
+      "variants": [],
+      "added": "2026-12-11",
+      "updated": "2026-12-11",
+      "tag": "INFERRED",
+      "confidence": "Low",
+      "drift": "Meanings inferred from advert context; each is also an ordinary word.",
+      "literal": "lit. \"departure / pass / pull\"",
+      "notes": "Adverts quoted: 'Salida todo el mes de enero … confirmar la pasada', 'Jale garantizado por Cd. Juárez'. Last seen 2025-12-29.",
+      "id": "lx-salida-pasada-jale",
+      "term": "salida / pasada / jale",
+      "gloss": "smuggler-advert vocabulary: scheduled departure (salida), a crossing (pasada), the smuggling job (jale)",
+      "category": "SMUGGLING & CROSSING ROUTES",
+      "group": "(d) Migrant-smuggler language",
+      "region": "Ciudad Juárez (social-media adverts)",
+      "rating": "B3",
+      "source": "El Diario de Juárez (29 Dec 2025)",
+      "sourceDate": "2025-12-29",
+      "englishKeywords": [
+        "departure",
+        "crossing date",
+        "crossing",
+        "trip",
+        "smuggling job",
+        "job",
+        "run",
+        "scheduled crossing",
+        "pass"
+      ]
+    },
+    {
+      "lang": "es",
+      "variants": [],
+      "added": "2026-12-11",
+      "updated": "2026-12-11",
+      "tag": "INFERRED",
+      "confidence": "Low",
+      "drift": "Ordinary word. A coded sense (a group or load of migrants) is NOT YET COLLECTED in any citable source; do not read it as a code without other smuggling terms.",
+      "literal": "lit. \"trip / to travel\"",
+      "notes": "Press: 'Quién más para viajar este año'; fares depend on where 'el viaje' starts. Last seen 2025-12-29.",
+      "id": "lx-viaje",
+      "term": "viaje / viajar",
+      "gloss": "trip or journey (ordinary word used in smuggler adverts for the crossing journey)",
+      "category": "SMUGGLING & CROSSING ROUTES",
+      "group": "(d) Migrant-smuggler language",
+      "region": "Ciudad Juárez (social-media adverts)",
+      "rating": "D4",
+      "source": "El Diario de Juárez (29 Dec 2025)",
+      "sourceDate": "2025-12-29",
+      "englishKeywords": [
+        "trip",
+        "journey",
+        "crossing trip",
+        "crossing",
+        "travel",
+        "smuggling trip",
+        "run"
+      ]
+    },
+    {
+      "lang": "es",
+      "variants": [],
+      "added": "2026-12-11",
+      "updated": "2026-12-11",
+      "tag": "OBSERVED",
+      "confidence": "Low",
+      "drift": "Language reference only; documents how migrants refer to enforcement.",
+      "literal": "lit. \"migra / immigration / dog pound\"",
+      "notes": "Glossary: migra and migración are migrant colloquialisms for the Border Patrol; perrera is the apprehension van.",
+      "id": "lx-migra-perrera",
+      "term": "migra / inmigración / perrera",
+      "gloss": "U.S. Border Patrol (migra, inmigración); Border Patrol transport van (perrera)",
+      "category": "SMUGGLING & CROSSING ROUTES",
+      "group": "(d) Migrant-smuggler language",
+      "region": "MX/US Border — documented South Texas–NE Mexico (Spener)",
+      "rating": "B3",
+      "source": "Spener, Trinity University glossary (28 Dec 2009)",
+      "sourceDate": "2009-12-28",
+      "englishKeywords": [
+        "border patrol",
+        "immigration",
+        "immigration agents",
+        "patrol van",
+        "police van",
+        "enforcement",
+        "agents"
+      ]
+    },
+    {
+      "lang": "es",
+      "variants": [],
+      "added": "2026-12-11",
+      "updated": "2026-12-11",
+      "tag": "OBSERVED",
+      "confidence": "Moderate",
+      "drift": "Ordinary words.",
+      "literal": "lit. \"the other side / sentry box\"",
+      "notes": "Glossary definitions, plus a Nov 2026 migrant quote 'del otro lado del muro'. Last seen 2026-11-21.",
+      "id": "lx-otro-lado-garita",
+      "term": "el otro lado / garita",
+      "gloss": "\"the other side\" = the United States; garita = inspection station or port of entry",
+      "category": "SMUGGLING & CROSSING ROUTES",
+      "group": "(e) Route & orientation language — direction",
+      "region": "MX/US Border — Generic; confirmed in Ciudad Juárez reporting (Nov 2026)",
+      "rating": "B2",
+      "source": "Spener, Trinity University glossary (28 Dec 2009); El Diario de Juárez (21 Nov 2026)",
+      "sourceDate": "2026-11-21",
+      "englishKeywords": [
+        "other side",
+        "the us",
+        "united states",
+        "port of entry",
+        "inspection station",
+        "checkpoint",
+        "bridge crossing",
+        "crossing point"
+      ]
+    },
+    {
+      "lang": "es",
+      "variants": [],
+      "added": "2026-12-11",
+      "updated": "2026-12-11",
+      "tag": "OBSERVED",
+      "confidence": "Moderate",
+      "drift": "Plain phrases; value is in the route they name.",
+      "literal": "lit. \"through the hills / over the wall / through the tunnel\"",
+      "notes": "Adverts offer crossings through hills, wall, fence, tunnels, storm drains, ports of entry and by air; Nov 2026 case: guided by phone through the Anapra hills. Last seen 2026-11-21.",
+      "id": "lx-por-cerros-muro-tunel",
+      "term": "por los cerros / por el muro / por el túnel",
+      "gloss": "route-method phrases in smuggler offers: through the hills, over the wall, via tunnel or storm drain",
+      "category": "SMUGGLING & CROSSING ROUTES",
+      "group": "(e) Route & orientation language — methods",
+      "region": "Ciudad Juárez — Anapra / Cristo Rey hills and urban belt",
+      "rating": "B2",
+      "source": "El Diario de Juárez (29 Dec 2025; 21 Nov 2026)",
+      "sourceDate": "2026-11-21",
+      "englishKeywords": [
+        "through the hills",
+        "over the wall",
+        "tunnel",
+        "storm drain",
+        "drain",
+        "route",
+        "routes",
+        "crossing methods",
+        "climb the wall",
+        "ladder"
+      ]
     }
-  ]
+  ],
+  "categoryNotes": {
+    "MEXICAN MILITARY & SECURITY RADIO CODES": "No official Mexican military or police radio code list was found in open sources. Codes vary by state, agency and era, and agencies keep their claves unpublished (Jalisco classified its list in 2009). Entries are grouped: (a) standard alphabets, (b) civil-band trucker codes that are NOT police or military codes, (c) cartel lookout and alert terms for security forces. Circular reprints count as one source.",
+    "SMUGGLING & CROSSING ROUTES": "Migrant-smuggler (coyote/pollero) and route language for the El Paso–Juárez corridor. Groups: (d) smuggler language, (e) route and orientation language. Ordinary words are flagged; a term is not a code unless its source says so."
+  }
 }

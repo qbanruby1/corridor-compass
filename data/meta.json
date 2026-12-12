@@ -1,9 +1,18 @@
 {
   "app": "Paso del Norte // Corridor Compass",
-  "edition": "1.2.0",
-  "lastUpdated": "2026-12-11T15:40:00-07:00",
+  "edition": "1.3.0",
+  "lastUpdated": "2026-12-11T22:50:00-07:00",
   "staleAfterDays": 180,
   "changelog": [
+    {
+      "version": "1.3.0",
+      "date": "2026-12-11",
+      "changes": [
+        "Added English-to-Spanish lexicon search: type what you think a term means (soldiers, stash house, crossing) and find the Spanish word. Matches English meanings and curated English keywords, tolerates plurals and small typos, and ranks the closest meaning first. Every term now carries English keywords.",
+        "Added two lexicon categories: Mexican military & security radio codes (alphabet, civil-band 10-codes, cartel lookout terms for security forces) and Smuggling & crossing routes (smuggler language and route/orientation terms for the El Paso–Juárez corridor). No official Mexican military or police radio code list exists in open sources; each entry is labeled by group, sourced and Admiralty-rated.",
+        "Refreshed current Juárez west-side language (Anapra, Cristo Rey, river bank) with last-seen dates and sources."
+      ]
+    },
     {
       "version": "1.2.0",
       "date": "2026-12-11",
