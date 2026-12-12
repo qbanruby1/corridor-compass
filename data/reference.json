@@ -207,5 +207,183 @@
         "OBSERVED vs. INFERRED tagged; likelihood uses ATP 2-33.4 Fig. C-1 first-row terms with Confidence separate."
       ]
     }
-  ]
+  ],
+  "opPicture": {
+    "asOf": "2026-12-12",
+    "title": "Operational picture · local corridor (El Paso–Ciudad Juárez, west side emphasis)",
+    "bluf": "On the west side of the local corridor, smuggling crews use Puerto de Anapra, the San Jerónimo road fence line and the hills toward Cristo Rey, while fentanyl moves mainly through the land ports. La Línea remains the main plaza organization facing El Paso, contested by Sinaloa-aligned cells.",
+    "actors": [
+      {
+        "name": "La Línea / Juárez Cartel (with Barrio Azteca)",
+        "role": "Main plaza organization facing El Paso; contests Los Cabrera (Mayos-linked) in the Aldama–Ojinaga–Coyame corridor.",
+        "tco": "TCO-01",
+        "eisp": "OBSERVED",
+        "basis": "TCO profile TCO-01 (sourced in the TCO drawer)"
+      },
+      {
+        "name": "Sinaloa-aligned cells (Los Mayos via Artistas Asesinos and Mexicles; Los Cabrera)",
+        "role": "Operate in Juárez through street cells and in Ojinaga / Valle de Juárez through Los Cabrera.",
+        "tco": "TCO-03",
+        "eisp": "OBSERVED",
+        "basis": "TCO profile TCO-03"
+      },
+      {
+        "name": "Smuggling crews (coyotes, polleros, guías)",
+        "role": "Charge about USD 5,000 to cross from Juárez to Sunland Park; use safe houses; guide by phone after leaving migrants at the wall.",
+        "act": "ACT-02",
+        "eisp": "OBSERVED",
+        "basis": "El Diario de Juárez, 21 Nov 2026 (B2)"
+      },
+      {
+        "name": "CJNG",
+        "role": "Transnational; El Paso stolen-vehicle and precursor nexus. Claims of a La Línea–CJNG alliance are C3 and kept out of judgments.",
+        "tco": "TCO-02",
+        "eisp": "OBSERVED",
+        "basis": "TCO profile TCO-02; alliance claim UNVERIFIED (C3)"
+      }
+    ],
+    "terrain": [
+      {
+        "name": "Río Bravo / Rio Grande",
+        "note": "The boundary on the river is the middle of the channel; west of the river the boundary is marked by monuments, such as the one on the Anapra mesa.",
+        "source": "El Diario de Juárez, 8 Aug 2026 (B2)",
+        "terms": [
+          "lx-brinco-del-rio",
+          "lx-bordo"
+        ]
+      },
+      {
+        "name": "Puerto de Anapra and the Anapra hills",
+        "note": "Walking route used after crews leave migrants at the wall (Nov 2026); FGR search on Av. Rancho Anapra (Oct 2026).",
+        "act": "ACT-02",
+        "terms": [
+          "lx-por-cerros-muro-tunel",
+          "lx-casa-de-seguridad"
+        ]
+      },
+      {
+        "name": "San Jerónimo–Anapra road fence line",
+        "note": "Crews cut \"ventanas\" in the old fence; a 30-ft wall section began replacing it in Aug 2026.",
+        "act": "ACT-03",
+        "terms": [
+          "lx-ventana-malla"
+        ]
+      },
+      {
+        "name": "Cristo Rey mountain",
+        "note": "Named in Nov 2026 reporting as a hiding place during phone-guided crossings. Not pinned on this map.",
+        "act": "ACT-02",
+        "terms": [
+          "lx-coyote-pollero-guia"
+        ]
+      },
+      {
+        "name": "Land ports of entry (6)",
+        "note": "Santa Teresa, Paso del Norte, Stanton–Lerdo, Bridge of the Americas, Ysleta–Zaragoza, Tornillo. Open the map for Mexican and U.S. panels and wait times.",
+        "ports": [
+          "PORT-STT",
+          "PORT-PDN",
+          "PORT-STL",
+          "PORT-BOTA",
+          "PORT-YSZ",
+          "PORT-TOR"
+        ],
+        "terms": [
+          "lx-otro-lado-garita"
+        ]
+      },
+      {
+        "name": "River levee and canal (\"bordo\")",
+        "note": "Lexicon term for the river bank used by smugglers. Canal and levee geometry NOT YET COLLECTED.",
+        "terms": [
+          "lx-bordo"
+        ]
+      }
+    ],
+    "indicators": [
+      {
+        "text": "Lookouts reporting security-force movements or tip-offs",
+        "terms": [
+          "lx-halcon-halcones-exploradores-punteros",
+          "lx-pitazo",
+          "lx-verdes-azules",
+          "lx-guacho",
+          "lx-zapatones"
+        ]
+      },
+      {
+        "text": "Fence breaches or new crossing points on the west side",
+        "terms": [
+          "lx-ventana-malla",
+          "lx-por-cerros-muro-tunel",
+          "lx-brinco-del-rio"
+        ]
+      },
+      {
+        "text": "Smuggling logistics: pickups, safe houses, trips and paid passes",
+        "terms": [
+          "lx-raiteros",
+          "lx-casa-de-seguridad",
+          "lx-viaje",
+          "lx-salida-pasada-jale",
+          "lx-pase-vip"
+        ]
+      },
+      {
+        "text": "Plaza control and pressure (control claims, raids, retaliation days)",
+        "terms": [
+          "lx-plaza-jefe-de-plaza-calentar-la-plaza",
+          "lx-la-linea-la-empresa",
+          "lx-abatidos-en-flagrancia-cateos",
+          "lx-jueves-negro-black-fin"
+        ]
+      },
+      {
+        "text": "References to U.S. immigration enforcement in smuggler talk",
+        "terms": [
+          "lx-migra-perrera"
+        ]
+      }
+    ],
+    "judgments": [
+      {
+        "text": "Smuggling crews keep using the Anapra hills and the San Jerónimo road toward Cristo Rey through 31 Mar 2027.",
+        "likelihood": "Likely (55–80%)",
+        "confidence": "Moderate",
+        "warrant": "Two El Diario de Juárez reports (Aug and Nov 2026, B2) describe the same terrain. Single outlet, no official route counts, and the new wall section could shift routes."
+      },
+      {
+        "text": "Fentanyl keeps moving mainly through the land ports rather than between them through 31 Mar 2027.",
+        "likelihood": "Very likely (80–95%)",
+        "confidence": "Moderate",
+        "warrant": "CBP El Paso FY2026 seizure reporting and the Oct 2026 CBP statement (A1). Seizures measure enforcement, not total flow."
+      }
+    ],
+    "gaps": [
+      {
+        "text": "Crossing counts by route on the west side",
+        "owner": "CBP public data; FGE Chihuahua"
+      },
+      {
+        "text": "Plaza boundaries between La Línea and Sinaloa-aligned cells on the west side",
+        "owner": "FGE Chihuahua; SSPE; local press"
+      },
+      {
+        "text": "Exact places for Calle Jaiba, Lomas de Poleo and the fence breaches",
+        "owner": "OSM / INEGI; municipal cadastre"
+      },
+      {
+        "text": "Mexican-side port hours and lanes",
+        "owner": "ANAM; Fideicomiso de Puentes Fronterizos de Chihuahua"
+      },
+      {
+        "text": "Smuggler reaction to the new wall section (route shifts, prices)",
+        "owner": "Juárez press monitoring"
+      },
+      {
+        "text": "Size and structure of the lookout network on the west side",
+        "owner": "SSPM Juárez; FGE Chihuahua"
+      }
+    ]
+  }
 }

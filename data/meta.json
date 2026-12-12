@@ -1,9 +1,16 @@
 {
   "app": "Paso del Norte // Corridor Compass",
-  "edition": "1.3.2",
-  "lastUpdated": "2026-12-12T00:30:00-07:00",
+  "edition": "1.3.3",
+  "lastUpdated": "2026-12-12T01:15:00-07:00",
   "staleAfterDays": 180,
   "changelog": [
+    {
+      "version": "1.3.3",
+      "date": "2026-12-12",
+      "changes": [
+        "New PICTURE view: operational picture of the local corridor with actors, key terrain linked to the map, a dated pattern of activity, indicators linked to lexicon terms, key judgments (likelihood and confidence stated separately) and gaps marked NOT YET COLLECTED."
+      ]
+    },
     {
       "version": "1.3.2",
       "date": "2026-12-12",
