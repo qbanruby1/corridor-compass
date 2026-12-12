@@ -873,5 +873,103 @@
         }
       }
     }
+  },
+  "activity": [
+    {
+      "id": "ACT-01",
+      "date": "2026-10-23",
+      "title": "FGR search warrant executed at a house on Av. Rancho Anapra; two detained",
+      "category": "Enforcement action",
+      "region": "Puerto de Anapra, Ciudad Juárez (AREA-NM, Anapra)",
+      "es": "…se reportó una movilización de unidades de la FGR… en la avenida Rancho Anapra, entre las calles Raya y Rémora.",
+      "en": "A deployment of FGR units was reported on Rancho Anapra avenue, between Raya and Rémora streets.",
+      "text": "Federal prosecutors (FGR) posted search authorization folio 230/2026 covering two addresses (colonia Felipe Ángeles and Anapra).",
+      "source": "Calibre 800, \"Cateo en casa de la col. Anapra deja dos detenidos\"",
+      "url": "https://www.calibre800.com/2026/10/23/cateo-en-casa-de-la-col-anapra-deja-dos-detenidos/",
+      "rating": "B3",
+      "eisp": "OBSERVED",
+      "pin": {
+        "lat": 31.774819,
+        "lng": -106.556754,
+        "basis": "Road point for \"Calle Rancho Anapra\" (OSM way 443129131, OpenStreetMap via Nominatim). Marks the named avenue, not the house.",
+        "url": "https://www.openstreetmap.org/way/443129131"
+      }
+    },
+    {
+      "id": "ACT-02",
+      "date": "2026-11-21",
+      "title": "Phone-guided crossings through the Anapra hills toward Cristo Rey; coyote safe house",
+      "category": "Smuggling method / route",
+      "region": "Anapra hills and Cristo Rey (AREA-NM, Anapra)",
+      "es": "Después de caminar solos entre los cerros de Anapra, “Ana” y “Juan”, trataron de esconderse en la montaña de Cristo Rey mientras esperaban otra llamada del “coyote”…",
+      "en": "After walking alone through the Anapra hills, \"Ana\" and \"Juan\" tried to hide on Cristo Rey mountain while waiting for another call from the coyote…",
+      "text": "Migrants said a coyote charged USD 5,000 to cross them from Juárez to Sunland Park, held them in a safe house, then left them at the wall and guided them by phone.",
+      "source": "El Diario de Juárez, \"Guían coyotes a migrantes a través de un celular\"",
+      "url": "https://diario.mx/juarez/2026/nov/21/guian-coyotes-a-migrantes-a-traves-de-un-celular-1149776.html",
+      "rating": "B2",
+      "eisp": "OBSERVED",
+      "pin": {
+        "lat": 31.77444444,
+        "lng": -106.56,
+        "basis": "Puerto de Anapra settlement point (Wikidata Q4751586, P625). Marks the neighborhood, not the route.",
+        "url": "https://www.wikidata.org/wiki/Q4751586"
+      }
+    },
+    {
+      "id": "ACT-03",
+      "date": "2026-08-08",
+      "title": "Coyotes cut \"ventanas\" in the fence along the Anapra–San Jerónimo road",
+      "category": "Crossing method",
+      "region": "Carretera Anapra–San Jerónimo (AREA-NM, Anapra, San Jerónimo)",
+      "es": "…arribaban a la malla fronteriza ubicada sobre la carretera Anapra-Jerónimo, utilizaban una sierra para cortar el metal y creaban una “ventana”…",
+      "en": "…they reached the border fence along the Anapra–Jerónimo road, used a saw to cut the metal and made a \"window\"…",
+      "text": "Reported as the main reason the old 18-ft fence between Santa Teresa and Juárez is being replaced with a 30-ft wall.",
+      "source": "El Diario de Juárez, \"Cruzaban a migrantes en menos de un minuto\"",
+      "url": "https://diario.mx/juarez/2026/aug/08/cruzaban-a-migrantes-en-menos-de-un-minuto-1132219.html",
+      "rating": "B2",
+      "eisp": "OBSERVED",
+      "pin": {
+        "lat": 31.7797359,
+        "lng": -106.5835832,
+        "basis": "Road point for \"Carretera San Jerónimo-Anapra\" (OSM way 152735881, OpenStreetMap via Nominatim). Marks the named road, not a breach site.",
+        "url": "https://www.openstreetmap.org/way/152735881"
+      }
+    },
+    {
+      "id": "ACT-04",
+      "date": "2025-12-03",
+      "title": "Six bound over for kidnapping and murder; victim held on calle Jaiba, Puerto Anapra",
+      "category": "Violence",
+      "region": "Puerto Anapra / Lomas de Poleo (AREA-NM, Anapra)",
+      "es": "…el 13 de julio de 2025 levantaron a la víctima… y la llevaron a una casa de la calle Jaiba, en la colonia Puerto Anapra.",
+      "en": "…on 13 July 2025 they abducted the victim… and took them to a house on Jaiba street in the Puerto Anapra neighborhood.",
+      "text": "The body was left in Lomas de Poleo in July 2025; a judge bound six men over for trial.",
+      "source": "Norte Digital, \"Vinculan a proceso a seis presuntos responsables por secuestro y asesinato en Lomas de Poleo\"",
+      "url": "https://nortedigital.mx/vinculan-a-proceso-a-seis-presuntos-responsables-por-secuestro-y-asesinato-en-lomas-de-poleo/",
+      "rating": "B2",
+      "eisp": "OBSERVED",
+      "pin": {
+        "lat": 31.77444444,
+        "lng": -106.56,
+        "basis": "Puerto de Anapra settlement point (Wikidata Q4751586, P625). Calle Jaiba and Lomas de Poleo points NOT YET COLLECTED.",
+        "url": "https://www.wikidata.org/wiki/Q4751586"
+      }
+    },
+    {
+      "id": "ACT-05",
+      "date": "2026-12-09",
+      "title": "Arrest reveals smugglers selling \"pases VIP\"",
+      "category": "Smuggling method",
+      "region": "Ciudad Juárez (AREA-URBAN)",
+      "text": "Juárez arrest case describing paid \"VIP passes\" offered by smugglers. Place within the city NOT YET COLLECTED, so no map pin.",
+      "source": "El Diario de Juárez, \"Revela detención pases VIP de polleros\"",
+      "url": "https://diario.mx/juarez/2026/dec/09/revela-detencion-pases-vip-de-polleros-1152417.html",
+      "rating": "C3",
+      "eisp": "UNVERIFIED",
+      "pin": null
+    }
+  ],
+  "zones": {
+    "note": "Shaded zones are schematic groupings restored from the original corridor SVG (NM border strip, urban port belt, Valle de Juárez). They are not surveyed boundaries, so they appear only on the CORRIDOR SVG, not on the OSM map."
   }
 }

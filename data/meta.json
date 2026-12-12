@@ -1,9 +1,17 @@
 {
   "app": "Paso del Norte // Corridor Compass",
-  "edition": "1.3.1",
-  "lastUpdated": "2026-12-11T23:30:00-07:00",
+  "edition": "1.3.2",
+  "lastUpdated": "2026-12-12T00:30:00-07:00",
   "staleAfterDays": 180,
   "changelog": [
+    {
+      "version": "1.3.2",
+      "date": "2026-12-12",
+      "changes": [
+        "Map layers: restored the shaded corridor zones on the CORRIDOR SVG, added a dated, sourced activity layer for the west side (Anapra, Cristo Rey, San Jerónimo road) and a legend with layer switches.",
+        "Activity is pinned only to cited named places (OSM or Wikidata points) and each pin says what it marks; items without a citable place are listed without a pin. Items older than 90 days are flagged and older than 180 days are marked STALE."
+      ]
+    },
     {
       "version": "1.3.1",
       "date": "2026-12-11",
