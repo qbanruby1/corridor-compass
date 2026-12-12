@@ -1,9 +1,17 @@
 {
   "app": "Paso del Norte // Corridor Compass",
-  "edition": "1.3.3",
-  "lastUpdated": "2026-12-12T01:15:00-07:00",
+  "edition": "1.3.4",
+  "lastUpdated": "2026-12-12T02:30:00-07:00",
   "staleAfterDays": 180,
   "changelog": [
+    {
+      "version": "1.3.4",
+      "date": "2026-12-12",
+      "changes": [
+        "New bottom tab bar: Near me, Search, Map, Picture, Ports and More (Scanner, What's New, Handbook, Reporting, TCOs, Brief). One search box takes Spanish or English.",
+        "Larger tap targets on phones (44 px), light transitions that respect reduced-motion settings, a visible focus ring, and an offline banner when the device has no connection."
+      ]
+    },
     {
       "version": "1.3.3",
       "date": "2026-12-12",
