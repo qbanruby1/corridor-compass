@@ -1,9 +1,18 @@
 {
   "app": "Paso del Norte // Corridor Compass",
-  "edition": "1.3.4",
-  "lastUpdated": "2026-12-12T02:30:00-07:00",
+  "edition": "1.4.0",
+  "lastUpdated": "2026-12-12T03:30:00-07:00",
   "staleAfterDays": 180,
   "changelog": [
+    {
+      "version": "1.4.0",
+      "date": "2026-12-12",
+      "changes": [
+        "Border-wide corridors, west batch: San Diego–Tijuana/Otay/Tecate, Calexico–Mexicali, San Luis–Yuma, Nogales, Douglas–Agua Prieta and Columbus–Palomas, each with cited port points and CBP wait times.",
+        "Near me now names the corridor you are in, or the nearest corridor and its distance; away from the border it says so.",
+        "These corridors carry thin data so far (no activity or Mexican-side detail yet), and the app says so on each one."
+      ]
+    },
     {
       "version": "1.3.4",
       "date": "2026-12-12",

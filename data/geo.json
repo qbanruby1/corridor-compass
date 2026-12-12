@@ -871,6 +871,582 @@
           "lanes_open": "1",
           "update_time": "At 9:00 pm MST"
         }
+      },
+      "250401": {
+        "crossing": "San Ysidro",
+        "hours": "24 hrs/day",
+        "status": "Open",
+        "notice": "",
+        "pvStd": {
+          "operational_status": "delay",
+          "delay_minutes": "30",
+          "lanes_open": "5",
+          "update_time": "At 10:00 pm PST"
+        },
+        "pvReady": {
+          "operational_status": "delay",
+          "delay_minutes": "20",
+          "lanes_open": "9",
+          "update_time": "At 10:00 pm PST"
+        },
+        "pvSentri": {
+          "operational_status": "delay",
+          "delay_minutes": "10",
+          "lanes_open": "6",
+          "update_time": "At 10:00 pm PST"
+        },
+        "pedStd": {
+          "operational_status": "delay",
+          "delay_minutes": "10",
+          "lanes_open": "13",
+          "update_time": "At 10:00 pm PST"
+        },
+        "pedReady": {
+          "operational_status": "no delay",
+          "delay_minutes": "5",
+          "lanes_open": "1",
+          "update_time": "At 10:00 pm PST"
+        },
+        "cvStd": {
+          "operational_status": "N/A",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "cvFast": {
+          "operational_status": "N/A",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        }
+      },
+      "250601": {
+        "crossing": "Otay Mesa Passenger",
+        "hours": "24 hrs/day",
+        "status": "Open",
+        "notice": "Entrance to Ready Lanes is on the far left as you approach the border.  Go to www.getyouhome.gov for more information\r\n\r\nGo to www.GetYouHome.gov for more information.",
+        "pvStd": {
+          "operational_status": "no delay",
+          "delay_minutes": "5",
+          "lanes_open": "2",
+          "update_time": "At 10:00 pm PST"
+        },
+        "pvReady": {
+          "operational_status": "no delay",
+          "delay_minutes": "5",
+          "lanes_open": "2",
+          "update_time": "At 10:00 pm PST"
+        },
+        "pvSentri": {
+          "operational_status": "no delay",
+          "delay_minutes": "0",
+          "lanes_open": "1",
+          "update_time": "At 10:00 pm PST"
+        },
+        "pedStd": {
+          "operational_status": "no delay",
+          "delay_minutes": "0",
+          "lanes_open": "3",
+          "update_time": "At 10:00 pm PST"
+        },
+        "pedReady": {
+          "operational_status": "N/A",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "cvStd": {
+          "operational_status": "N/A",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "cvFast": {
+          "operational_status": "N/A",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        }
+      },
+      "250501": {
+        "crossing": "Tecate",
+        "hours": "6 am-10 pm",
+        "status": "Open",
+        "notice": "",
+        "pvStd": {
+          "operational_status": "delay",
+          "delay_minutes": "40",
+          "lanes_open": "2",
+          "update_time": "At 9:00 pm PST"
+        },
+        "pvReady": {
+          "operational_status": "N/A",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "pvSentri": {
+          "operational_status": "N/A",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "pedStd": {
+          "operational_status": "no delay",
+          "delay_minutes": "5",
+          "lanes_open": "3",
+          "update_time": "At 9:00 pm PST"
+        },
+        "pedReady": {
+          "operational_status": "N/A",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "cvStd": {
+          "operational_status": "Lanes Closed",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "cvFast": {
+          "operational_status": "N/A",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        }
+      },
+      "250302": {
+        "crossing": "Calexico West",
+        "hours": "24 hrs/day",
+        "status": "Open",
+        "notice": "",
+        "pvStd": {
+          "operational_status": "delay",
+          "delay_minutes": "30",
+          "lanes_open": "3",
+          "update_time": "At 10:00 pm PST"
+        },
+        "pvReady": {
+          "operational_status": "delay",
+          "delay_minutes": "30",
+          "lanes_open": "3",
+          "update_time": "At 10:00 pm PST"
+        },
+        "pvSentri": {
+          "operational_status": "no delay",
+          "delay_minutes": "5",
+          "lanes_open": "3",
+          "update_time": "At 10:00 pm PST"
+        },
+        "pedStd": {
+          "operational_status": "delay",
+          "delay_minutes": "15",
+          "lanes_open": "3",
+          "update_time": "At 10:00 pm PST"
+        },
+        "pedReady": {
+          "operational_status": "delay",
+          "delay_minutes": "15",
+          "lanes_open": "3",
+          "update_time": "At 10:00 pm PST"
+        },
+        "cvStd": {
+          "operational_status": "N/A",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "cvFast": {
+          "operational_status": "N/A",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        }
+      },
+      "250301": {
+        "crossing": "Calexico East",
+        "hours": "6 am-10 pm",
+        "status": "Open",
+        "notice": "",
+        "pvStd": {
+          "operational_status": "Lanes Closed",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "pvReady": {
+          "operational_status": "Lanes Closed",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "pvSentri": {
+          "operational_status": "Lanes Closed",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "pedStd": {
+          "operational_status": "Lanes Closed",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "pedReady": {
+          "operational_status": "N/A",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "cvStd": {
+          "operational_status": "Lanes Closed",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "cvFast": {
+          "operational_status": "Lanes Closed",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        }
+      },
+      "260801": {
+        "crossing": "San Luis San Luis I",
+        "hours": "24 hrs/day",
+        "status": "Open",
+        "notice": "A Ready Lane is now open at the San Luis Port of Entry from 6:00 until midnight.  Go to www.getyouhome.gov for more information on Ready Lanes.  Tune in to AM 530 for border crossing information.",
+        "pvStd": {
+          "operational_status": "no delay",
+          "delay_minutes": "5",
+          "lanes_open": "3",
+          "update_time": "At 10:00 pm MST"
+        },
+        "pvReady": {
+          "operational_status": "Lanes Closed",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "pvSentri": {
+          "operational_status": "no delay",
+          "delay_minutes": "5",
+          "lanes_open": "1",
+          "update_time": "At 10:00 pm MST"
+        },
+        "pedStd": {
+          "operational_status": "no delay",
+          "delay_minutes": "5",
+          "lanes_open": "2",
+          "update_time": "At 10:00 pm MST"
+        },
+        "pedReady": {
+          "operational_status": "Lanes Closed",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "cvStd": {
+          "operational_status": "N/A",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "cvFast": {
+          "operational_status": "N/A",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        }
+      },
+      "250201": {
+        "crossing": "Andrade",
+        "hours": "6 am-10 pm",
+        "status": "Open",
+        "notice": "",
+        "pvStd": {
+          "operational_status": "delay",
+          "delay_minutes": "10",
+          "lanes_open": "2",
+          "update_time": "At 9:00 pm PST"
+        },
+        "pvReady": {
+          "operational_status": "N/A",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "pvSentri": {
+          "operational_status": "N/A",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "pedStd": {
+          "operational_status": "no delay",
+          "delay_minutes": "0",
+          "lanes_open": "2",
+          "update_time": "At 9:00 pm PST"
+        },
+        "pedReady": {
+          "operational_status": "N/A",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "cvStd": {
+          "operational_status": "Lanes Closed",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "cvFast": {
+          "operational_status": "N/A",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        }
+      },
+      "260402": {
+        "crossing": "Nogales Mariposa",
+        "hours": "6 am-10 pm",
+        "status": "Open",
+        "notice": "",
+        "pvStd": {
+          "operational_status": "no delay",
+          "delay_minutes": "0",
+          "lanes_open": "6",
+          "update_time": "At 9:00 pm MST"
+        },
+        "pvReady": {
+          "operational_status": "N/A",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "pvSentri": {
+          "operational_status": "N/A",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "pedStd": {
+          "operational_status": "no delay",
+          "delay_minutes": "0",
+          "lanes_open": "2",
+          "update_time": "At 9:00 pm MST"
+        },
+        "pedReady": {
+          "operational_status": "N/A",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "cvStd": {
+          "operational_status": "Lanes Closed",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "cvFast": {
+          "operational_status": "Lanes Closed",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        }
+      },
+      "260401": {
+        "crossing": "Nogales Deconcini",
+        "hours": "24 hrs/day",
+        "status": "Open",
+        "notice": "Ready Lane is open from 6AM - 10PM seven days a week.  Ready Lane is on the left side as you approach the port.\r\nGo to www.GetYouHome.gov for more information.",
+        "pvStd": {
+          "operational_status": "no delay",
+          "delay_minutes": "5",
+          "lanes_open": "3",
+          "update_time": "At 10:00 pm MST"
+        },
+        "pvReady": {
+          "operational_status": "N/A",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "pvSentri": {
+          "operational_status": "no delay",
+          "delay_minutes": "0",
+          "lanes_open": "1",
+          "update_time": "At 10:00 pm MST"
+        },
+        "pedStd": {
+          "operational_status": "no delay",
+          "delay_minutes": "0",
+          "lanes_open": "1",
+          "update_time": "At 10:00 pm MST"
+        },
+        "pedReady": {
+          "operational_status": "N/A",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "cvStd": {
+          "operational_status": "N/A",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "cvFast": {
+          "operational_status": "N/A",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        }
+      },
+      "260101": {
+        "crossing": "Douglas (Raul Hector Castro)",
+        "hours": "24 hrs/day",
+        "status": "Open",
+        "notice": "",
+        "pvStd": {
+          "operational_status": "no delay",
+          "delay_minutes": "5",
+          "lanes_open": "1",
+          "update_time": "At 10:00 pm PST"
+        },
+        "pvReady": {
+          "operational_status": "Lanes Closed",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "pvSentri": {
+          "operational_status": "no delay",
+          "delay_minutes": "5",
+          "lanes_open": "1",
+          "update_time": "At 10:00 pm PST"
+        },
+        "pedStd": {
+          "operational_status": "no delay",
+          "delay_minutes": "5",
+          "lanes_open": "2",
+          "update_time": "At 10:00 pm PST"
+        },
+        "pedReady": {
+          "operational_status": "Lanes Closed",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "cvStd": {
+          "operational_status": "Lanes Closed",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "cvFast": {
+          "operational_status": "N/A",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        }
+      },
+      "260301": {
+        "crossing": "Naco",
+        "hours": "6 am-10 pm",
+        "status": "Open",
+        "notice": "",
+        "pvStd": {
+          "operational_status": "no delay",
+          "delay_minutes": "1",
+          "lanes_open": "1",
+          "update_time": "At 9:00 pm PST"
+        },
+        "pvReady": {
+          "operational_status": "N/A",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "pvSentri": {
+          "operational_status": "N/A",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "pedStd": {
+          "operational_status": "no delay",
+          "delay_minutes": "1",
+          "lanes_open": "1",
+          "update_time": "At 9:00 pm PST"
+        },
+        "pedReady": {
+          "operational_status": "N/A",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "cvStd": {
+          "operational_status": "Lanes Closed",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "cvFast": {
+          "operational_status": "N/A",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        }
+      },
+      "240601": {
+        "crossing": "Columbus",
+        "hours": "24 hrs/day",
+        "status": "Open",
+        "notice": "",
+        "pvStd": {
+          "operational_status": "no delay",
+          "delay_minutes": "5",
+          "lanes_open": "1",
+          "update_time": "At 10:00 pm MST"
+        },
+        "pvReady": {
+          "operational_status": "Lanes Closed",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "pvSentri": {
+          "operational_status": "N/A",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "pedStd": {
+          "operational_status": "no delay",
+          "delay_minutes": "0",
+          "lanes_open": "1",
+          "update_time": "At 10:00 pm MST"
+        },
+        "pedReady": {
+          "operational_status": "N/A",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "cvStd": {
+          "operational_status": "Lanes Closed",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        },
+        "cvFast": {
+          "operational_status": "N/A",
+          "delay_minutes": "",
+          "lanes_open": "",
+          "update_time": ""
+        }
       }
     }
   },
@@ -971,5 +1547,361 @@
   ],
   "zones": {
     "note": "Shaded zones are schematic groupings restored from the original corridor SVG (NM border strip, urban port belt, Valle de Juárez). They are not surveyed boundaries, so they appear only on the CORRIDOR SVG, not on the OSM map."
+  },
+  "corridors": [
+    {
+      "id": "COR-ELP",
+      "name": "El Paso – Ciudad Juárez / Santa Teresa",
+      "batch": "home",
+      "radiusKm": 50,
+      "detailed": true,
+      "center": {
+        "lat": 31.7485,
+        "lng": -106.4514,
+        "basis": "AREA-URBAN reference point"
+      },
+      "pattern": "Ju[aá]rez|El Paso|Santa Teresa|Anapra",
+      "ports": [],
+      "tcos": [
+        "TCO-01",
+        "TCO-02",
+        "TCO-03"
+      ],
+      "dataNote": "Detailed coverage: ports, activity, operational picture and area-tagged lexicon.",
+      "summary": "See PICTURE for the operational picture."
+    },
+    {
+      "id": "COR-SDTJ",
+      "name": "San Diego – Tijuana / Otay / Tecate",
+      "batch": "west",
+      "radiusKm": 45,
+      "pattern": "Tijuana|Baja California|San Diego|Otay|Tecate|San Ysidro",
+      "ports": [
+        {
+          "id": "CP-SY",
+          "name": "San Ysidro",
+          "bwtCode": "250401",
+          "cbpCrossing": "San Ysidro",
+          "hours": "24 hrs/day",
+          "coord": {
+            "lat": 32.54333333,
+            "lng": -117.02972222,
+            "source": "Wikipedia \"San Ysidro Port of Entry\" (pageid 29534792, Q7415402) coordinates",
+            "url": "https://en.wikipedia.org/?curid=29534792",
+            "rating": "B2",
+            "eisp": "OBSERVED",
+            "note": "Port point as published; not a surveyed lane position."
+          },
+          "note": ""
+        },
+        {
+          "id": "CP-OTAY",
+          "name": "Otay Mesa (passenger)",
+          "bwtCode": "250601",
+          "cbpCrossing": "Otay Mesa Passenger",
+          "hours": "24 hrs/day",
+          "coord": {
+            "lat": 32.550602,
+            "lng": -116.938187,
+            "source": "Wikipedia \"Otay Mesa Port of Entry\" (pageid 32169847, Q7108476) coordinates",
+            "url": "https://en.wikipedia.org/?curid=32169847",
+            "rating": "B2",
+            "eisp": "OBSERVED",
+            "note": "Port point as published; not a surveyed lane position."
+          },
+          "note": ""
+        },
+        {
+          "id": "CP-TEC",
+          "name": "Tecate",
+          "bwtCode": "250501",
+          "cbpCrossing": "Tecate",
+          "hours": "6 am-10 pm",
+          "coord": {
+            "lat": 32.57667,
+            "lng": -116.62667,
+            "source": "Wikidata Q5846396 (P625)",
+            "url": "https://www.wikidata.org/wiki/Q5846396",
+            "rating": "B2",
+            "eisp": "OBSERVED",
+            "note": "Port point as published by Wikidata."
+          },
+          "note": ""
+        }
+      ],
+      "tcos": [
+        "TCO-03"
+      ],
+      "tcoBasis": "TCO-03 profile names Baja California.",
+      "dataNote": "Thin data: ports, CBP wait times and links to existing TCO profiles only. Corridor-specific activity, Mexican-side port details and lexicon collection are NOT YET COLLECTED.",
+      "activity": [],
+      "summary": "Ports and CBP wait times only. See the data note.",
+      "center": {
+        "lat": 32.55687,
+        "lng": -116.86486,
+        "basis": "Mean of the cited port points"
+      }
+    },
+    {
+      "id": "COR-CXMX",
+      "name": "Calexico – Mexicali",
+      "batch": "west",
+      "radiusKm": 35,
+      "pattern": "Mexicali|Calexico|Imperial Valley",
+      "ports": [
+        {
+          "id": "CP-CXW",
+          "name": "Calexico West",
+          "bwtCode": "250302",
+          "cbpCrossing": "Calexico West",
+          "hours": "24 hrs/day",
+          "coord": {
+            "lat": 32.665106,
+            "lng": -115.496349,
+            "source": "Wikipedia \"Calexico West Port of Entry\" (pageid 36362444, Q5019556) coordinates",
+            "url": "https://en.wikipedia.org/?curid=36362444",
+            "rating": "B2",
+            "eisp": "OBSERVED",
+            "note": "Port point as published; not a surveyed lane position."
+          },
+          "note": ""
+        },
+        {
+          "id": "CP-CXE",
+          "name": "Calexico East",
+          "bwtCode": "250301",
+          "cbpCrossing": "Calexico East",
+          "hours": "6 am-10 pm",
+          "coord": {
+            "lat": 32.675506,
+            "lng": -115.388675,
+            "source": "Wikipedia \"Calexico East Port of Entry\" (pageid 36350407, Q5019552) coordinates",
+            "url": "https://en.wikipedia.org/?curid=36350407",
+            "rating": "B2",
+            "eisp": "OBSERVED",
+            "note": "Port point as published; not a surveyed lane position."
+          },
+          "note": ""
+        }
+      ],
+      "tcos": [
+        "TCO-03"
+      ],
+      "tcoBasis": "TCO-03 profile names Baja California.",
+      "dataNote": "Thin data: ports, CBP wait times and links to existing TCO profiles only. Corridor-specific activity, Mexican-side port details and lexicon collection are NOT YET COLLECTED.",
+      "activity": [],
+      "summary": "Ports and CBP wait times only. See the data note.",
+      "center": {
+        "lat": 32.67031,
+        "lng": -115.44251,
+        "basis": "Mean of the cited port points"
+      }
+    },
+    {
+      "id": "COR-SLYU",
+      "name": "San Luis – Yuma (incl. Andrade / Los Algodones)",
+      "batch": "west",
+      "radiusKm": 40,
+      "pattern": "San Luis R[ií]o Colorado|San Luis|Yuma|Andrade|Algodones",
+      "ports": [
+        {
+          "id": "CP-SL1",
+          "name": "San Luis I",
+          "bwtCode": "260801",
+          "cbpCrossing": "San Luis San Luis I",
+          "hours": "24 hrs/day",
+          "coord": {
+            "lat": 32.485339,
+            "lng": -114.78212,
+            "source": "Wikipedia \"San Luis Port of Entry\" (pageid 36368381, Q7414758) coordinates",
+            "url": "https://en.wikipedia.org/?curid=36368381",
+            "rating": "B2",
+            "eisp": "OBSERVED",
+            "note": "Port point as published; not a surveyed lane position."
+          },
+          "note": ""
+        },
+        {
+          "id": "CP-AND",
+          "name": "Andrade",
+          "bwtCode": "250201",
+          "cbpCrossing": "Andrade",
+          "hours": "6 am-10 pm",
+          "coord": {
+            "lat": 32.7187,
+            "lng": -114.7277,
+            "source": "Wikipedia \"Andrade Port of Entry\" (pageid 32665348, Q4754676) coordinates",
+            "url": "https://en.wikipedia.org/?curid=32665348",
+            "rating": "B2",
+            "eisp": "OBSERVED",
+            "note": "Port point as published; not a surveyed lane position."
+          },
+          "note": ""
+        }
+      ],
+      "tcos": [
+        "TCO-03"
+      ],
+      "tcoBasis": "TCO-03 profile names Sonora/AZ.",
+      "dataNote": "Thin data: ports, CBP wait times and links to existing TCO profiles only. Corridor-specific activity, Mexican-side port details and lexicon collection are NOT YET COLLECTED.",
+      "activity": [],
+      "summary": "Ports and CBP wait times only. See the data note.",
+      "center": {
+        "lat": 32.60202,
+        "lng": -114.75491,
+        "basis": "Mean of the cited port points"
+      }
+    },
+    {
+      "id": "COR-NOG",
+      "name": "Nogales – Nogales",
+      "batch": "west",
+      "radiusKm": 35,
+      "pattern": "Nogales|Santa Cruz County",
+      "ports": [
+        {
+          "id": "CP-MAR",
+          "name": "Nogales Mariposa",
+          "bwtCode": "260402",
+          "cbpCrossing": "Nogales Mariposa",
+          "hours": "6 am-10 pm",
+          "coord": {
+            "lat": 31.3339,
+            "lng": -110.965594,
+            "source": "Wikipedia \"Nogales-Mariposa Port of Entry\" (Q14680619) coordinates",
+            "url": "https://www.wikidata.org/wiki/Q14680619",
+            "rating": "B2",
+            "eisp": "OBSERVED",
+            "note": "Port point as published; not a surveyed lane position."
+          },
+          "note": ""
+        },
+        {
+          "id": "CP-DEC",
+          "name": "Nogales DeConcini",
+          "bwtCode": "260401",
+          "cbpCrossing": "Nogales Deconcini",
+          "hours": "24 hrs/day",
+          "coord": null,
+          "note": "Coordinate NOT YET COLLECTED: the Wikipedia page for the Grand Avenue (DeConcini) port carries the same coordinate as the Sasabe port, so it was not used."
+        }
+      ],
+      "tcos": [
+        "TCO-03"
+      ],
+      "tcoBasis": "TCO-03 profile names Sonora/AZ.",
+      "dataNote": "Thin data: ports, CBP wait times and links to existing TCO profiles only. Corridor-specific activity, Mexican-side port details and lexicon collection are NOT YET COLLECTED.",
+      "activity": [],
+      "summary": "Ports and CBP wait times only. See the data note.",
+      "center": {
+        "lat": 31.3339,
+        "lng": -110.96559,
+        "basis": "Mean of the cited port points"
+      }
+    },
+    {
+      "id": "COR-DGAP",
+      "name": "Douglas – Agua Prieta (incl. Naco)",
+      "batch": "west",
+      "radiusKm": 40,
+      "pattern": "Agua Prieta|Douglas|Naco|Cochise",
+      "ports": [
+        {
+          "id": "CP-DGL",
+          "name": "Douglas (Raul Hector Castro)",
+          "bwtCode": "260101",
+          "cbpCrossing": "Douglas (Raul Hector Castro)",
+          "hours": "24 hrs/day",
+          "coord": {
+            "lat": 31.334679,
+            "lng": -109.560374,
+            "source": "Wikipedia \"Douglas, Arizona Port of Entry\" (pageid 36423678, Q5301214) coordinates",
+            "url": "https://en.wikipedia.org/?curid=36423678",
+            "rating": "B2",
+            "eisp": "OBSERVED",
+            "note": "Port point as published; not a surveyed lane position."
+          },
+          "note": ""
+        },
+        {
+          "id": "CP-NACO",
+          "name": "Naco",
+          "bwtCode": "260301",
+          "cbpCrossing": "Naco",
+          "hours": "6 am-10 pm",
+          "coord": null,
+          "note": "Coordinate NOT YET COLLECTED: only the historic Naco Border Station building has a published point."
+        }
+      ],
+      "tcos": [
+        "TCO-03"
+      ],
+      "tcoBasis": "TCO-03 profile names Sonora/AZ.",
+      "dataNote": "Thin data: ports, CBP wait times and links to existing TCO profiles only. Corridor-specific activity, Mexican-side port details and lexicon collection are NOT YET COLLECTED.",
+      "activity": [],
+      "summary": "Ports and CBP wait times only. See the data note.",
+      "center": {
+        "lat": 31.33468,
+        "lng": -109.56037,
+        "basis": "Mean of the cited port points"
+      }
+    },
+    {
+      "id": "COR-COPA",
+      "name": "Columbus – Palomas (incl. Antelope Wells)",
+      "batch": "west",
+      "radiusKm": 40,
+      "pattern": "Palomas|Columbus|Antelope Wells|Ascensi[oó]n",
+      "ports": [
+        {
+          "id": "CP-COL",
+          "name": "Columbus",
+          "bwtCode": "240601",
+          "cbpCrossing": "Columbus",
+          "hours": "24 hrs/day",
+          "coord": {
+            "lat": 31.784399,
+            "lng": -107.627622,
+            "source": "Wikipedia \"Columbus New Mexico Port of Entry\" (Q5150085) coordinates",
+            "url": "https://www.wikidata.org/wiki/Q5150085",
+            "rating": "B2",
+            "eisp": "OBSERVED",
+            "note": "Port point as published; not a surveyed lane position."
+          },
+          "note": ""
+        },
+        {
+          "id": "CP-AW",
+          "name": "Antelope Wells",
+          "bwtCode": "",
+          "cbpCrossing": "",
+          "hours": "",
+          "coord": {
+            "lat": 31.333719,
+            "lng": -108.530339,
+            "source": "Wikipedia \"Antelope Wells Port of Entry\" (pageid 36439886, Q4771212) coordinates",
+            "url": "https://en.wikipedia.org/?curid=36439886",
+            "rating": "B2",
+            "eisp": "OBSERVED",
+            "note": "Port point as published; not a surveyed lane position."
+          },
+          "note": "Not in the CBP wait-times feed."
+        }
+      ],
+      "tcos": [],
+      "tcoBasis": "No TCO profile in this app names this corridor (NOT YET COLLECTED).",
+      "dataNote": "Thin data: ports, CBP wait times and links to existing TCO profiles only. Corridor-specific activity, Mexican-side port details and lexicon collection are NOT YET COLLECTED.",
+      "activity": [],
+      "summary": "Ports and CBP wait times only. See the data note.",
+      "center": {
+        "lat": 31.55906,
+        "lng": -108.07898,
+        "basis": "Mean of the cited port points"
+      }
+    }
+  ],
+  "corridorSettings": {
+    "awayKm": 150,
+    "note": "Coverage radius is an app setting around the cited port points, not a boundary."
   }
 }
