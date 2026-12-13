@@ -1,9 +1,21 @@
 {
   "app": "Paso del Norte // Corridor Compass",
-  "edition": "1.5.0",
-  "lastUpdated": "2026-12-12T17:17:53-07:00",
+  "edition": "1.5.1",
+  "lastUpdated": "2026-12-12T18:10:47-07:00",
   "staleAfterDays": 180,
   "changelog": [
+    {
+      "version": "1.5.1",
+      "date": "2026-12-12",
+      "changes": [
+        "Lexicon: the top header shrinks to a slim 'LEXICON - SHOW HEADER' bar (tap to expand), so the search box, category chips and term cards are on screen right away. The header stays small while scrolling and returns to full size on other tabs.",
+        "Lexicon: tapping a category chip now brings that category's terms onto the screen, under a line such as \"19 terms in FORCE PROTECTION\".",
+        "Lexicon: tapping LEXICON shows all term cards. On a short phone screen the list is brought up so a card is readable.",
+        "Term buttons in Today, I&W and Picture open the Lexicon with that term's card on screen.",
+        "Tapping a category chip clears a leftover search, so the category's terms are shown.",
+        "MY TERMS, export/import and the language buttons now sit below the term cards, and the guardrail note follows them."
+      ]
+    },
     {
       "version": "1.5.0",
       "date": "2026-12-12",
