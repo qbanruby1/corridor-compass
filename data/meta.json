@@ -1,9 +1,16 @@
 {
   "app": "Paso del Norte // Corridor Compass",
-  "edition": "1.5.1",
-  "lastUpdated": "2026-12-12T18:10:47-07:00",
+  "edition": "1.5.2",
+  "lastUpdated": "2026-12-12T20:58:27-07:00",
   "staleAfterDays": 180,
   "changelog": [
+    {
+      "version": "1.5.2",
+      "date": "2026-12-12",
+      "changes": [
+        "After you turn on Near me, the header shows \"Current area:\" with the name of the nearest public reference area. It uses only the location already held in memory on your device, and it goes away when Near me is turned off. Your location is not stored or sent."
+      ]
+    },
     {
       "version": "1.5.1",
       "date": "2026-12-12",
