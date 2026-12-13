@@ -3,11 +3,13 @@
     "DRUG TRAFFICKING",
     "HUMAN SMUGGLING",
     "MONEY LAUNDERING",
-    "COMMS & CUSTODY",
+    "MESSAGES & CUSTODY",
     "VIOLENCE & ROLES",
-    "WEAPONS & PORTUGUESE",
-    "MEXICAN MILITARY & SECURITY RADIO CODES",
-    "SMUGGLING & CROSSING ROUTES"
+    "WEAPONS",
+    "MEXICAN MILITARY & POLICE",
+    "DRONES (COUNTER-UAS)",
+    "EQUIPMENT & TRACKING",
+    "FORCE PROTECTION"
   ],
   "terms": [
     {
@@ -86,7 +88,7 @@
       "confidence": "High",
       "tag": "OBSERVED",
       "drift": "HIGH-RISK CONTEXTUAL DRIFT: Means smuggled migrants on the U.S.–Mexico border, but meant 1 kilogram of cocaine in a Dec 2026 Dominican DNCD glossary.",
-      "notes": "SCOTUS Docket 24-5767 & Univ. of Arizona BMI document border human-smuggling usage; De Último Minuto / 7días (4 Dec 2026) report the Dominican kilo-of-cocaine meaning.",
+      "notes": "SCOTUS Docket 24-5767 & Univ. of Arizona BMI document border human-smuggling usage; De Último Minuto / 7días (4 Dec 2026) report the Dominican kilo-of-cocaine meaning. The DEA report (DEA-HOU-DIR-022-18, Jul 2018) separately lists \"pollo\" as slang for cocaine and \"pollito\" for methamphetamine.",
       "source": "SCOTUS Docket 24-5767 (2024); 7días.com.do (4 Dec 2026)",
       "lang": "es",
       "variants": [],
@@ -101,6 +103,12 @@
         "smuggled person",
         "kilo of cocaine",
         "one kilo"
+      ],
+      "sourceUrls": [
+        {
+          "label": "DEA-HOU-DIR-022-18, Jul 2018",
+          "url": "https://www.dea.gov/sites/default/files/2018-07/DIR-022-18.pdf"
+        }
       ]
     },
     {
@@ -108,7 +116,7 @@
       "term": "expulsión vs. extradición vs. deportación",
       "gloss": "executive national-security transfer vs. judicial extradition vs. immigration removal",
       "literal": "custody transfer legal distinctions",
-      "category": "COMMS & CUSTODY",
+      "category": "MESSAGES & CUSTODY",
       "region": "Mexico / U.S. Bilateral Transfers",
       "rating": "B2",
       "confidence": "Moderate",
@@ -137,7 +145,7 @@
       "term": "la línea / la empresa",
       "gloss": "the border line, phone line, or Juárez Cartel / \"the company\" (cartel self-name)",
       "literal": "lit. \"the line\" / \"the company\"",
-      "category": "COMMS & CUSTODY",
+      "category": "VIOLENCE & ROLES",
       "region": "MX/US Border — Ciudad Juárez & Generic",
       "rating": "B2",
       "confidence": "High",
@@ -201,6 +209,9 @@
         "sentry",
         "point man",
         "radio lookout"
+      ],
+      "alsoIn": [
+        "FORCE PROTECTION"
       ]
     },
     {
@@ -630,7 +641,7 @@
       "term": "clavo / clave",
       "gloss": "hidden vehicle stash compartment (\"clavo\") / radio code or callsign (\"clave\")",
       "literal": "lit. \"nail\" vs. \"key / code\"",
-      "category": "COMMS & CUSTODY",
+      "category": "DRUG TRAFFICKING",
       "region": "MX/US Border — Generic",
       "rating": "C3",
       "confidence": "Moderate",
@@ -697,7 +708,13 @@
       "notes": "FinCEN Advisory FIN-2025-A003 defines mirror transfers where U.S. brokers collect cartel USD and Mexican counterparts release equivalent pesos.",
       "source": "U.S. Treasury FinCEN Aviso FIN-2025-A003 (28 Aug 2025)",
       "lang": "es",
-      "variants": [],
+      "variants": [
+        {
+          "text": "transferencia espejo",
+          "type": "documented-alias",
+          "basis": "glossary-csv-row"
+        }
+      ],
       "added": "2026-12-10",
       "updated": "2026-12-10",
       "sourceDate": "2025-08-28",
@@ -784,7 +801,7 @@
       "term": "narcomanta / narcomensaje",
       "gloss": "cartel banner hung from overpasses / written threat message left at crime scenes",
       "literal": "lit. \"narco-blanket\" / \"narco-message\"",
-      "category": "COMMS & CUSTODY",
+      "category": "MESSAGES & CUSTODY",
       "region": "MX/US Border — Generic",
       "rating": "B3",
       "confidence": "High",
@@ -823,7 +840,7 @@
       "term": "wila",
       "gloss": "written order or message smuggled out of prison",
       "literal": "prison gang term",
-      "category": "COMMS & CUSTODY",
+      "category": "MESSAGES & CUSTODY",
       "region": "Central America / U.S. — MS-13",
       "rating": "A2",
       "confidence": "High",
@@ -850,7 +867,7 @@
       "term": "abatidos / en flagrancia / cateos",
       "gloss": "killed in an armed clash / caught in the act / court-authorized searches",
       "literal": "Mexican official security & judicial terms",
-      "category": "COMMS & CUSTODY",
+      "category": "MEXICAN MILITARY & POLICE",
       "region": "Mexico — Official SSPC / SEMAR / FGR Usage; Anapra, Juárez (FGR cateo 23 Oct 2026)",
       "rating": "B2",
       "confidence": "High",
@@ -916,6 +933,9 @@
         "heat",
         "draw attention",
         "stir up the territory"
+      ],
+      "alsoIn": [
+        "FORCE PROTECTION"
       ]
     },
     {
@@ -957,6 +977,9 @@
         "assassin",
         "armed patrol",
         "enforcer"
+      ],
+      "alsoIn": [
+        "FORCE PROTECTION"
       ]
     },
     {
@@ -1057,7 +1080,18 @@
       "notes": "Standard Mexican press and forensic reporting terms defined by BBC Mundo and AP.",
       "source": "BBC News Mundo (2017); Associated Press (2011)",
       "lang": "es",
-      "variants": [],
+      "variants": [
+        {
+          "text": "encintado",
+          "type": "documented-alias",
+          "basis": "glossary-csv-row"
+        },
+        {
+          "text": "levantados",
+          "type": "plural",
+          "basis": "glossary-csv-row"
+        }
+      ],
       "added": "2026-12-10",
       "updated": "2026-12-10",
       "sourceDate": "2017-12-31",
@@ -1105,6 +1139,9 @@
         "spike strips",
         "tire spikes",
         "road barricade"
+      ],
+      "alsoIn": [
+        "FORCE PROTECTION"
       ]
     },
     {
@@ -1172,7 +1209,7 @@
       "term": "cuerno de chivo",
       "gloss": "AK-47 / AKM-pattern rifle (referencing curved magazine)",
       "literal": "lit. \"goat horn\"",
-      "category": "WEAPONS & PORTUGUESE",
+      "category": "WEAPONS",
       "region": "MX/US Border — Generic",
       "rating": "C3",
       "confidence": "Moderate",
@@ -1199,6 +1236,9 @@
         "rifle",
         "goat horn",
         "curved magazine"
+      ],
+      "alsoIn": [
+        "FORCE PROTECTION"
       ]
     },
     {
@@ -1206,7 +1246,7 @@
       "term": "cortas / largas / cuete",
       "gloss": "handguns (\"short ones\") / rifles (\"long ones\") / firearm (\"cuete\")",
       "literal": "lit. \"short ones\" / \"long ones\" / \"firecracker/rocket\"",
-      "category": "WEAPONS & PORTUGUESE",
+      "category": "WEAPONS",
       "region": "MX/US Border & Central America",
       "rating": "C3",
       "confidence": "Moderate",
@@ -1228,6 +1268,9 @@
         "firearm",
         "gun",
         "weapons"
+      ],
+      "alsoIn": [
+        "FORCE PROTECTION"
       ]
     },
     {
@@ -1235,7 +1278,7 @@
       "term": "[PT] salve / salve geral",
       "gloss": "PCC communiqué or order / general order (often directing attacks on police)",
       "literal": "Portuguese — lit. \"salute / general salute\"",
-      "category": "WEAPONS & PORTUGUESE",
+      "category": "WEAPONS",
       "region": "Brazil — Primeiro Comando da Capital (PCC)",
       "rating": "B3",
       "confidence": "High",
@@ -1261,7 +1304,7 @@
       "term": "[PT] torre / ganso / berro e ferramenta",
       "gloss": "PCC leadership post (\"torre\") / police informant (\"ganso\") / weapons (\"berro e ferramenta\")",
       "literal": "Portuguese — lit. \"tower\" / \"goose\" / \"shout and tool\"",
-      "category": "WEAPONS & PORTUGUESE",
+      "category": "WEAPONS",
       "region": "Brazil — Primeiro Comando da Capital (PCC)",
       "rating": "B3",
       "confidence": "Moderate",
@@ -1298,7 +1341,7 @@
       "id": "lx-alfabeto-fonetico",
       "term": "alfabeto fonético OTAN/OACI (Alfa, Bravo, Charlie…)",
       "gloss": "international spelling alphabet used to spell letters over radio (armed forces, police, aviation, guards)",
-      "category": "MEXICAN MILITARY & SECURITY RADIO CODES",
+      "category": "MEXICAN MILITARY & POLICE",
       "group": "(a) Standard spelling alphabet — Mexican armed-forces table not published",
       "region": "International standard; Mexican SEDENA/SEMAR-specific table NOT YET COLLECTED",
       "rating": "C2",
@@ -1327,7 +1370,7 @@
       "id": "lx-codigo-10-banda-civil",
       "term": "código 10 (10-4 / 10-20 / 10-9 / 10-0 \"tirar los ceros\")",
       "gloss": "civil-band (CB) trucker radio 10-codes: 10-4 acknowledged; 10-20 location; 10-9 repeat message; 10-0 caution",
-      "category": "MEXICAN MILITARY & SECURITY RADIO CODES",
+      "category": "MEXICAN MILITARY & POLICE",
       "group": "(b) Civil-band trucker 10-codes — NOT a police or military code",
       "region": "Mexico — civil-band (27 MHz) users; no Chihuahua/Juárez police list found",
       "rating": "C2",
@@ -1361,7 +1404,7 @@
       "id": "lx-10-200-policia",
       "term": "10-200",
       "gloss": "civil-band jargon for police, a patrol unit, or a request for police",
-      "category": "MEXICAN MILITARY & SECURITY RADIO CODES",
+      "category": "MEXICAN MILITARY & POLICE",
       "group": "(b) Civil-band trucker 10-codes — NOT a police or military code",
       "region": "Mexico — civil-band (27 MHz) users",
       "rating": "C2",
@@ -1390,7 +1433,7 @@
       "id": "lx-radio-numerico-la-linea-ba",
       "term": "radio uno / radio 51 (indicativo numérico)",
       "gloss": "numeric radio IDs used as call signs on the 2010 La Línea / Barrio Azteca radio network",
-      "category": "MEXICAN MILITARY & SECURITY RADIO CODES",
+      "category": "MEXICAN MILITARY & POLICE",
       "group": "(c) Cartel radio call-signs — La Línea / Barrio Azteca (2010 trial testimony)",
       "region": "Juárez–El Paso Corridor (La Línea / Barrio Azteca)",
       "rating": "B3",
@@ -1420,7 +1463,7 @@
       "id": "lx-verdes-azules",
       "term": "los verdes / los azules",
       "gloss": "\"verdes\" = soldiers and marines; \"azules\" = state police (halcón audio)",
-      "category": "MEXICAN MILITARY & SECURITY RADIO CODES",
+      "category": "MEXICAN MILITARY & POLICE",
       "group": "(c) Lookout terms for security forces",
       "region": "Veracruz (Cardel); Juárez use NOT YET COLLECTED",
       "rating": "C3",
@@ -1438,6 +1481,9 @@
         "blues",
         "security forces",
         "troops"
+      ],
+      "alsoIn": [
+        "FORCE PROTECTION"
       ]
     },
     {
@@ -1453,7 +1499,7 @@
       "id": "lx-zapatones",
       "term": "zapatones",
       "gloss": "senior military officers and soldiers (Sinaloa Cartel code term in bribery testimony)",
-      "category": "MEXICAN MILITARY & SECURITY RADIO CODES",
+      "category": "MEXICAN MILITARY & POLICE",
       "group": "(c) Cartel code terms for security forces",
       "region": "Mexico — Sinaloa Cartel (U.S. v. Guzmán trial testimony)",
       "rating": "B3",
@@ -1482,7 +1528,7 @@
       "id": "lx-puma-policia-federal",
       "term": "puma",
       "gloss": "federal highway police (Sinaloa Cartel code term in bribery testimony)",
-      "category": "MEXICAN MILITARY & SECURITY RADIO CODES",
+      "category": "MEXICAN MILITARY & POLICE",
       "group": "(c) Cartel code terms for security forces",
       "region": "Mexico — Sinaloa Cartel (U.S. v. Guzmán trial testimony)",
       "rating": "B3",
@@ -1509,7 +1555,7 @@
       "id": "lx-guacho",
       "term": "guacho / guachos",
       "gloss": "soldier or militia member (Mexican colloquial)",
-      "category": "MEXICAN MILITARY & SECURITY RADIO CODES",
+      "category": "MEXICAN MILITARY & POLICE",
       "group": "(c) General Mexican slang — use in lookout radio traffic NOT YET COLLECTED",
       "region": "Mexico — colloquial",
       "rating": "D4",
@@ -1523,6 +1569,9 @@
         "army",
         "troops",
         "private"
+      ],
+      "alsoIn": [
+        "FORCE PROTECTION"
       ]
     },
     {
@@ -1538,7 +1587,7 @@
       "id": "lx-pitazo",
       "term": "pitazo / narco-pitazo",
       "gloss": "tip-off to criminals about security operations or military movements",
-      "category": "MEXICAN MILITARY & SECURITY RADIO CODES",
+      "category": "MEXICAN MILITARY & POLICE",
       "group": "(c) Alert terms for security-force activity",
       "region": "Mexico — generic (Nov 2026 reporting on a U.S. indictment of officials and military selling operational alerts)",
       "rating": "C2",
@@ -1560,6 +1609,9 @@
           "label": "El Diario / Agencia Reforma, 11 Nov 2026",
           "url": "https://diario.mx/nacional/2026/nov/11/revelan-desde-eu-red-de-narco-pitazos-1148157.html"
         }
+      ],
+      "alsoIn": [
+        "FORCE PROTECTION"
       ]
     },
     {
@@ -1589,6 +1641,9 @@
         "planned attacks",
         "attack plan",
         "violence day"
+      ],
+      "alsoIn": [
+        "FORCE PROTECTION"
       ]
     },
     {
@@ -1604,7 +1659,7 @@
       "id": "lx-brinco-del-rio",
       "term": "brinco / brinco del río",
       "gloss": "the river-crossing leg of a smuggling trip (jumping the Río Bravo/Rio Grande)",
-      "category": "SMUGGLING & CROSSING ROUTES",
+      "category": "HUMAN SMUGGLING",
       "group": "(e) Route & orientation language — river crossing",
       "region": "MX/US Border — generic (documented South Texas–NE Mexico); Juárez–El Paso use NOT YET COLLECTED",
       "rating": "B3",
@@ -1635,7 +1690,7 @@
       "id": "lx-ventana-malla",
       "term": "ventana",
       "gloss": "cut opening in the border fence or mesh used to pass migrants quickly",
-      "category": "SMUGGLING & CROSSING ROUTES",
+      "category": "HUMAN SMUGGLING",
       "group": "(e) Route & orientation language — fence breach",
       "region": "Ciudad Juárez west side — Anapra / San Jerónimo–Santa Teresa fence",
       "rating": "B3",
@@ -1670,7 +1725,7 @@
       "id": "lx-bordo",
       "term": "bordo",
       "gloss": "raised bank or levee of the Río Bravo where crossers stage, hide and climb",
-      "category": "SMUGGLING & CROSSING ROUTES",
+      "category": "HUMAN SMUGGLING",
       "group": "(e) Route & orientation language — key terrain",
       "region": "Ciudad Juárez — Río Bravo levee (Córdova–Américas, Juan Pablo II, Norzagaray)",
       "rating": "B2",
@@ -1709,7 +1764,7 @@
       "id": "lx-raiteros",
       "term": "raiteros",
       "gloss": "drivers who pick up migrants after they cross the wall or river",
-      "category": "SMUGGLING & CROSSING ROUTES",
+      "category": "HUMAN SMUGGLING",
       "group": "(d) Migrant-smuggler language",
       "region": "Juárez–El Paso Corridor (as described by migrants)",
       "rating": "B3",
@@ -1745,7 +1800,7 @@
       "id": "lx-casa-de-seguridad",
       "term": "casa de seguridad",
       "gloss": "stash house where smugglers hold migrants before crossing",
-      "category": "SMUGGLING & CROSSING ROUTES",
+      "category": "HUMAN SMUGGLING",
       "group": "(d) Migrant-smuggler language",
       "region": "Ciudad Juárez — Anapra / west side (Nov 2026 case)",
       "rating": "B2",
@@ -1780,7 +1835,7 @@
       "id": "lx-pase-vip",
       "term": "pase VIP",
       "gloss": "alleged paid preferential crossing through a port of entry with official complicity (up to US$18,000)",
-      "category": "SMUGGLING & CROSSING ROUTES",
+      "category": "HUMAN SMUGGLING",
       "group": "(d) Migrant-smuggler language",
       "region": "Ciudad Juárez–El Paso (FGR case 424/2025)",
       "rating": "C3",
@@ -1815,7 +1870,7 @@
       "id": "lx-salida-pasada-jale",
       "term": "salida / pasada / jale",
       "gloss": "smuggler-advert vocabulary: scheduled departure (salida), a crossing (pasada), the smuggling job (jale)",
-      "category": "SMUGGLING & CROSSING ROUTES",
+      "category": "HUMAN SMUGGLING",
       "group": "(d) Migrant-smuggler language",
       "region": "Ciudad Juárez (social-media adverts)",
       "rating": "B3",
@@ -1841,31 +1896,51 @@
     },
     {
       "lang": "es",
-      "variants": [],
+      "variants": [
+        {
+          "text": "viajes",
+          "type": "plural",
+          "basis": "Plural of viaje; used as in \"hay dos viajes\" (operator-provided usage)."
+        },
+        {
+          "text": "hay dos viajes",
+          "type": "phrase (operator-provided)",
+          "basis": "Operator-provided example: two trips = two crossings or loads/groups moving. Not a published source."
+        }
+      ],
       "added": "2026-12-11",
-      "updated": "2026-12-11",
+      "updated": "2026-12-12",
       "tag": "INFERRED",
       "confidence": "Low",
-      "drift": "Ordinary word. A coded sense (a group or load of migrants) is NOT YET COLLECTED in any citable source; do not read it as a code without other smuggling terms.",
-      "literal": "lit. \"trip / to travel\"",
-      "notes": "Press: 'Quién más para viajar este año'; fares depend on where 'el viaje' starts. Last seen 2025-12-29.",
+      "drift": "Ordinary word. A coded sense (a group or load of migrants) is reported by the operator (\"hay dos viajes\") but is NOT YET COLLECTED in any citable published source; do not read it as a code without other smuggling terms.",
+      "literal": "lit. \"trip(s) / to travel\"",
+      "notes": "Press: 'Quién más para viajar este año'; fares depend on where 'el viaje' starts. Last seen 2025-12-29. Listed under HUMAN SMUGGLING at the owner's direction (12 Dec 2026). The source supports it only as a common word used in a smuggling context (smuggler adverts), not as a confirmed code; rating and tag stay D4 INFERRED, Low. OPERATOR-PROVIDED USAGE (not a published source; EISP OBSERVED only as the operator's report of usage, 12 Dec 2026): \"hay dos viajes\" = \"there are two trips\", meaning two crossings or loads/groups moving (the operator's message read \"hay Dios viajes\", most likely voice-typed \"hay dos viajes\"). The published citation above is separate and supports only the ordinary word in smuggler adverts.",
       "id": "lx-viaje",
-      "term": "viaje / viajar",
-      "gloss": "trip or journey (ordinary word used in smuggler adverts for the crossing journey)",
-      "category": "SMUGGLING & CROSSING ROUTES",
+      "term": "viaje / viajar / viajes",
+      "gloss": "trip or journey; in smuggling talk it can mean a crossing or a load/group moving (ordinary word in smuggler adverts; the \"load\" sense is operator-provided usage, not a published source)",
+      "category": "HUMAN SMUGGLING",
       "group": "(d) Migrant-smuggler language",
       "region": "Ciudad Juárez (social-media adverts)",
       "rating": "D4",
       "source": "El Diario de Juárez (29 Dec 2025)",
       "sourceDate": "2025-12-29",
       "englishKeywords": [
+        "trips",
         "trip",
+        "run",
+        "runs",
+        "load",
+        "loads",
+        "load crossing",
+        "crossing load",
+        "two trips",
+        "crossings",
+        "group moving",
         "journey",
         "crossing trip",
         "crossing",
         "travel",
-        "smuggling trip",
-        "run"
+        "smuggling trip"
       ],
       "sourceUrls": [
         {
@@ -1887,7 +1962,7 @@
       "id": "lx-migra-perrera",
       "term": "migra / inmigración / perrera",
       "gloss": "U.S. Border Patrol (migra, inmigración); Border Patrol transport van (perrera)",
-      "category": "SMUGGLING & CROSSING ROUTES",
+      "category": "HUMAN SMUGGLING",
       "group": "(d) Migrant-smuggler language",
       "region": "MX/US Border — documented South Texas–NE Mexico (Spener)",
       "rating": "B3",
@@ -1916,7 +1991,7 @@
       "id": "lx-otro-lado-garita",
       "term": "el otro lado / garita",
       "gloss": "\"the other side\" = the United States; garita = inspection station or port of entry",
-      "category": "SMUGGLING & CROSSING ROUTES",
+      "category": "HUMAN SMUGGLING",
       "group": "(e) Route & orientation language — direction",
       "region": "MX/US Border — Generic; confirmed in Ciudad Juárez reporting (Nov 2026)",
       "rating": "B2",
@@ -1952,7 +2027,7 @@
       "id": "lx-por-cerros-muro-tunel",
       "term": "por los cerros / por el muro / por el túnel",
       "gloss": "route-method phrases in smuggler offers: through the hills, over the wall, via tunnel or storm drain",
-      "category": "SMUGGLING & CROSSING ROUTES",
+      "category": "HUMAN SMUGGLING",
       "group": "(e) Route & orientation language — methods",
       "region": "Ciudad Juárez — Anapra / Cristo Rey hills and urban belt",
       "rating": "B2",
@@ -1980,20 +2055,1377 @@
           "url": "https://diario.mx/juarez/2026/nov/21/guian-coyotes-a-migrantes-a-traves-de-un-celular-1149776.html"
         }
       ]
+    },
+    {
+      "id": "lx-cuatro-letras",
+      "term": "Cuatro Letras",
+      "gloss": "CJNG (Cártel Jalisco Nueva Generación) (lit. 'four letters')",
+      "literal": "lit. \"four letters\"",
+      "category": "VIOLENCE & ROLES",
+      "region": "Mexico / US border — Generic / multiple",
+      "rating": "C3",
+      "confidence": "Low",
+      "tag": "UNVERIFIED",
+      "drift": "Single lower-rated source; no corroboration was opened.",
+      "notes": "The Borderland Beat glossary states that 'Cuatro Letras' refers to CJNG's four-letter acronym, unlike the three-letter initials of older cartels.",
+      "source": "Borderland Beat (El Armadillo / Alex Marentes), 15 Apr 2026",
+      "lang": "es",
+      "variants": [],
+      "added": "2026-12-12",
+      "updated": "2026-12-12",
+      "sourceDate": "2026-04-15",
+      "englishKeywords": [
+        "CJNG",
+        "Jalisco cartel",
+        "four letters",
+        "cartel nickname",
+        "cartel name",
+        "Jalisco New Generation"
+      ],
+      "sourceUrls": [
+        {
+          "label": "Borderland Beat, \"A glossary of cartel terms\", 15 Apr 2026",
+          "url": "https://www.borderlandbeat.com/2026/04/a-glossary-of-cartel-terms.html"
+        }
+      ]
+    },
+    {
+      "id": "lx-chapiza-mayiza",
+      "term": "La Chapiza / La Mayiza",
+      "gloss": "Sinaloa Cartel factions loyal to the Guzmán sons / to the Zambada family",
+      "literal": "suffix \"-iza\" turns a leader's name into his faction",
+      "category": "VIOLENCE & ROLES",
+      "region": "Mexico / US border — Generic / multiple",
+      "rating": "C3",
+      "confidence": "Moderate",
+      "tag": "OBSERVED",
+      "drift": "A lower-rated blog, but the faction names are widely reported.",
+      "notes": "The Borderland Beat glossary describes the '-iza' suffix that turns a leader's name into his faction: Chapiza = Los Chapitos loyalists, Mayiza = Zambada loyalists, in the Sinaloa Cartel's internal war.",
+      "source": "Borderland Beat (El Armadillo / Alex Marentes), 15 Apr 2026",
+      "lang": "es",
+      "variants": [
+        {
+          "text": "Chapiza",
+          "type": "singular",
+          "basis": "glossary-csv-row"
+        },
+        {
+          "text": "Mayiza",
+          "type": "singular",
+          "basis": "glossary-csv-row"
+        }
+      ],
+      "added": "2026-12-12",
+      "updated": "2026-12-12",
+      "sourceDate": "2026-04-15",
+      "englishKeywords": [
+        "Sinaloa cartel",
+        "Chapitos",
+        "Los Chapitos",
+        "Mayo Zambada",
+        "Zambada faction",
+        "Guzman sons",
+        "cartel faction",
+        "cartel split"
+      ],
+      "sourceUrls": [
+        {
+          "label": "Borderland Beat, \"A glossary of cartel terms\", 15 Apr 2026",
+          "url": "https://www.borderlandbeat.com/2026/04/a-glossary-of-cartel-terms.html"
+        }
+      ]
+    },
+    {
+      "id": "lx-ultima-letra",
+      "term": "Última Letra / La Letra",
+      "gloss": "Los Zetas (lit. 'the last letter', i.e., Z)",
+      "literal": "lit. \"the last letter\" / \"the letter\"",
+      "category": "VIOLENCE & ROLES",
+      "region": "Mexico / US border — Los Zetas",
+      "rating": "C3",
+      "confidence": "Moderate",
+      "tag": "OBSERVED",
+      "drift": "Two sources agree (one an AP wire); the term is older than the group's current standing.",
+      "notes": "The Borderland Beat glossary lists 'Ultima Letra' as a reference to Z and Los Zetas. AP (2011) reports that terrorized Mexicans refer to the Zetas 'in hushed tones as The Last Letter, or merely The Letter.'",
+      "source": "Borderland Beat (El Armadillo / Alex Marentes), 15 Apr 2026; AP (2011)",
+      "lang": "es",
+      "variants": [
+        {
+          "text": "Ultima Letra",
+          "type": "misspelling",
+          "basis": "established-usage"
+        }
+      ],
+      "added": "2026-12-12",
+      "updated": "2026-12-12",
+      "sourceDate": "2026-04-15",
+      "englishKeywords": [
+        "Zetas",
+        "Los Zetas",
+        "last letter",
+        "the letter",
+        "Z",
+        "cartel nickname"
+      ],
+      "sourceUrls": [
+        {
+          "label": "Borderland Beat, \"A glossary of cartel terms\", 15 Apr 2026",
+          "url": "https://www.borderlandbeat.com/2026/04/a-glossary-of-cartel-terms.html"
+        }
+      ]
+    },
+    {
+      "id": "lx-buchon",
+      "term": "buchón",
+      "gloss": "novice or ostentatious drug trafficker",
+      "literal": "Mexican slang for a flashy trafficker",
+      "category": "VIOLENCE & ROLES",
+      "region": "Mexico / US border — Generic / multiple",
+      "rating": "B3",
+      "confidence": "Moderate",
+      "tag": "OBSERVED",
+      "drift": "Generic Mexican usage; it also names a fashion and music style, so context matters.",
+      "notes": "BBC Mundo defines 'Buchón: narcotraficante novato o que peca de ostentoso.'",
+      "source": "BBC News Mundo (citing AFP and El Colegio de México lexicographers), 6 Sep 2017",
+      "lang": "es",
+      "variants": [
+        {
+          "text": "buchon",
+          "type": "misspelling",
+          "basis": "established-usage"
+        }
+      ],
+      "added": "2026-12-12",
+      "updated": "2026-12-12",
+      "sourceDate": "2017-09-06",
+      "englishKeywords": [
+        "novice trafficker",
+        "flashy trafficker",
+        "ostentatious",
+        "showy drug dealer",
+        "rookie dealer",
+        "narco style"
+      ],
+      "sourceUrls": [
+        {
+          "label": "BBC News Mundo, 6 Sep 2017",
+          "url": "https://www.bbc.com/mundo/noticias-41088115"
+        }
+      ]
+    },
+    {
+      "id": "lx-cuadro-ladrillo",
+      "term": "cuadro / ladrillo",
+      "gloss": "square / brick: one kilogram of drugs (the DEA also lists \"cuadro\" as slang for cocaine and methamphetamine)",
+      "literal": "lit. \"square\" / \"brick\"",
+      "category": "DRUG TRAFFICKING",
+      "region": "U.S. / Mexico-border drug trade — national DEA compilation, not corridor-specific",
+      "rating": "B2",
+      "confidence": "Moderate",
+      "tag": "OBSERVED",
+      "drift": "National compilation from law enforcement and open sources (2018); not tied to a corridor or group, and meanings differ by region and era. Read it as a lead, not proof of a code.",
+      "notes": "The DEA report lists \"Cuadro\" and \"Ladrillo\" among its terms for one kilogram, and \"Cuadro\" as slang for methamphetamine and cocaine.",
+      "source": "DEA Intelligence Report DEA-HOU-DIR-022-18, \"Slang Terms and Code Words: A Reference for Law Enforcement Personnel\" (Jul 2018)",
+      "lang": "es",
+      "variants": [],
+      "added": "2026-12-12",
+      "updated": "2026-12-12",
+      "sourceDate": "2018-07-01",
+      "englishKeywords": [
+        "kilo",
+        "kilogram",
+        "brick",
+        "square",
+        "one kilo",
+        "kilo of cocaine",
+        "kilo of meth"
+      ],
+      "sourceUrls": [
+        {
+          "label": "DEA-HOU-DIR-022-18, Jul 2018",
+          "url": "https://www.dea.gov/sites/default/files/2018-07/DIR-022-18.pdf"
+        }
+      ]
+    },
+    {
+      "id": "lx-chiva-tecata-goma",
+      "term": "chiva / chiva blanca / tecata / goma",
+      "gloss": "heroin (DEA: \"chiva\" can also mean cocaine; \"goma\" can also mean opium)",
+      "literal": "lit. \"goat\" / \"white goat\" / \"gum\"",
+      "category": "DRUG TRAFFICKING",
+      "region": "U.S. / Mexico-border drug trade — national DEA compilation, not corridor-specific",
+      "rating": "B2",
+      "confidence": "Moderate",
+      "tag": "OBSERVED",
+      "drift": "National compilation from law enforcement and open sources (2018); not tied to a corridor or group, and meanings differ by region and era. Read it as a lead, not proof of a code.",
+      "notes": "The DEA report lists \"Chiva\" (cocaine; heroin), \"Chiva Blanca\" (heroin), \"Chiva Negra\" (heroin), \"Tecata\" (heroin) and \"Goma\" (heroin; opium). It separately lists \"Tecate\" as slang for cocaine.",
+      "source": "DEA Intelligence Report DEA-HOU-DIR-022-18, \"Slang Terms and Code Words: A Reference for Law Enforcement Personnel\" (Jul 2018)",
+      "lang": "es",
+      "variants": [
+        {
+          "text": "chiva negra",
+          "type": "documented-alias",
+          "basis": "dea-2018"
+        }
+      ],
+      "added": "2026-12-12",
+      "updated": "2026-12-12",
+      "sourceDate": "2018-07-01",
+      "englishKeywords": [
+        "heroin",
+        "black tar heroin",
+        "opium",
+        "gum opium",
+        "dope",
+        "cocaine"
+      ],
+      "sourceUrls": [
+        {
+          "label": "DEA-HOU-DIR-022-18, Jul 2018",
+          "url": "https://www.dea.gov/sites/default/files/2018-07/DIR-022-18.pdf"
+        }
+      ]
+    },
+    {
+      "id": "lx-hielo-cristal",
+      "term": "hielo / cristal",
+      "gloss": "ice / crystal: methamphetamine",
+      "literal": "lit. \"ice\" / \"crystal\"",
+      "category": "DRUG TRAFFICKING",
+      "region": "U.S. / Mexico-border drug trade; \"cristal\" as used in Ciudad Juárez",
+      "rating": "B2",
+      "confidence": "Moderate",
+      "tag": "OBSERVED",
+      "drift": "Everyday words (ice, crystal); read them only with drug or sale context. National compilation from law enforcement and open sources (2018); not tied to a corridor or group, and meanings differ by region and era. Read it as a lead, not proof of a code.",
+      "notes": "The DEA report lists \"Hielo\" as slang for methamphetamine. The ABCedario de Juárez introduction, as excerpted in an online search result (the full book was not opened), gives \"cristal for methamphetamine\" among Juárez drug words.",
+      "source": "DEA Intelligence Report DEA-HOU-DIR-022-18, \"Slang Terms and Code Words: A Reference for Law Enforcement Personnel\" (Jul 2018); Cardona & Briggs, ABCedario de Juárez: An Illustrated Lexicon (University of Texas Press, 2022)",
+      "lang": "es",
+      "variants": [],
+      "added": "2026-12-12",
+      "updated": "2026-12-12",
+      "sourceDate": "2018-07-01",
+      "englishKeywords": [
+        "meth",
+        "methamphetamine",
+        "crystal",
+        "crystal meth",
+        "ice",
+        "speed"
+      ],
+      "sourceUrls": [
+        {
+          "label": "DEA-HOU-DIR-022-18, Jul 2018",
+          "url": "https://www.dea.gov/sites/default/files/2018-07/DIR-022-18.pdf"
+        },
+        {
+          "label": "Project MUSE, ABCedario de Juárez (2022)",
+          "url": "https://muse.jhu.edu/book/126055"
+        }
+      ]
+    },
+    {
+      "id": "lx-mota-gallito",
+      "term": "mota / gallito",
+      "gloss": "marijuana (the DEA also lists \"hierba\", \"mostaza\" and \"gallina\")",
+      "literal": "lit. \"speck\" / \"little rooster\"",
+      "category": "DRUG TRAFFICKING",
+      "region": "U.S. / Mexico-border drug trade — national DEA compilation, not corridor-specific",
+      "rating": "B2",
+      "confidence": "Moderate",
+      "tag": "OBSERVED",
+      "drift": "Everyday Mexican words; \"mota\" is very common slang. National compilation from law enforcement and open sources (2018); not tied to a corridor or group, and meanings differ by region and era. Read it as a lead, not proof of a code.",
+      "notes": "The DEA report lists \"Mota\", \"Gallito\", \"Gallina\", \"Hierba\" and \"Mostaza\" as slang for marijuana.",
+      "source": "DEA Intelligence Report DEA-HOU-DIR-022-18, \"Slang Terms and Code Words: A Reference for Law Enforcement Personnel\" (Jul 2018)",
+      "lang": "es",
+      "variants": [
+        {
+          "text": "hierba",
+          "type": "documented-alias",
+          "basis": "dea-2018"
+        },
+        {
+          "text": "mostaza",
+          "type": "documented-alias",
+          "basis": "dea-2018"
+        }
+      ],
+      "added": "2026-12-12",
+      "updated": "2026-12-12",
+      "sourceDate": "2018-07-01",
+      "englishKeywords": [
+        "marijuana",
+        "weed",
+        "cannabis",
+        "pot",
+        "grass",
+        "herb"
+      ],
+      "sourceUrls": [
+        {
+          "label": "DEA-HOU-DIR-022-18, Jul 2018",
+          "url": "https://www.dea.gov/sites/default/files/2018-07/DIR-022-18.pdf"
+        }
+      ]
+    },
+    {
+      "id": "lx-polvo-blanca-negra",
+      "term": "polvo / blanca / negra",
+      "gloss": "powder / white / black: cocaine and heroin (DEA: \"polvo\" is cocaine or heroin; ABCedario de Juárez: \"blanca\" is cocaine and \"negra\" is heroin)",
+      "literal": "lit. \"powder\" / \"white\" / \"black\"",
+      "category": "DRUG TRAFFICKING",
+      "region": "Ciudad Juárez (\"blanca\", \"negra\"); national DEA compilation (\"polvo\")",
+      "rating": "B2",
+      "confidence": "Moderate",
+      "tag": "OBSERVED",
+      "drift": "Very common words that mean a drug only in context. National compilation from law enforcement and open sources (2018); not tied to a corridor or group, and meanings differ by region and era. Read it as a lead, not proof of a code.",
+      "notes": "The DEA report lists \"Polvo\" for cocaine and heroin. The ABCedario de Juárez introduction, as excerpted in an online search result (full book not opened), lists \"blanca for cocaine, negra for heroin\".",
+      "source": "DEA Intelligence Report DEA-HOU-DIR-022-18, \"Slang Terms and Code Words: A Reference for Law Enforcement Personnel\" (Jul 2018); Cardona & Briggs, ABCedario de Juárez: An Illustrated Lexicon (University of Texas Press, 2022)",
+      "lang": "es",
+      "variants": [],
+      "added": "2026-12-12",
+      "updated": "2026-12-12",
+      "sourceDate": "2018-07-01",
+      "englishKeywords": [
+        "cocaine",
+        "heroin",
+        "white powder",
+        "black tar",
+        "coke",
+        "powder"
+      ],
+      "sourceUrls": [
+        {
+          "label": "DEA-HOU-DIR-022-18, Jul 2018",
+          "url": "https://www.dea.gov/sites/default/files/2018-07/DIR-022-18.pdf"
+        },
+        {
+          "label": "Project MUSE, ABCedario de Juárez (2022)",
+          "url": "https://muse.jhu.edu/book/126055"
+        }
+      ]
+    },
+    {
+      "id": "lx-narcodrones",
+      "term": "narcodrones / drones kamikaze",
+      "gloss": "cartel-operated drones, including small \"kamikaze\" types adapted as projectiles and flown by first-person view (FPV)",
+      "literal": "lit. \"narco drones\"",
+      "category": "DRONES (COUNTER-UAS)",
+      "region": "Mexico (press; Michoacán and other states)",
+      "rating": "B2",
+      "tag": "OBSERVED",
+      "confidence": "Moderate",
+      "drift": "Press coinage, not a spoken code.",
+      "notes": "USED BY: official/press term. El País describes cartels using kamikaze-type unmanned aircraft, FPV piloting and signal jammers against rivals. Counter-UAS: report any sighting or wording, not speculation.",
+      "usedBy": "official/press term",
+      "source": "El País México, \"Los carteles en México dan un salto con los narcodrones\" (8 Dec 2025)",
+      "lang": "es",
+      "variants": [
+        {
+          "text": "narcodrón",
+          "type": "singular",
+          "basis": "Singular form of the press term."
+        },
+        {
+          "text": "dron kamikaze",
+          "type": "variant",
+          "basis": "Wording in the El País article."
+        },
+        {
+          "text": "FPV",
+          "type": "abbreviation",
+          "basis": "First-person-view piloting, named in the El País article."
+        }
+      ],
+      "added": "2026-12-12",
+      "updated": "2026-12-12",
+      "sourceDate": "2025-12-08",
+      "englishKeywords": [
+        "cartel drone",
+        "kamikaze drone",
+        "FPV drone",
+        "armed drone",
+        "drone attack",
+        "narco drone"
+      ],
+      "sourceUrls": [
+        {
+          "label": "El País México, \"Los carteles en México dan un salto con los narcodrones\" (8 Dec 2025)",
+          "url": "https://elpais.com/mexico/2025-12-08/los-carteles-en-mexico-dan-un-salto-con-los-narcodrones.html"
+        }
+      ]
+    },
+    {
+      "id": "lx-drones-explosivos",
+      "term": "drones con explosivos / drones artillados / drones armados",
+      "gloss": "drones carrying or dropping explosives or weapons against rivals or authorities",
+      "literal": "lit. \"drones with explosives / armed drones\"",
+      "category": "DRONES (COUNTER-UAS)",
+      "region": "Mexico (Michoacán, Sinaloa, Guerrero)",
+      "rating": "B2",
+      "tag": "OBSERVED",
+      "confidence": "Moderate",
+      "drift": "Official and press wording; cartel speakers are not documented using these exact phrases.",
+      "notes": "USED BY: official/press term. Michoacán's explosives unit says drone-dropped devices are now common (El Universal, Dec 2025); El Universal (May 2025) lists \"drones artillados\" in the Chapitos-Mayos fight; AP via LatinUS (6 Dec 2026) describes a bomb dropped from a drone on people gathered at a house; Infobae (19 Nov 2026) reports a DHS statement that armed drones have been used in Mexico against authorities and rival cartels.",
+      "usedBy": "official/press term",
+      "source": "LatinUS (AP), \"Explosivos lanzados desde drones muestran la nueva modalidad de guerra entre cárteles en México\" (6 Dec 2026)",
+      "lang": "es",
+      "variants": [
+        {
+          "text": "drones armados",
+          "type": "variant",
+          "basis": "Infobae wording (DHS statement)."
+        },
+        {
+          "text": "drones artillados",
+          "type": "variant",
+          "basis": "El Universal wording."
+        },
+        {
+          "text": "dron explosivo",
+          "type": "singular",
+          "basis": "Singular form."
+        }
+      ],
+      "added": "2026-12-12",
+      "updated": "2026-12-12",
+      "sourceDate": "2026-12-06",
+      "englishKeywords": [
+        "explosive drone",
+        "armed drone",
+        "drone bomb",
+        "drone-dropped explosive",
+        "weaponized drone",
+        "drone attack"
+      ],
+      "sourceUrls": [
+        {
+          "label": "LatinUS (AP), \"Explosivos lanzados desde drones muestran la nueva modalidad de guerra entre cárteles en México\" (6 Dec 2026)",
+          "url": "https://latinus.us/mexico/2026/12/6/explosivos-lanzados-desde-drones-muestran-la-nueva-modalidad-de-guerra-entre-carteles-en-mexico-184465.html"
+        },
+        {
+          "label": "El Universal, \"Drones con explosivos y minas artesanales; una práctica que vino para quedarse\" (10 Dec 2025)",
+          "url": "https://www.eluniversal.com.mx/nacion/drones-con-explosivos-y-minas-artesanales-una-practica-que-vino-para-quedarse-advierte-jefe-antibombas-de-michoacan/"
+        },
+        {
+          "label": "El Universal, \"Crece tecnología del narco con uso de jammers\" (5 May 2025)",
+          "url": "https://www.eluniversal.com.mx/nacion/crece-tecnologia-del-narco-con-uso-de-jammers/"
+        },
+        {
+          "label": "Infobae, \"Drones de cárteles en la frontera con EEUU: registran más de 30 mil vuelos sospechosos\" (19 Nov 2026)",
+          "url": "https://www.infobae.com/mexico/2026/11/19/drones-de-carteles-en-la-frontera-con-eeuu-registran-mas-de-30-mil-vuelos-sospechosos-en-lo-que-va-de-2026/"
+        }
+      ],
+      "alsoIn": [
+        "FORCE PROTECTION"
+      ]
+    },
+    {
+      "id": "lx-halconeo-drones",
+      "term": "halconeo con drones / incursiones de drones",
+      "gloss": "drones used as lookouts to watch security forces; \"incursiones\" is the official count of drone flights across the line",
+      "literal": "lit. \"hawk-ing with drones\"",
+      "category": "DRONES (COUNTER-UAS)",
+      "region": "Mexico–U.S. border (San Diego–Tijuana reporting); a Mexican state denial",
+      "rating": "B3",
+      "tag": "OBSERVED",
+      "confidence": "Low",
+      "drift": "Do not read \"halconeo\" as drone use without other context; the one Mexican source here denies a link in its state.",
+      "notes": "USED BY: official/press term. San Diego Union-Tribune (5 Dec 2026) reports federal officials saying criminal organizations increasingly use drones to watch agents during smuggling operations and describe \"drones nefastos, ilícitos y vinculados a cárteles\" crossing from the south; the same article cites a video in which an operator uses a drone to guide a driver chased by agents on the Texas border. Separate source: Contra Réplica (26 Jun 2026) reports a San Luis Potosí state official saying there is no evidence linking drones over the state to \"halconeo\". THIN DATA on the spoken term.",
+      "usedBy": "official/press term",
+      "source": "San Diego Union-Tribune, \"Los cárteles utilizan cada vez más drones para vigilar a los agentes\" (5 Dec 2026)",
+      "lang": "es",
+      "variants": [
+        {
+          "text": "halconeo",
+          "type": "noun",
+          "basis": "Contra Réplica headline wording."
+        },
+        {
+          "text": "incursiones de drones",
+          "type": "variant",
+          "basis": "San Diego Union-Tribune wording."
+        }
+      ],
+      "added": "2026-12-12",
+      "updated": "2026-12-12",
+      "sourceDate": "2026-12-05",
+      "englishKeywords": [
+        "drone lookout",
+        "drone spotter",
+        "drone surveillance",
+        "drone incursion",
+        "watching agents",
+        "cartel drone watch"
+      ],
+      "sourceUrls": [
+        {
+          "label": "San Diego Union-Tribune, \"Los cárteles utilizan cada vez más drones para vigilar a los agentes\" (5 Dec 2026)",
+          "url": "https://www.sandiegouniontribune.com/2026/12/05/los-carteles-utilizan-cada-vez-mas-drones-para-vigilar-a-sus-agentes-en-la-frontera-entre-san-diego-y-tijuana/"
+        },
+        {
+          "label": "Contra Réplica (San Luis Potosí), \"SSPCE descarta uso de drones para halconeo\" (26 Jun 2026)",
+          "url": "https://slp.contrareplica.mx/node/103596"
+        }
+      ],
+      "alsoIn": [
+        "VIOLENCE & ROLES"
+      ]
+    },
+    {
+      "id": "lx-inhibidores-jammers",
+      "term": "inhibidores de señal / antenas inhibidoras / jammers",
+      "gloss": "portable or semi-fixed devices that block phone and drone signals",
+      "literal": "lit. \"signal inhibitors / jamming antennas\"",
+      "category": "EQUIPMENT & TRACKING",
+      "region": "Mexico (Sinaloa, Sonora)",
+      "rating": "B2",
+      "tag": "OBSERVED",
+      "confidence": "Moderate",
+      "drift": "Press and official wording.",
+      "notes": "USED BY: official/press term. El Universal (5 May 2025) reports authorities finding \"antenas perturbadoras o jammers semifijos\" blocking cell signals in a roughly 500 m radius in the Chapitos-Mayos fight, and eight antennas seized in Sinaloa and Sonora. El País (Dec 2025) names \"inhibidores de señal\" among cartel drone countermeasures.",
+      "usedBy": "official/press term",
+      "source": "El Universal, \"Crece tecnología del narco con uso de jammers\" (5 May 2025)",
+      "lang": "es",
+      "variants": [
+        {
+          "text": "antenas inhibidoras",
+          "type": "variant",
+          "basis": "El Universal wording."
+        },
+        {
+          "text": "antenas perturbadoras",
+          "type": "variant",
+          "basis": "El Universal wording."
+        },
+        {
+          "text": "jammers",
+          "type": "loanword",
+          "basis": "El Universal wording."
+        },
+        {
+          "text": "inhibidores",
+          "type": "short",
+          "basis": "El País wording."
+        }
+      ],
+      "added": "2026-12-12",
+      "updated": "2026-12-12",
+      "sourceDate": "2025-12-08",
+      "englishKeywords": [
+        "jammer",
+        "signal jammer",
+        "signal blocker",
+        "drone jammer",
+        "antenna",
+        "cell blocker"
+      ],
+      "sourceUrls": [
+        {
+          "label": "El Universal, \"Crece tecnología del narco con uso de jammers\" (5 May 2025)",
+          "url": "https://www.eluniversal.com.mx/nacion/crece-tecnologia-del-narco-con-uso-de-jammers/"
+        },
+        {
+          "label": "El País México, \"Los carteles en México dan un salto con los narcodrones\" (8 Dec 2025)",
+          "url": "https://elpais.com/mexico/2025-12-08/los-carteles-en-mexico-dan-un-salto-con-los-narcodrones.html"
+        }
+      ],
+      "alsoIn": [
+        "DRONES (COUNTER-UAS)",
+        "FORCE PROTECTION"
+      ]
+    },
+    {
+      "id": "lx-gps-geoposicionadores",
+      "term": "dispositivos GPS / geoposicionadores",
+      "gloss": "GPS devices hidden in containers or cargo to mark, locate and recover drug loads",
+      "literal": "lit. \"GPS devices / geopositioners\"",
+      "category": "EQUIPMENT & TRACKING",
+      "region": "Manzanillo, Colima (seaport; not the northern border)",
+      "rating": "B3",
+      "tag": "OBSERVED",
+      "confidence": "Low",
+      "drift": "One source, one seaport; do not assume the same use on the northern border.",
+      "notes": "USED BY: official/press term. La Opinión de México (5 Dec 2024), quoting a Sedena S/2 military-intelligence report: the CJNG installs \"dispositivos GPS en contenedores de su interés\" to mark, locate and recover loads. Single source, port setting. THIN DATA for the land border.",
+      "usedBy": "official/press term",
+      "source": "La Opinión de México, \"Vigila CJNG droga con GPS\" (5 Dec 2024)",
+      "lang": "es",
+      "variants": [
+        {
+          "text": "geoposicionadores",
+          "type": "variant",
+          "basis": "Headline wording."
+        },
+        {
+          "text": "dispositivos GPS",
+          "type": "variant",
+          "basis": "Quoted Sedena wording."
+        }
+      ],
+      "added": "2026-12-12",
+      "updated": "2026-12-12",
+      "sourceDate": "2024-12-05",
+      "englishKeywords": [
+        "GPS tracker",
+        "tracker on load",
+        "beacon",
+        "container tracker",
+        "locator",
+        "geopositioner"
+      ],
+      "sourceUrls": [
+        {
+          "label": "La Opinión de México, \"Vigila CJNG droga con GPS\" (5 Dec 2024)",
+          "url": "https://laopiniondemexico.mx/vigila-cjng-droga-con-gps/"
+        }
+      ]
+    },
+    {
+      "id": "lx-radio-tecnico-repetidoras",
+      "term": "radio técnico / repetidoras / antenas",
+      "gloss": "cartel radio network: handheld radios, antennas and signal repeaters, run by a \"radio técnico\" (technician)",
+      "literal": "lit. \"radio technician / repeaters\"",
+      "category": "EQUIPMENT & TRACKING",
+      "region": "Gulf states and Texas–Guatemala network (Los Zetas era, 2008–2011)",
+      "rating": "B2",
+      "tag": "OBSERVED",
+      "confidence": "Moderate",
+      "drift": "Historical (Zetas era); not evidence of current use.",
+      "notes": "USED BY: both (press term \"radio técnico\"; research term \"proprietary radio network\"). Popular Science (2014) describes handheld radios, antennas and repeaters; a hijacked-repeater method; and a technician role. A peer-reviewed article (J. Strategic Security, 2016) describes a proprietary encrypted radio network of hundreds of antennas and repeaters. Current cartel radio use on this corridor is NOT YET COLLECTED. No frequencies or radio codes are listed here.",
+      "usedBy": "both (press term \"radio técnico\"; research term \"proprietary radio network\")",
+      "source": "Popular Science, \"Radio Tecnico: How The Zetas Cartel Took Over Mexico With Walkie-Talkies\" (25 Mar 2014)",
+      "lang": "es",
+      "variants": [
+        {
+          "text": "radio técnico",
+          "type": "role",
+          "basis": "Popular Science article title."
+        },
+        {
+          "text": "repetidoras",
+          "type": "plural",
+          "basis": "Spanish for repeaters."
+        }
+      ],
+      "added": "2026-12-12",
+      "updated": "2026-12-12",
+      "sourceDate": "2016-03-14",
+      "englishKeywords": [
+        "radio network",
+        "repeater",
+        "radios",
+        "walkie-talkie",
+        "antenna",
+        "radio technician",
+        "cartel radio"
+      ],
+      "sourceUrls": [
+        {
+          "label": "Popular Science, \"Radio Tecnico: How The Zetas Cartel Took Over Mexico With Walkie-Talkies\" (25 Mar 2014)",
+          "url": "https://www.popsci.com/article/technology/radio-tecnico-how-zetas-cartel-took-over-mexico-walkie-talkies/"
+        },
+        {
+          "label": "Journal of Strategic Security (USF), Halverson, \"Los Zetas and Proprietary Radio Network Development\" (2016)",
+          "url": "https://digitalcommons.usf.edu/jss/vol9/iss1/7"
+        }
+      ]
+    },
+    {
+      "id": "lx-camaras-videovigilancia",
+      "term": "cámaras de videovigilancia (del narco)",
+      "gloss": "hundreds of surveillance cameras set up by cartel factions to watch roads and rivals",
+      "literal": "lit. \"video-surveillance cameras\"",
+      "category": "EQUIPMENT & TRACKING",
+      "region": "Sinaloa",
+      "rating": "B2",
+      "tag": "OBSERVED",
+      "confidence": "Moderate",
+      "drift": "Press wording.",
+      "notes": "USED BY: official/press term. El Universal (5 May 2025): federal and local authorities detected \"cientos de cámaras de videovigilancia\" in the Chapitos-Mayos fight, alongside armed drones and improvised explosive devices.",
+      "usedBy": "official/press term",
+      "source": "El Universal, \"Crece tecnología del narco con uso de jammers\" (5 May 2025)",
+      "lang": "es",
+      "variants": [
+        {
+          "text": "videovigilancia",
+          "type": "short",
+          "basis": "El Universal wording."
+        }
+      ],
+      "added": "2026-12-12",
+      "updated": "2026-12-12",
+      "sourceDate": "2025-05-05",
+      "englishKeywords": [
+        "surveillance camera",
+        "camera",
+        "cartel cameras",
+        "CCTV",
+        "video surveillance"
+      ],
+      "sourceUrls": [
+        {
+          "label": "El Universal, \"Crece tecnología del narco con uso de jammers\" (5 May 2025)",
+          "url": "https://www.eluniversal.com.mx/nacion/crece-tecnologia-del-narco-con-uso-de-jammers/"
+        }
+      ]
+    },
+    {
+      "id": "lx-equipo-tactico",
+      "term": "equipo táctico / armamento de grueso calibre",
+      "gloss": "tactical gear (vests, helmets, radios) and heavy weapons listed in official seizure statements",
+      "literal": "lit. \"tactical equipment / heavy-caliber weapons\"",
+      "category": "EQUIPMENT & TRACKING",
+      "region": "Mexico (Defensa seizure statements)",
+      "rating": "B2",
+      "tag": "OBSERVED",
+      "confidence": "Moderate",
+      "drift": "Official/press inventory wording, not cartel slang.",
+      "notes": "USED BY: official/press term. Excélsior (15 Nov 2026) lists \"diez armas largas, 93 cargadores, 3 mil 807 cartuchos ... y diverso equipo táctico\" after troops repelled an attack in Nayarit. Luz Noticias (11 Dec 2026) describes metal structures adapted for \"armamento de grueso calibre\".",
+      "usedBy": "official/press term",
+      "source": "Excélsior, \"Defensa repele agresión en Nayarit; asegura arsenal, vehículos y equipo táctico\" (15 Nov 2026)",
+      "lang": "es",
+      "variants": [],
+      "added": "2026-12-12",
+      "updated": "2026-12-12",
+      "sourceDate": "2026-12-11",
+      "englishKeywords": [
+        "tactical gear",
+        "body armor",
+        "vest",
+        "heavy weapons",
+        "weapons mount",
+        "equipment"
+      ],
+      "sourceUrls": [
+        {
+          "label": "Excélsior, \"Defensa repele agresión en Nayarit; asegura arsenal, vehículos y equipo táctico\" (15 Nov 2026)",
+          "url": "https://www.excelsior.com.mx/nacional/defensa-repele-agresion-nayarit-asegura-arsenal-vehiculos-y-equipo-tactico"
+        },
+        {
+          "label": "Luz Noticias, \"Aseguran 14 camionetas robadas en EU en Guasave; seis tenían blindaje y dos estructuras para Calibre 50\" (11 Dec 2026)",
+          "url": "https://www.luznoticias.mx/2026-12-11/policiaca/aseguran-14-camionetas-robadas-en-eu-en-guasave-seis-tenian-blindaje-y-dos-estructuras-para-calibre-50/318915"
+        }
+      ],
+      "alsoIn": [
+        "FORCE PROTECTION",
+        "WEAPONS"
+      ]
+    },
+    {
+      "id": "lx-blindaje-artesanal",
+      "term": "blindaje artesanal / unidades blindadas / estructuras para calibre 50",
+      "gloss": "home-made armor on pickups, and metal mounts for .50-caliber weapons",
+      "literal": "lit. \"artisanal armor / structures for caliber 50\"",
+      "category": "FORCE PROTECTION",
+      "region": "Sinaloa (Guasave seizure, 9 Dec 2026)",
+      "rating": "B2",
+      "tag": "OBSERVED",
+      "confidence": "Moderate",
+      "drift": "Press wording; cartel slang for armored trucks not confirmed in these sources.",
+      "notes": "USED BY: official/press term. Luz Noticias (11 Dec 2026): 14 pickups with U.S. theft reports seized by the Mexican Army; four with factory armor, two with artisanal modifications including metal structures adapted for heavy-caliber weapons. La Razón (11 Dec 2026): the Defensa stated all 14 carry theft reports in the United States. The search that found these also returned the words \"monstruos\" and \"narcotanques\", which are NOT in these two pages: THIN DATA.",
+      "usedBy": "official/press term",
+      "source": "Luz Noticias, \"Aseguran 14 camionetas robadas en EU en Guasave; seis tenían blindaje y dos estructuras para Calibre 50\" (11 Dec 2026)",
+      "lang": "es",
+      "variants": [
+        {
+          "text": "blindaje artesanal",
+          "type": "variant",
+          "basis": "Luz Noticias wording."
+        },
+        {
+          "text": "calibre 50",
+          "type": "variant",
+          "basis": "Luz Noticias headline."
+        }
+      ],
+      "added": "2026-12-12",
+      "updated": "2026-12-12",
+      "sourceDate": "2026-12-11",
+      "englishKeywords": [
+        "armored truck",
+        "homemade armor",
+        ".50 caliber mount",
+        "armored pickup",
+        "gun truck",
+        "stolen vehicles"
+      ],
+      "sourceUrls": [
+        {
+          "label": "Luz Noticias, \"Aseguran 14 camionetas robadas en EU en Guasave; seis tenían blindaje y dos estructuras para Calibre 50\" (11 Dec 2026)",
+          "url": "https://www.luznoticias.mx/2026-12-11/policiaca/aseguran-14-camionetas-robadas-en-eu-en-guasave-seis-tenian-blindaje-y-dos-estructuras-para-calibre-50/318915"
+        },
+        {
+          "label": "La Razón de México, \"Aseguran flota de camionetas robadas en EU al cártel del Chapo Isidro\" (11 Dec 2026)",
+          "url": "https://www.razon.com.mx/mexico/2026/12/10/aseguran-flota-de-camionetas-robadas-en-eu-al-cartel-del-chapo-isidro/"
+        }
+      ],
+      "alsoIn": [
+        "WEAPONS"
+      ]
+    },
+    {
+      "id": "lx-aei-explosivos-artesanales",
+      "term": "artefactos explosivos improvisados / AEI / explosivos artesanales / minas artesanales",
+      "gloss": "improvised explosive devices, including mine-type devices and drone-dropped devices",
+      "literal": "lit. \"improvised explosive devices / home-made mines\"",
+      "category": "FORCE PROTECTION",
+      "region": "Michoacán, Sinaloa and other states",
+      "rating": "B2",
+      "tag": "OBSERVED",
+      "confidence": "Moderate",
+      "drift": "Official/press wording.",
+      "notes": "USED BY: official/press term. El Universal (10 Dec 2025): Michoacán's explosives unit reports 4,097 explosives deactivated since 2023, mostly dropped from drones, and calls explosives with drones and mine-type devices a lasting practice; El Universal (5 May 2025) lists \"artefactos explosivos improvisados\" in the Chapitos-Mayos fight. Report any mention immediately.",
+      "usedBy": "official/press term",
+      "source": "El Universal, \"Drones con explosivos y minas artesanales; una práctica que vino para quedarse\" (10 Dec 2025)",
+      "lang": "es",
+      "variants": [
+        {
+          "text": "AEI",
+          "type": "abbreviation",
+          "basis": "Common abbreviation; the sources spell out the phrase."
+        },
+        {
+          "text": "minas artesanales",
+          "type": "variant",
+          "basis": "El Universal headline."
+        },
+        {
+          "text": "tipo mina",
+          "type": "variant",
+          "basis": "El Universal wording."
+        }
+      ],
+      "added": "2026-12-12",
+      "updated": "2026-12-12",
+      "sourceDate": "2025-12-10",
+      "englishKeywords": [
+        "IED",
+        "improvised explosive device",
+        "homemade mine",
+        "landmine",
+        "booby trap",
+        "explosives"
+      ],
+      "sourceUrls": [
+        {
+          "label": "El Universal, \"Drones con explosivos y minas artesanales; una práctica que vino para quedarse\" (10 Dec 2025)",
+          "url": "https://www.eluniversal.com.mx/nacion/drones-con-explosivos-y-minas-artesanales-una-practica-que-vino-para-quedarse-advierte-jefe-antibombas-de-michoacan/"
+        },
+        {
+          "label": "El Universal, \"Crece tecnología del narco con uso de jammers\" (5 May 2025)",
+          "url": "https://www.eluniversal.com.mx/nacion/crece-tecnologia-del-narco-con-uso-de-jammers/"
+        }
+      ]
+    },
+    {
+      "id": "lx-laser-aeronaves",
+      "term": "láser contra aeronaves (laser strike)",
+      "gloss": "a laser aimed at an aircraft crew, which can blind pilots",
+      "literal": "lit. \"laser\"",
+      "category": "FORCE PROTECTION",
+      "region": "Texas–Mexico river border (CBP release)",
+      "rating": "A2",
+      "tag": "OBSERVED",
+      "confidence": "Moderate",
+      "drift": "Event reported; attribution to a cartel NOT YET COLLECTED.",
+      "notes": "USED BY: official/press term. CBP (18 Feb 2025): six incidents in four months forced air crews to take evasive action; in the latest, a helicopter was struck three times by a laser that originated from a vehicle on the Mexican riverbank. The release does not name a cartel or say the aimers were smugglers. THIN DATA on cartel use and Spanish wording.",
+      "usedBy": "official/press term",
+      "source": "U.S. Customs and Border Protection, \"AMO Aircraft Targeted with Lasers\" (18 Feb 2025)",
+      "lang": "en",
+      "variants": [],
+      "added": "2026-12-12",
+      "updated": "2026-12-12",
+      "sourceDate": "2025-02-18",
+      "englishKeywords": [
+        "laser",
+        "laser strike",
+        "laser pointer",
+        "lasing aircraft",
+        "laser at helicopter"
+      ],
+      "sourceUrls": [
+        {
+          "label": "U.S. Customs and Border Protection, \"AMO Aircraft Targeted with Lasers\" (18 Feb 2025)",
+          "url": "https://www.cbp.gov/newsroom/national-media-release/amo-aircraft-targeted-lasers"
+        }
+      ]
+    },
+    {
+      "id": "lx-arsenal-armas-largas",
+      "term": "arsenal / armas largas / granadas / cargadores y cartuchos",
+      "gloss": "weapons inventory words used in official seizure statements",
+      "literal": "lit. \"arsenal / long guns / grenades / magazines and cartridges\"",
+      "category": "WEAPONS",
+      "region": "Mexico (Defensa and Guardia Nacional statements)",
+      "rating": "B2",
+      "tag": "OBSERVED",
+      "confidence": "Moderate",
+      "drift": "Official/press inventory wording, not cartel slang.",
+      "notes": "USED BY: official/press term. Excélsior (15 Nov 2026): \"diez armas largas, 93 cargadores, 3 mil 807 cartuchos\"; Excélsior (Dec 2026, Zacatecas): troops repelled an armed attack and seized \"armas, granadas y tres vehículos\"; Milenio (9 Dec 2026): \"aseguraron arsenal\". Cartel slang for these items is in the existing weapons entries (cuerno de chivo; cortas / largas).",
+      "usedBy": "official/press term",
+      "source": "Excélsior, \"Defensa repele agresión en Nayarit; asegura arsenal, vehículos y equipo táctico\" (15 Nov 2026)",
+      "lang": "es",
+      "variants": [
+        {
+          "text": "armas largas",
+          "type": "variant",
+          "basis": "Excélsior wording."
+        },
+        {
+          "text": "granadas",
+          "type": "item",
+          "basis": "Excélsior wording."
+        },
+        {
+          "text": "arsenal",
+          "type": "variant",
+          "basis": "Milenio wording."
+        }
+      ],
+      "added": "2026-12-12",
+      "updated": "2026-12-12",
+      "sourceDate": "2026-12-09",
+      "englishKeywords": [
+        "arsenal",
+        "long guns",
+        "rifles",
+        "grenades",
+        "magazines",
+        "ammunition",
+        "seized weapons"
+      ],
+      "sourceUrls": [
+        {
+          "label": "Excélsior, \"Defensa repele agresión en Nayarit; asegura arsenal, vehículos y equipo táctico\" (15 Nov 2026)",
+          "url": "https://www.excelsior.com.mx/nacional/defensa-repele-agresion-nayarit-asegura-arsenal-vehiculos-y-equipo-tactico"
+        },
+        {
+          "label": "Excélsior, \"CJNG en Zacatecas: Ejército repele ataque y asegura armas\" (Dec 2026)",
+          "url": "https://www.excelsior.com.mx/nacional/ejercito-repele-agresion-cjng"
+        },
+        {
+          "label": "Grupo Milenio, \"Ejército desarticula célula delictiva en Sinaloa; hay detenidos\" (9 Dec 2026)",
+          "url": "https://www.milenio.com/estados/ejercito-desarticula-celula-delictiva-sinaloa-detenidos"
+        }
+      ],
+      "alsoIn": [
+        "FORCE PROTECTION"
+      ]
+    },
+    {
+      "id": "lx-repeler-agresion",
+      "term": "repeler una agresión / agresión armada",
+      "gloss": "official wording that troops were attacked and defended themselves",
+      "literal": "lit. \"to repel an aggression\"",
+      "category": "MEXICAN MILITARY & POLICE",
+      "region": "Mexico (Defensa, Ejército, Guardia Nacional)",
+      "rating": "B2",
+      "tag": "OBSERVED",
+      "confidence": "Moderate",
+      "drift": "Official wording; the account of who fired first is the official one.",
+      "notes": "USED BY: official/press term. Excélsior (15 Nov 2026 and Dec 2026): \"Defensa repele agresión\", \"repelieron una agresión armada atribuida a integrantes del Cártel Jalisco Nueva Generación\". Los Noticieristas (10 Dec 2026): \"agresión a militares\" in Culiacán.",
+      "usedBy": "official/press term",
+      "source": "Excélsior, \"Defensa repele agresión en Nayarit; asegura arsenal, vehículos y equipo táctico\" (15 Nov 2026)",
+      "lang": "es",
+      "variants": [
+        {
+          "text": "repelió la agresión",
+          "type": "variant",
+          "basis": "Excélsior wording."
+        },
+        {
+          "text": "agresión armada",
+          "type": "variant",
+          "basis": "Excélsior wording."
+        },
+        {
+          "text": "agresión a militares",
+          "type": "variant",
+          "basis": "Los Noticieristas wording."
+        }
+      ],
+      "added": "2026-12-12",
+      "updated": "2026-12-12",
+      "sourceDate": "2026-12-10",
+      "englishKeywords": [
+        "repel attack",
+        "armed aggression",
+        "attack on troops",
+        "ambush",
+        "returned fire",
+        "attack on soldiers"
+      ],
+      "sourceUrls": [
+        {
+          "label": "Excélsior, \"Defensa repele agresión en Nayarit; asegura arsenal, vehículos y equipo táctico\" (15 Nov 2026)",
+          "url": "https://www.excelsior.com.mx/nacional/defensa-repele-agresion-nayarit-asegura-arsenal-vehiculos-y-equipo-tactico"
+        },
+        {
+          "label": "Excélsior, \"CJNG en Zacatecas: Ejército repele ataque y asegura armas\" (Dec 2026)",
+          "url": "https://www.excelsior.com.mx/nacional/ejercito-repele-agresion-cjng"
+        },
+        {
+          "label": "Los Noticieristas, \"Fueron 4 detenidos tras agresión a militares en Culiacán: SSPE\" (10 Dec 2026)",
+          "url": "https://losnoticieristas.com/policiaca/2026/12/10/fueron-4-detenidos-tras-agresion-a-militares-en-culiacan-sspe-165932.html"
+        }
+      ],
+      "alsoIn": [
+        "FORCE PROTECTION"
+      ]
+    },
+    {
+      "id": "lx-aseguramiento-asegurar",
+      "term": "aseguramiento / asegurar",
+      "gloss": "official word for seizing weapons, drugs, vehicles or property (not \"to insure\")",
+      "literal": "lit. \"securing / to secure\"",
+      "category": "MEXICAN MILITARY & POLICE",
+      "region": "Mexico (Defensa, Guardia Nacional)",
+      "rating": "B2",
+      "tag": "OBSERVED",
+      "confidence": "Moderate",
+      "drift": "Official wording.",
+      "notes": "USED BY: official/press term. Excélsior (Dec 2026): \"el aseguramiento de armas, granadas y tres vehículos\"; Excélsior (15 Nov 2026): \"el aseguramiento del inmueble\"; La Razón (11 Dec 2026): \"aseguraron 14 vehículos\".",
+      "usedBy": "official/press term",
+      "source": "Excélsior, \"CJNG en Zacatecas: Ejército repele ataque y asegura armas\" (Dec 2026)",
+      "lang": "es",
+      "variants": [
+        {
+          "text": "aseguraron",
+          "type": "verb",
+          "basis": "La Razón wording."
+        },
+        {
+          "text": "aseguran",
+          "type": "verb",
+          "basis": "Press headline wording."
+        }
+      ],
+      "added": "2026-12-12",
+      "updated": "2026-12-12",
+      "sourceDate": "2026-12-11",
+      "englishKeywords": [
+        "seizure",
+        "seized",
+        "confiscated",
+        "secured",
+        "seize weapons"
+      ],
+      "sourceUrls": [
+        {
+          "label": "Excélsior, \"CJNG en Zacatecas: Ejército repele ataque y asegura armas\" (Dec 2026)",
+          "url": "https://www.excelsior.com.mx/nacional/ejercito-repele-agresion-cjng"
+        },
+        {
+          "label": "Excélsior, \"Defensa repele agresión en Nayarit; asegura arsenal, vehículos y equipo táctico\" (15 Nov 2026)",
+          "url": "https://www.excelsior.com.mx/nacional/defensa-repele-agresion-nayarit-asegura-arsenal-vehiculos-y-equipo-tactico"
+        },
+        {
+          "label": "La Razón de México, \"Aseguran flota de camionetas robadas en EU al cártel del Chapo Isidro\" (11 Dec 2026)",
+          "url": "https://www.razon.com.mx/mexico/2026/12/10/aseguran-flota-de-camionetas-robadas-en-eu-al-cartel-del-chapo-isidro/"
+        }
+      ]
+    },
+    {
+      "id": "lx-celula-delictiva",
+      "term": "célula delictiva / célula de presuntos sicarios",
+      "gloss": "official wording for a small criminal cell",
+      "literal": "lit. \"criminal cell\"",
+      "category": "MEXICAN MILITARY & POLICE",
+      "region": "Mexico (Ejército, SSPC statements)",
+      "rating": "B2",
+      "tag": "OBSERVED",
+      "confidence": "Moderate",
+      "drift": "Official/press wording; a cell is not a named group.",
+      "notes": "USED BY: official/press term. Grupo Milenio (9 Dec 2026): \"Ejército desarticula célula delictiva en Sinaloa\"; the text says Army elements detained four members of \"una célula de presuntos sicarios\".",
+      "usedBy": "official/press term",
+      "source": "Grupo Milenio, \"Ejército desarticula célula delictiva en Sinaloa; hay detenidos\" (9 Dec 2026)",
+      "lang": "es",
+      "variants": [
+        {
+          "text": "desarticula",
+          "type": "verb",
+          "basis": "Milenio headline."
+        }
+      ],
+      "added": "2026-12-12",
+      "updated": "2026-12-12",
+      "sourceDate": "2026-12-09",
+      "englishKeywords": [
+        "criminal cell",
+        "cell",
+        "hitmen cell",
+        "gunmen cell",
+        "dismantled cell"
+      ],
+      "sourceUrls": [
+        {
+          "label": "Grupo Milenio, \"Ejército desarticula célula delictiva en Sinaloa; hay detenidos\" (9 Dec 2026)",
+          "url": "https://www.milenio.com/estados/ejercito-desarticula-celula-delictiva-sinaloa-detenidos"
+        }
+      ]
+    },
+    {
+      "id": "lx-personal-militar-elementos",
+      "term": "personal militar / elementos del Ejército / efectivos",
+      "gloss": "official ways to say soldiers and troops",
+      "literal": "lit. \"military personnel / Army elements / effectives\"",
+      "category": "MEXICAN MILITARY & POLICE",
+      "region": "Mexico (Defensa, Guardia Nacional)",
+      "rating": "B2",
+      "tag": "OBSERVED",
+      "confidence": "Moderate",
+      "drift": "Official wording. The terms name no unit and say nothing about any position.",
+      "notes": "USED BY: official/press term. Excélsior (15 Nov 2026): \"la agresión al personal militar\"; Milenio (9 Dec 2026): \"elementos del Ejército mexicano\" and \"el personal militar\"; Excélsior (Dec 2026): \"efectivos\".",
+      "usedBy": "official/press term",
+      "source": "Excélsior, \"Defensa repele agresión en Nayarit; asegura arsenal, vehículos y equipo táctico\" (15 Nov 2026)",
+      "lang": "es",
+      "variants": [
+        {
+          "text": "elementos",
+          "type": "short",
+          "basis": "Press wording."
+        },
+        {
+          "text": "efectivos",
+          "type": "short",
+          "basis": "Excélsior wording."
+        }
+      ],
+      "added": "2026-12-12",
+      "updated": "2026-12-12",
+      "sourceDate": "2026-12-09",
+      "englishKeywords": [
+        "soldiers",
+        "troops",
+        "military personnel",
+        "Army elements",
+        "service members"
+      ],
+      "sourceUrls": [
+        {
+          "label": "Excélsior, \"Defensa repele agresión en Nayarit; asegura arsenal, vehículos y equipo táctico\" (15 Nov 2026)",
+          "url": "https://www.excelsior.com.mx/nacional/defensa-repele-agresion-nayarit-asegura-arsenal-vehiculos-y-equipo-tactico"
+        },
+        {
+          "label": "Grupo Milenio, \"Ejército desarticula célula delictiva en Sinaloa; hay detenidos\" (9 Dec 2026)",
+          "url": "https://www.milenio.com/estados/ejercito-desarticula-celula-delictiva-sinaloa-detenidos"
+        },
+        {
+          "label": "Excélsior, \"CJNG en Zacatecas: Ejército repele ataque y asegura armas\" (Dec 2026)",
+          "url": "https://www.excelsior.com.mx/nacional/ejercito-repele-agresion-cjng"
+        }
+      ]
+    },
+    {
+      "id": "lx-patrullaje-reconocimiento",
+      "term": "patrullajes de vigilancia y reconocimientos terrestres / recorridos de prevención / puntos de revisión itinerantes",
+      "gloss": "official wording for routine patrols, ground reconnaissance and moving inspection points",
+      "literal": "lit. \"surveillance patrols and ground reconnaissance / prevention rounds / roving inspection points\"",
+      "category": "MEXICAN MILITARY & POLICE",
+      "region": "Mexico (Defensa, state security)",
+      "rating": "B2",
+      "tag": "OBSERVED",
+      "confidence": "Moderate",
+      "drift": "Official wording.",
+      "notes": "USED BY: official/press term. Excélsior (15 Nov 2026 and Dec 2026): \"patrullajes de vigilancia y reconocimientos terrestres\"; Los Noticieristas (10 Dec 2026): \"recorridos de prevención\"; Luz Noticias (11 Dec 2026): \"puntos de revisión itinerantes\". Specific sites are not listed here and stay internal-only elsewhere.",
+      "usedBy": "official/press term",
+      "source": "Excélsior, \"Defensa repele agresión en Nayarit; asegura arsenal, vehículos y equipo táctico\" (15 Nov 2026)",
+      "lang": "es",
+      "variants": [
+        {
+          "text": "recorridos de prevención",
+          "type": "variant",
+          "basis": "Los Noticieristas wording."
+        },
+        {
+          "text": "puntos de revisión",
+          "type": "variant",
+          "basis": "Luz Noticias wording."
+        }
+      ],
+      "added": "2026-12-12",
+      "updated": "2026-12-12",
+      "sourceDate": "2026-12-11",
+      "englishKeywords": [
+        "patrol",
+        "reconnaissance",
+        "inspection point",
+        "roving inspection point",
+        "prevention patrol",
+        "ground patrol"
+      ],
+      "sourceUrls": [
+        {
+          "label": "Excélsior, \"Defensa repele agresión en Nayarit; asegura arsenal, vehículos y equipo táctico\" (15 Nov 2026)",
+          "url": "https://www.excelsior.com.mx/nacional/defensa-repele-agresion-nayarit-asegura-arsenal-vehiculos-y-equipo-tactico"
+        },
+        {
+          "label": "Excélsior, \"CJNG en Zacatecas: Ejército repele ataque y asegura armas\" (Dec 2026)",
+          "url": "https://www.excelsior.com.mx/nacional/ejercito-repele-agresion-cjng"
+        },
+        {
+          "label": "Los Noticieristas, \"Fueron 4 detenidos tras agresión a militares en Culiacán: SSPE\" (10 Dec 2026)",
+          "url": "https://losnoticieristas.com/policiaca/2026/12/10/fueron-4-detenidos-tras-agresion-a-militares-en-culiacan-sspe-165932.html"
+        },
+        {
+          "label": "Luz Noticias, \"Aseguran 14 camionetas robadas en EU en Guasave; seis tenían blindaje y dos estructuras para Calibre 50\" (11 Dec 2026)",
+          "url": "https://www.luznoticias.mx/2026-12-11/policiaca/aseguran-14-camionetas-robadas-en-eu-en-guasave-seis-tenian-blindaje-y-dos-estructuras-para-calibre-50/318915"
+        }
+      ],
+      "alsoIn": [
+        "FORCE PROTECTION"
+      ]
+    },
+    {
+      "id": "lx-fentanilo-nombres",
+      "term": "chiva blanca / M30 / China girl / China white / heroína sintética / El fenta / Tango",
+      "gloss": "street names for illicit fentanyl in Mexico, as listed by a Mexican health official",
+      "literal": "lit. \"white chiva / M30 / China girl\"",
+      "category": "DRUG TRAFFICKING",
+      "region": "Mexico (government statement, 2023)",
+      "rating": "B2",
+      "tag": "OBSERVED",
+      "confidence": "Moderate",
+      "drift": "\"Chiva\" alone is heroin in other sources; check context.",
+      "notes": "USED BY: both (listed by a Mexican health official; street names). El Universal (11 Apr 2023): Undersecretary Hugo López-Gatell listed \"Heroína blanca, Heroína sintética, Chiva blanca, El fenta, M30, China White, China girl, Tango\" and said pills can be light blue, plus powder, capsules and candy. The existing \"chiva / tecata / goma\" entry covers heroin; \"chiva blanca\" here is the fentanyl sense in this source.",
+      "usedBy": "both (listed by a Mexican health official; street names)",
+      "source": "El Universal, \"Chiva blanca, M30, China girl... y otros nombres del fentanilo en las calles de México\" (11 Apr 2023)",
+      "lang": "es",
+      "variants": [
+        {
+          "text": "chiva blanca",
+          "type": "variant",
+          "basis": "Listed in the El Universal article."
+        },
+        {
+          "text": "M30",
+          "type": "variant",
+          "basis": "Listed in the El Universal article."
+        },
+        {
+          "text": "China girl",
+          "type": "variant",
+          "basis": "Listed in the El Universal article."
+        },
+        {
+          "text": "China white",
+          "type": "variant",
+          "basis": "Listed in the El Universal article."
+        },
+        {
+          "text": "heroína sintética",
+          "type": "variant",
+          "basis": "Listed in the El Universal article."
+        },
+        {
+          "text": "El fenta",
+          "type": "variant",
+          "basis": "Listed in the El Universal article."
+        }
+      ],
+      "added": "2026-12-12",
+      "updated": "2026-12-12",
+      "sourceDate": "2023-04-11",
+      "englishKeywords": [
+        "fentanyl",
+        "M30",
+        "blue pill",
+        "China white",
+        "China girl",
+        "synthetic heroin",
+        "fenta",
+        "counterfeit pill"
+      ],
+      "sourceUrls": [
+        {
+          "label": "El Universal, \"Chiva blanca, M30, China girl... y otros nombres del fentanilo en las calles de México\" (11 Apr 2023)",
+          "url": "https://www.eluniversal.com.mx/nacion/chiva-blanca-m30-china-girl-y-otros-nombres-del-fentanilo-en-las-calles-de-mexico/"
+        }
+      ]
+    },
+    {
+      "id": "lx-tabique-tubo",
+      "term": "tabiques / tubos (cuadros)",
+      "gloss": "package shapes for cocaine, precursors and fentanyl loads that cartels track",
+      "literal": "lit. \"bricks / tubes\"",
+      "category": "DRUG TRAFFICKING",
+      "region": "Manzanillo, Colima (seaport report)",
+      "rating": "B3",
+      "tag": "OBSERVED",
+      "confidence": "Low",
+      "drift": "One source; port setting.",
+      "notes": "USED BY: official/press term. La Opinión de México (5 Dec 2024), quoting Sedena S/2: GPS used to track \"cuadros\", \"tabiques\", \"tubos\", paquetes and loads of cocaine, precursor chemicals and fentanyl. Single source; shipping setting. The existing \"cuadro / ladrillo\" entry covers the cocaine-brick sense.",
+      "usedBy": "official/press term",
+      "source": "La Opinión de México, \"Vigila CJNG droga con GPS\" (5 Dec 2024)",
+      "lang": "es",
+      "variants": [
+        {
+          "text": "tabique",
+          "type": "singular",
+          "basis": "Quoted Sedena wording."
+        },
+        {
+          "text": "tubo",
+          "type": "singular",
+          "basis": "Quoted Sedena wording."
+        }
+      ],
+      "added": "2026-12-12",
+      "updated": "2026-12-12",
+      "sourceDate": "2024-12-05",
+      "englishKeywords": [
+        "brick",
+        "tube",
+        "package",
+        "cocaine package",
+        "load shape"
+      ],
+      "sourceUrls": [
+        {
+          "label": "La Opinión de México, \"Vigila CJNG droga con GPS\" (5 Dec 2024)",
+          "url": "https://laopiniondemexico.mx/vigila-cjng-droga-con-gps/"
+        }
+      ]
     }
   ],
   "categoryNotes": {
-    "MEXICAN MILITARY & SECURITY RADIO CODES": "No official Mexican military or police radio code list was found in open sources. Codes vary by state, agency and era, and agencies keep their claves unpublished (Jalisco classified its list in 2009). Entries are grouped: (a) standard alphabets, (b) civil-band trucker codes that are NOT police or military codes, (c) cartel lookout and alert terms for security forces. Circular reprints count as one source.",
-    "SMUGGLING & CROSSING ROUTES": "Migrant-smuggler (coyote/pollero) and route language for the El Paso–Juárez corridor. Groups: (d) smuggler language, (e) route and orientation language. Ordinary words are flagged; a term is not a code unless its source says so."
+    "DRUG TRAFFICKING": "Cover terms for drugs, packages and loads.",
+    "HUMAN SMUGGLING": "Smugglers, guides, crossing methods, routes and the language of migrant smuggling (groups (d) and (e) below).",
+    "MONEY LAUNDERING": "Bulk cash, mirror transactions and front-person wording.",
+    "MESSAGES & CUSTODY": "Banners and messages, and wording about custody, extradition and expulsion.",
+    "VIOLENCE & ROLES": "Roles inside armed groups, plazas and violence wording.",
+    "WEAPONS": "Slang and official words for weapons. Some entries are Brazilian Portuguese and say so in their region.",
+    "MEXICAN MILITARY & POLICE": "Wording used by or about Mexican military and police: radio-style words and the official wording of Defensa, Guardia Nacional and state statements. THIN DATA: \"generador de violencia\", \"puesto de control\" and \"base de operaciones\" were not found in the pages read. No radio-code lists beyond the sourced entries.",
+    "DRONES (COUNTER-UAS)": "Drone and Counter-UAS wording. Terms are for listening and reporting only. THIN DATA: no Spanish cover term for drone cargo drops was found in this week's reporting.",
+    "EQUIPMENT & TRACKING": "Equipment cartels use, and the official words for it. THIN DATA: no sourced term was found for scanners.",
+    "FORCE PROTECTION": "Wording tied to attacks, blockades, explosives and hostile action against security forces. Report any mention immediately. THIN DATA: \"emboscada\", \"dar de baja\", \"tumbar\" and \"bajar\" were not found with a citable source in this release."
   },
   "categoryRelated": {
-    "HUMAN SMUGGLING": [
-      "SMUGGLING & CROSSING ROUTES"
-    ],
-    "SMUGGLING & CROSSING ROUTES": [
+    "DRUG TRAFFICKING": [
+      "MONEY LAUNDERING",
       "HUMAN SMUGGLING"
     ],
-    "MEXICAN MILITARY & SECURITY RADIO CODES": [
+    "HUMAN SMUGGLING": [
+      "DRUG TRAFFICKING"
+    ],
+    "VIOLENCE & ROLES": [
+      "FORCE PROTECTION",
+      "MEXICAN MILITARY & POLICE"
+    ],
+    "MEXICAN MILITARY & POLICE": [
+      "FORCE PROTECTION",
+      "VIOLENCE & ROLES"
+    ],
+    "DRONES (COUNTER-UAS)": [
+      "EQUIPMENT & TRACKING",
+      "FORCE PROTECTION"
+    ],
+    "EQUIPMENT & TRACKING": [
+      "DRONES (COUNTER-UAS)",
+      "FORCE PROTECTION"
+    ],
+    "FORCE PROTECTION": [
+      "DRONES (COUNTER-UAS)",
+      "MEXICAN MILITARY & POLICE",
       "VIOLENCE & ROLES"
     ]
   }

@@ -1,9 +1,22 @@
 {
   "app": "Paso del Norte // Corridor Compass",
-  "edition": "1.4.2",
-  "lastUpdated": "2026-12-12T00:50:00-07:00",
+  "edition": "1.5.0",
+  "lastUpdated": "2026-12-12T15:52:35-07:00",
   "staleAfterDays": 180,
   "changelog": [
+    {
+      "version": "1.5.0",
+      "date": "2026-12-12",
+      "changes": [
+        "The Brief is replaced by TODAY: a dated summary of the day's open-source corridor activity (El Paso–Juárez first, then other corridors) and an I&W list of what to listen for.",
+        "Every item shows its own date, a source link (or a text citation when no verified link exists), an EISP tag and an Admiralty rating.",
+        "Each I&W entry shows what it would indicate, a likelihood and a separate confidence, and buttons to the matching glossary terms.",
+        "The Today screen shows a NOT TODAY banner if the summary is out of date. Open it from the TODAY button at the top or from MORE; COPY and DOWNLOAD .TXT export it.",
+        "The Picture view now opens with the day summary instead of a bottom-line paragraph.",
+        "9 new code words: Cuatro Letras, La Chapiza / La Mayiza, Última Letra, buchón (from the glossary), and cuadro / ladrillo, chiva / tecata / goma, hielo / cristal, mota / gallito, polvo / blanca / negra (DEA 2018 and ABCedario de Juárez), plus extra spellings for mirror transfers, encintado and levantados.",
+        "Added “viaje / viajar / viajes” to the HUMAN SMUGGLING category as a common word used in smuggling adverts (D4, INFERRED, Low; not a confirmed code)."
+      ]
+    },
     {
       "version": "1.4.2",
       "date": "2026-12-12",
@@ -105,44 +118,5 @@
         "First standalone release: 40-term lexicon, TCO watch, border-area map (OpenStreetMap with offline SVG fallback), brief export, day/night/auto display modes, saved user terms with JSON export and import."
       ]
     }
-  ],
-  "brief": {
-    "lines": [
-      "CONTROL LINE: UNCLASSIFIED // OSINT",
-      "PRODUCT: PASO DEL NORTE // CORRIDOR COMPASS — EL PASO / CIUDAD JUÁREZ ASSESSMENT",
-      "DTG GENERATED: {{dtg}}",
-      "ANALYTIC STANDARD: Prepared to ICD-203 analytic standards",
-      "================================================================================",
-      "",
-      "1. BOTTOM LINE UP FRONT (BLUF)",
-      "Open-source federal court dockets, CBP operational releases, FAA airspace NOTAMs, OFAC sanctions actions, and Mexican press reporting indicate that cross-border threat activity in the El Paso – Ciudad Juárez corridor has shifted from high-volume between-port encounters toward drone/lookout surveillance, Port of Entry (POE) narcotics concealment, and personnel pressure ({{lexiconCount}} lexicon terms indexed; {{tcoCount}} TCO profiles tracked). [OBSERVED] Juárez intentional homicides paced roughly 45% lower in 2026 (477 through early Dec vs. 923 in 2025) and El Paso Sector daily migrant encounters fell below 50/day, while El Paso Field Office fentanyl seizures rose +119% with a shift from pills to powder, and FAA 1-NM border UAS restrictions (ZAB 6/9978) remain active through 19 Oct 2027. [INFERRED] It is almost certain that TCO drones and lookouts continue monitoring border personnel and that fentanyl moves primarily through land Ports of Entry. Confidence: Moderate to High (warranted by primary DOJ, CBP, OFAC, and FAA releases, tempered by uncollected internal CBP ACE manifests, raw DHS/FAA drone tracks, and primary Mexican FGR files).",
-      "",
-      "2. KEY JUDGMENTS (ARMY ATP 2-33.4 LIKELIHOOD SEPARATED FROM CONFIDENCE)",
-      "• KJ1 (Drone & Lookout Surveillance): Drones and lookouts keep watching border personnel and patrol movements through 7 Mar 2027 — Almost certain (95–99%). High confidence (warranted by named officials, active FAA 1-NM TFR ZAB 6/9978, and corroborated press reporting).",
-      "• KJ2 (Eastern Displacement): Lookouts keep tracking patrols as crossings displace toward rural ranchland east of El Paso (Clint / Fort Hancock) — Almost certain (95–99%). High confidence.",
-      "• KJ3 (POE Fentanyl Throughput): Fentanyl continues moving mainly through land Ports of Entry (Ysleta–Zaragoza and BOTA) — Almost certain (95–99%). High confidence (warranted by CBP FY26 seizure reporting).",
-      "• KJ4 (Corruption / Insider Smuggling): A new public corruption or insider-smuggling case lands in W.D. Tex. or D.N.M. within 90 days — Likely (55–80%). Moderate confidence (warranted by recurring base rates; primary DOJ dockets not fetched).",
-      "• KJ5 (Explosive Drone Attack on U.S. Side): An explosive-drone attack on the U.S. side of the sector within 90 days — Very unlikely (5–20%). Moderate confidence (12 drone-dropped IEDs seized in the Ojinaga–Aldama corridor in 2026; zero found on U.S. side).",
-      "",
-      "3. TERMINOLOGY & CUSTODY WATCH",
-      "• [OBSERVED] Juárez–El Paso Wiretap Vocabulary: FGR intercepts in the \"El Chivo\" tunnel case documented \"cocina\" (kitchen) and \"ollas\" (pots) for drug labs, and \"hoyos\" (holes) and \"cajas\" (boxes) for drugs, migrants, and tunnels (B2, Moderate confidence).",
-      "• [OBSERVED] Custody Verb Precision: Mexican executive transfers (\"expulsión\", e.g., Johan Paniagua on 3 Dec 2026) differ legally from judicial extradition (\"extradición\") and immigration removal (\"deportación\"); retain exact source verbs.",
-      "• [OBSERVED] Dec 9, 2026 OFAC Action (sb0708): Treasury sanctioned 34 Mexican individuals/entities tied to CJNG leader Audias Flores Silva (\"El Jardinero\") and currency exchange Centro Cambiario Tío Sam (A1, High confidence).",
-      "",
-      "4. CONTRADICTORY EVIDENCE & ALTERNATIVE HYPOTHESES",
-      "• Contradictory Indicators: Juárez homicides are down ~45% YoY and daily sector encounters are under 50/day; Mexican officials have disputed U.S. drone and bounty narratives, and the Feb 2026 airspace closure over \"cartel drone incursion\" claims was publicly disputed.",
-      "• Unverified Lead Discipline: Rumored La Línea–CJNG alliance claims (C3), anonymous X rumors claiming FGR was probing the \"El Paso FBI\" (denied by FGR on 6 Dec, F6), and unconfirmed Oct 2026 kidnap alerts (C3) are excluded from headline judgments.",
-      "",
-      "5. COLLECTION GAPS & REAL-WORLD COLLECTION OWNERS",
-      "• [NOT YET COLLECTED] Sector assault, vehicle-attack, and drone-incursion counts — Owner: CBP El Paso Sector / CBP OPA.",
-      "• [NOT YET COLLECTED] Primary DOJ indictment and sentencing texts (W.D. Tex., D.N.M.) — Owner: USAO W.D. Tex. / D.N.M. / PACER.",
-      "• [NOT YET COLLECTED] Raw drone tracks, passive RF direction-finding logs, and payload data — Owner: DHS Counter-UAS Program / FAA / FBI.",
-      "• [NOT YET COLLECTED] FY2027 port seizure-level data and internal ACE commercial manifests — Owner: CBP Office of Field Operations (OFO).",
-      "• [NOT YET COLLECTED] Mexican federal judicial case status and Chihuahua strip/corridor audit files — Owner: Mexican FGR / Chihuahua Fiscalía / SSPC.",
-      "",
-      "================================================================================",
-      "Closeout: Assessment would change if confirmed 2026 cross-border gunfire or a U.S.-side armed-drone event occurs, or if primary CBP/DOJ records contradict press seizure figures.",
-      "Prepared by Emi Rubio | Open source"
-    ]
-  }
+  ]
 }

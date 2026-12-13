@@ -11,7 +11,7 @@ Needs only Python 3 (no packages)."""
 import hashlib, json, pathlib, re, sys
 
 HERE = pathlib.Path(__file__).resolve().parent
-NAMES = ['lexicon', 'tcos', 'geo', 'meta', 'reference']
+NAMES = ['lexicon', 'tcos', 'geo', 'meta', 'reference', 'today']
 BLOCK = re.compile(r'(<script type="application/json" id="embedded-data">)(.*?)(</script>)', re.S)
 
 def embedded_json(data):

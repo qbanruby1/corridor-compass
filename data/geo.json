@@ -219,17 +219,7 @@
         "hours": "24 hours, 7 days (CBP, City of El Paso)",
         "lanes": "Pedestrians north and south; passenger vehicles northbound; Ready Lanes for RFID documents (City of El Paso).",
         "tolls": "City of El Paso toll applies; amounts NOT YET COLLECTED",
-        "reports": [
-          {
-            "date": "2026-11-05",
-            "source": "El Diario de Juárez (Hérika Martínez Prado), \"Alertan por demoras en el Paso del Norte\"",
-            "url": "https://diario.mx/juarez/2026/nov/05/alertan-por-demoras-en-el-paso-del-norte-1147180.html",
-            "rating": "B2",
-            "eisp": "OBSERVED",
-            "es": "…la Oficina de Aduanas y Protección Fronteriza (CBP…) alertó de posibles retrasos en los tiempos de cruce hacia El Paso… las obras culminarán hasta el primer trimestre de 2027.",
-            "en": "CBP warned of delays crossing into El Paso while advanced scanning technology is installed at Paso del Norte; officials said work runs through the first quarter of 2027, with lane closures through the holiday season."
-          }
-        ],
+        "reports": [],
         "sources": [
           {
             "name": "City of El Paso, International Bridges Department",
@@ -367,17 +357,7 @@
         "hours": "Passenger and pedestrian: 24 hours, 7 days. Commercial: CBP page 6:00 AM–2:00 PM Mon–Fri; City page 6:00 AM–6:00 PM Mon–Fri and 6:00 AM–2:00 PM Sat; BWT notice (11 Dec 2026) Mon–Fri 6 am–4 pm, Sat–Sun closed. Sources disagree; BWT notice is the most recent.",
         "lanes": "BWT max lanes: commercial 3 (RFID), passenger 14, pedestrian 4.",
         "tolls": "No toll listed in collected sources (NOT YET COLLECTED)",
-        "reports": [
-          {
-            "date": "2026-10-23",
-            "source": "CBP release, \"CBP highlights end-of-year border security successes in El Paso\"",
-            "url": "https://www.cbp.gov/newsroom/national-media-release/cbp-highlights-end-year-border-security-successes-el-paso",
-            "rating": "A1",
-            "eisp": "OBSERVED",
-            "es": "",
-            "en": "CBP held its end-of-fiscal-year press conference at the Bridge of the Americas port; the El Paso Field Office reported seizing two to three times more narcotics in some categories than the prior year and conducting southbound inspections for currency, firearms and ammunition."
-          }
-        ],
+        "reports": [],
         "sources": [
           {
             "name": "CBP, El Paso, Texas – 2402 port page",
@@ -541,17 +521,6 @@
       "rating": "A1",
       "source": "CBP BWT feed; City of El Paso",
       "url": "https://bwt.cbp.gov/"
-    },
-    {
-      "title": "Aduana de Ciudad Juárez: 205 vapes seized (26 Nov 2026)",
-      "es": "En el Puente Internacional Reforma, personal de aduanas detectó un vehículo procedente de El Paso, Texas, que fue canalizado a una bahía de revisión.",
-      "en": "At the Reforma International Bridge, customs staff flagged a vehicle coming from El Paso, Texas, and sent it to an inspection bay.",
-      "text": "Official ANAM statement: ANAM with the Guardia Nacional and SSPC. Which bridge \"Puente Internacional Reforma\" refers to is NOT YET COLLECTED, so this item is not attached to a single crossing.",
-      "eisp": "OBSERVED",
-      "rating": "B2",
-      "date": "2026-11-26",
-      "source": "Netnoticias (Redacción), \"Aseguran 205 vapeadores en Aduana de Ciudad Juárez\"",
-      "url": "https://netnoticias.mx/juarez/aseguran-205-vapeadores-en-aduana-de-ciudad-juarez"
     }
   ],
   "bwtSnapshot": {
@@ -2075,86 +2044,6 @@
     }
   },
   "activity": [
-    {
-      "id": "ACT-01",
-      "date": "2026-10-23",
-      "title": "FGR search warrant executed at a house on Av. Rancho Anapra; two detained",
-      "category": "Enforcement action",
-      "region": "Puerto de Anapra, Ciudad Juárez (AREA-NM, Anapra)",
-      "es": "…se reportó una movilización de unidades de la FGR… en la avenida Rancho Anapra, entre las calles Raya y Rémora.",
-      "en": "A deployment of FGR units was reported on Rancho Anapra avenue, between Raya and Rémora streets.",
-      "text": "Federal prosecutors (FGR) posted search authorization folio 230/2026 covering two addresses (colonia Felipe Ángeles and Anapra).",
-      "source": "Calibre 800, \"Cateo en casa de la col. Anapra deja dos detenidos\"",
-      "url": "https://www.calibre800.com/2026/10/23/cateo-en-casa-de-la-col-anapra-deja-dos-detenidos/",
-      "rating": "B3",
-      "eisp": "OBSERVED",
-      "pin": {
-        "lat": 31.774819,
-        "lng": -106.556754,
-        "basis": "Road point for \"Calle Rancho Anapra\" (OSM way 443129131, OpenStreetMap via Nominatim). Marks the named avenue, not the house.",
-        "url": "https://www.openstreetmap.org/way/443129131"
-      }
-    },
-    {
-      "id": "ACT-02",
-      "date": "2026-11-21",
-      "title": "Phone-guided crossings through the Anapra hills toward Cristo Rey; coyote safe house",
-      "category": "Smuggling method / route",
-      "region": "Anapra hills and Cristo Rey (AREA-NM, Anapra)",
-      "es": "Después de caminar solos entre los cerros de Anapra, “Ana” y “Juan”, trataron de esconderse en la montaña de Cristo Rey mientras esperaban otra llamada del “coyote”…",
-      "en": "After walking alone through the Anapra hills, \"Ana\" and \"Juan\" tried to hide on Cristo Rey mountain while waiting for another call from the coyote…",
-      "text": "Migrants said a coyote charged USD 5,000 to cross them from Juárez to Sunland Park, held them in a safe house, then left them at the wall and guided them by phone.",
-      "source": "El Diario de Juárez, \"Guían coyotes a migrantes a través de un celular\"",
-      "url": "https://diario.mx/juarez/2026/nov/21/guian-coyotes-a-migrantes-a-traves-de-un-celular-1149776.html",
-      "rating": "B2",
-      "eisp": "OBSERVED",
-      "pin": {
-        "lat": 31.77444444,
-        "lng": -106.56,
-        "basis": "Puerto de Anapra settlement point (Wikidata Q4751586, P625). Marks the neighborhood, not the route.",
-        "url": "https://www.wikidata.org/wiki/Q4751586"
-      }
-    },
-    {
-      "id": "ACT-03",
-      "date": "2026-08-08",
-      "title": "Coyotes cut \"ventanas\" in the fence along the Anapra–San Jerónimo road",
-      "category": "Crossing method",
-      "region": "Carretera Anapra–San Jerónimo (AREA-NM, Anapra, San Jerónimo)",
-      "es": "…arribaban a la malla fronteriza ubicada sobre la carretera Anapra-Jerónimo, utilizaban una sierra para cortar el metal y creaban una “ventana”…",
-      "en": "…they reached the border fence along the Anapra–Jerónimo road, used a saw to cut the metal and made a \"window\"…",
-      "text": "Reported as the main reason the old 18-ft fence between Santa Teresa and Juárez is being replaced with a 30-ft wall.",
-      "source": "El Diario de Juárez, \"Cruzaban a migrantes en menos de un minuto\"",
-      "url": "https://diario.mx/juarez/2026/aug/08/cruzaban-a-migrantes-en-menos-de-un-minuto-1132219.html",
-      "rating": "B2",
-      "eisp": "OBSERVED",
-      "pin": {
-        "lat": 31.7797359,
-        "lng": -106.5835832,
-        "basis": "Road point for \"Carretera San Jerónimo-Anapra\" (OSM way 152735881, OpenStreetMap via Nominatim). Marks the named road, not a breach site.",
-        "url": "https://www.openstreetmap.org/way/152735881"
-      }
-    },
-    {
-      "id": "ACT-04",
-      "date": "2025-12-03",
-      "title": "Six bound over for kidnapping and murder; victim held on calle Jaiba, Puerto Anapra",
-      "category": "Violence",
-      "region": "Puerto Anapra / Lomas de Poleo (AREA-NM, Anapra)",
-      "es": "…el 13 de julio de 2025 levantaron a la víctima… y la llevaron a una casa de la calle Jaiba, en la colonia Puerto Anapra.",
-      "en": "…on 13 July 2025 they abducted the victim… and took them to a house on Jaiba street in the Puerto Anapra neighborhood.",
-      "text": "The body was left in Lomas de Poleo in July 2025; a judge bound six men over for trial.",
-      "source": "Norte Digital, \"Vinculan a proceso a seis presuntos responsables por secuestro y asesinato en Lomas de Poleo\"",
-      "url": "https://nortedigital.mx/vinculan-a-proceso-a-seis-presuntos-responsables-por-secuestro-y-asesinato-en-lomas-de-poleo/",
-      "rating": "B2",
-      "eisp": "OBSERVED",
-      "pin": {
-        "lat": 31.77444444,
-        "lng": -106.56,
-        "basis": "Puerto de Anapra settlement point (Wikidata Q4751586, P625). Calle Jaiba and Lomas de Poleo points NOT YET COLLECTED.",
-        "url": "https://www.wikidata.org/wiki/Q4751586"
-      }
-    },
     {
       "id": "ACT-05",
       "date": "2026-12-09",

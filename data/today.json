@@ -1,0 +1,380 @@
+{
+  "schema": 1,
+  "title": "Today's activity",
+  "dateMT": "2026-12-12",
+  "lastUpdated": "2026-12-12T15:52:35-07:00",
+  "focus": "El Paso–Ciudad Juárez, with notable items from other border corridors",
+  "headline": "Sat 12 Dec. Nine actionable items. Tap an item to see why it matters and its sources.",
+  "thinDay": false,
+  "thinNote": "",
+  "items": [
+    {
+      "id": "T-01",
+      "corridor": "EP-JZ",
+      "title": "Dec 9–11, Ciudad Juárez: federal human-smuggling case (paid \"VIP\" crossings up to US$18,000, tunnels under examination); hearing set for Dec 12, result not collected.",
+      "itemDate": "2026-12-09",
+      "eisp": "OBSERVED",
+      "admiralty": "B2",
+      "termIds": [
+        "lx-pase-vip",
+        "lx-por-cerros-muro-tunel"
+      ],
+      "sources": [
+        {
+          "name": "Puente Libre, \"Destapan red de tráfico de personas y corrupción en la frontera\"",
+          "url": "https://puentelibre.mx/local/ciudadjuarez-fgr-investigacion-trafico-de-personas-9-diciembre-2026/",
+          "date": "2026-12-09"
+        },
+        {
+          "name": "Juárez Diario, \"Bryan Briones queda en prisión preventiva…\"",
+          "url": "https://juarezdiario.com/articulo/bryan-briones-queda-en-prision-preventiva-fgr-indaga-cruces-vip-de-18-mil-dolares-en-juarez",
+          "date": "2026-12-09"
+        },
+        {
+          "name": "Circuito Frontera, \"Caso Bryan Briones: expolicía estatal declaró…\"",
+          "url": "https://circuitofrontera.com/2026/12/11/caso-bryan-briones-expolicia-estatal-declaro-que-le-ordenaron-escoltar-trafico-de-migrantes/",
+          "date": "2026-12-11"
+        }
+      ],
+      "why": "Listen for \"pase VIP\" and tunnel or hill-route crossing offers. Report any claim of official help (UNVERIFIED; no charge against an official reported)."
+    },
+    {
+      "id": "T-04",
+      "corridor": "EP-JZ",
+      "title": "Dec 11, El Paso / West Texas: 3 indicted over buying high-powered rifles for Mexico; two .50-caliber rifles were stopped southbound at the Ysleta port (secondary report of a USAO release).",
+      "itemDate": "2026-12-11",
+      "eisp": "OBSERVED",
+      "admiralty": "B2",
+      "termIds": [
+        "lx-cortas-largas-cuete"
+      ],
+      "sources": [
+        {
+          "name": "CBS Texas, \"3 indicted in alleged scheme to traffic high-powered rifles from West Texas to Mexico\"",
+          "url": "https://www.cbsnews.com/texas/news/west-texas-firearms-trafficking-mexico-federal-indictment-december-2026/",
+          "date": "2026-12-11"
+        }
+      ],
+      "why": "Listen for \"cortas / largas / cuete\" with vehicle or crossing talk. Report firearm-purchase or southbound-load references."
+    },
+    {
+      "id": "T-08",
+      "corridor": "EP-JZ",
+      "title": "Dec 10–11, Chihuahua / Ciudad Juárez: FGR Chihuahua posts: a woman bound over after detention with 5+ million pesos (place not stated); seven-year sentence in Juárez for a weapon and drug case.",
+      "itemDate": "2026-12-10",
+      "eisp": "OBSERVED",
+      "admiralty": "A2",
+      "termIds": [
+        "lx-mulas-de-dinero-transacciones-espejo"
+      ],
+      "sources": [
+        {
+          "name": "FGR Chihuahua (@FGR_Chih), post on the hearing for \"Mónica N\"",
+          "url": "https://x.com/FGR_Chih/status/2131222493629214838",
+          "date": "2026-12-11",
+          "note": "posted 03:00 UTC Dec 11 = Dec 10, 8:00 PM MT"
+        },
+        {
+          "name": "FGR Chihuahua (@FGR_Chih), post on the seven-year sentence in Ciudad Juárez",
+          "url": "https://x.com/FGR_Chih/status/2131184763935289656",
+          "date": "2026-12-11",
+          "note": "posted 00:30 UTC Dec 11 = Dec 10, 5:30 PM MT"
+        }
+      ],
+      "why": "Listen for \"mulas de dinero\", \"transacciones espejo\" and round-amount cash talk. Report bulk-cash references."
+    },
+    {
+      "id": "O-01",
+      "corridor": "OTHER",
+      "title": "Dec 11, Tijuana–Tecate road: seven detained, six handguns hidden with magnets near the chassis and bumper; alleged Arellano Félix financier (identity details from one weekly, ZETA).",
+      "itemDate": "2026-12-11",
+      "eisp": "OBSERVED",
+      "admiralty": "B3",
+      "termIds": [
+        "lx-cortas-largas-cuete",
+        "lx-clavo-clave"
+      ],
+      "sources": [
+        {
+          "name": "Gringo Gazette North, \"Alleged Cartel Financier Re-Arrested on Tijuana-Tecate Road\" (cites Semanario ZETA and police reports)",
+          "url": "https://ggnorth.com/2026/12/alleged-cartel-financier-re-arrested-on-tijuana-tecate-road/",
+          "date": "2026-12-12"
+        }
+      ],
+      "why": "Listen for \"clavo / clave\" and hidden-compartment wording tied to weapons loads. Treat identity details as single-source."
+    },
+    {
+      "id": "O-03",
+      "corridor": "OTHER",
+      "title": "Dec 11, Laredo area (I-35): 14 migrants from Ecuador, Guatemala and Mexico found in a tanker-truck sleeper cab; driver arrested (single local outlet).",
+      "itemDate": "2026-12-11",
+      "eisp": "OBSERVED",
+      "admiralty": "C3",
+      "termIds": [
+        "lx-coyote-pollero-guia"
+      ],
+      "sources": [
+        {
+          "name": "El Mañana de Nuevo Laredo, \"Rescatan a 14 migrantes de Ecuador, Guatemala y México en camión-pipa\"",
+          "url": "https://elmanana.com.mx/laredo-texas/2026/12/12/rescatan-a-14-migrantes-de-ecuador-guatemala-y-mexico-en-camion-pipa-186028.html",
+          "date": "2026-12-12"
+        }
+      ],
+      "why": "Listen for \"coyote / pollero / guía\" and truck-cab concealment wording. Report stash-house or driver-handoff references."
+    },
+    {
+      "id": "O-05",
+      "corridor": "OTHER",
+      "itemDate": "2026-12-05",
+      "eisp": "OBSERVED",
+      "admiralty": "B2",
+      "title": "Dec 5, San Diego–Tijuana border: federal officials say criminal groups increasingly use drones to watch agents during smuggling operations; 130 cartel-linked incursions so far this fiscal year.",
+      "why": "Counter-UAS: report any drone sighting or wording about watching agents (\"halconeo\", \"incursión\"). Drone lookouts can warn smugglers of patrols.",
+      "sources": [
+        {
+          "name": "San Diego Union-Tribune, \"Los cárteles utilizan cada vez más drones para vigilar a los agentes en la frontera entre San Diego y Tijuana\"",
+          "url": "https://www.sandiegouniontribune.com/2026/12/05/los-carteles-utilizan-cada-vez-mas-drones-para-vigilar-a-sus-agentes-en-la-frontera-entre-san-diego-y-tijuana/",
+          "date": "2026-12-05"
+        }
+      ],
+      "termIds": [
+        "lx-halconeo-drones",
+        "lx-narcodrones"
+      ]
+    },
+    {
+      "id": "O-06",
+      "corridor": "OTHER",
+      "itemDate": "2026-12-09",
+      "eisp": "OBSERVED",
+      "admiralty": "B2",
+      "title": "Dec 9, Guasave, Sinaloa: the Army seized 14 pickups with U.S. theft reports in two warehouses; four armored, two with metal mounts for heavy-caliber weapons.",
+      "why": "Listen for \"blindaje\", \"calibre 50\" and stolen-vehicle talk. Report armored or weapon-mounted vehicle references immediately.",
+      "sources": [
+        {
+          "name": "Luz Noticias, \"Aseguran 14 camionetas robadas en EU en Guasave; seis tenían blindaje y dos estructuras para Calibre 50\"",
+          "url": "https://www.luznoticias.mx/2026-12-11/policiaca/aseguran-14-camionetas-robadas-en-eu-en-guasave-seis-tenian-blindaje-y-dos-estructuras-para-calibre-50/318915",
+          "date": "2026-12-11"
+        },
+        {
+          "name": "La Razón de México, \"Aseguran flota de camionetas robadas en EU al cártel del Chapo Isidro\"",
+          "url": "https://www.razon.com.mx/mexico/2026/12/10/aseguran-flota-de-camionetas-robadas-en-eu-al-cartel-del-chapo-isidro/",
+          "date": "2026-12-11"
+        }
+      ],
+      "termIds": [
+        "lx-blindaje-artesanal",
+        "lx-aseguramiento-asegurar"
+      ]
+    },
+    {
+      "id": "O-07",
+      "corridor": "OTHER",
+      "itemDate": "2026-12-09",
+      "eisp": "OBSERVED",
+      "admiralty": "B3",
+      "title": "Dec 9, Culiacán, Sinaloa: armed civilians clashed with Army troops on patrol; four civilians detained (single local outlet quoting the state security secretary).",
+      "why": "Armed groups are confronting security forces. Report any wording about blockades, tire spikes or troop-movement alerts immediately.",
+      "sources": [
+        {
+          "name": "Los Noticieristas, \"Fueron 4 detenidos tras agresión a militares en Culiacán: SSPE\"",
+          "url": "https://losnoticieristas.com/policiaca/2026/12/10/fueron-4-detenidos-tras-agresion-a-militares-en-culiacan-sspe-165932.html",
+          "date": "2026-12-10"
+        }
+      ],
+      "termIds": [
+        "lx-repeler-agresion",
+        "lx-narcobloqueos-ponchallantas"
+      ]
+    },
+    {
+      "id": "O-08",
+      "corridor": "OTHER",
+      "itemDate": "2026-12-06",
+      "eisp": "OBSERVED",
+      "admiralty": "B2",
+      "title": "Dec 6, central Mexico (AP via LatinUS): a bomb dropped from a drone exploded near people gathered at a house; a priest blames La Nueva Familia Michoacana (allegation).",
+      "why": "Report any mention of drone-dropped or improvised explosives immediately.",
+      "sources": [
+        {
+          "name": "LatinUS (AP), \"Explosivos lanzados desde drones muestran la nueva modalidad de guerra entre cárteles en México\"",
+          "url": "https://latinus.us/mexico/2026/12/6/explosivos-lanzados-desde-drones-muestran-la-nueva-modalidad-de-guerra-entre-carteles-en-mexico-184465.html",
+          "date": "2026-12-06"
+        }
+      ],
+      "termIds": [
+        "lx-drones-explosivos",
+        "lx-aei-explosivos-artesanales"
+      ]
+    }
+  ],
+  "iw": [
+    {
+      "id": "IW-01",
+      "listen": "\"pase VIP\" and offers of a paid, preferential crossing priced in the thousands of dollars",
+      "indicates": "A facilitated crossing through a port of entry with help from officials.",
+      "likelihood": "roughly even chance",
+      "confidence": "Low",
+      "warrant": "One federal case reported by local press (T-01, B2); the term is rated C3 and the official-help part is UNVERIFIED.",
+      "termIds": [
+        "lx-pase-vip"
+      ],
+      "itemIds": [
+        "T-01"
+      ]
+    },
+    {
+      "id": "IW-02",
+      "listen": "\"por el túnel\", \"por los cerros\", \"por el muro\" in talk of a crossing",
+      "indicates": "An offer of a tunnel or hill-route crossing. Each phrase alone is everyday speech.",
+      "likelihood": "roughly even chance",
+      "confidence": "Low",
+      "warrant": "Only basis is T-01 (B2): investigators are examining clandestine tunnels. No tunnel or hill-route incident was reported in the last 7 days.",
+      "termIds": [
+        "lx-por-cerros-muro-tunel"
+      ],
+      "itemIds": [
+        "T-01"
+      ]
+    },
+    {
+      "id": "IW-03",
+      "listen": "\"casa de seguridad\", \"coyote / pollero / guía\", \"raiteros\"",
+      "indicates": "Organized smuggling logistics: stash houses, guides and pickup drivers.",
+      "likelihood": "likely",
+      "confidence": "Low",
+      "warrant": "Two reports from the last 7 days describe organized smuggling: T-01 (B2) and O-03 (C3, single outlet). Neither describes west-side fence or levee staging.",
+      "termIds": [
+        "lx-casa-de-seguridad",
+        "lx-coyote-pollero-guia",
+        "lx-raiteros"
+      ],
+      "itemIds": [
+        "T-01",
+        "O-03"
+      ]
+    },
+    {
+      "id": "IW-04",
+      "listen": "\"cortas\", \"largas\", \"cuete\" and \"clavo\" with vehicle or crossing talk",
+      "indicates": "Movement of handguns or rifles, or a hidden vehicle compartment, most likely southbound.",
+      "likelihood": "likely",
+      "confidence": "Low",
+      "warrant": "Both terms are rated C3 in the glossary. This week's events support the activity, not the wording: T-04 (B2) and O-01 (B3).",
+      "termIds": [
+        "lx-cortas-largas-cuete",
+        "lx-clavo-clave"
+      ],
+      "itemIds": [
+        "T-04",
+        "O-01"
+      ]
+    },
+    {
+      "id": "IW-05",
+      "listen": "\"mulas de dinero\", \"transacciones espejo\", round-amount cash talk",
+      "indicates": "Bulk-cash movement or mirror-transaction laundering.",
+      "likelihood": "likely",
+      "confidence": "Low",
+      "warrant": "The glossary rates the term B1 (reference); corridor use is NOT YET COLLECTED. This week's basis is T-08 (A2).",
+      "termIds": [
+        "lx-mulas-de-dinero-transacciones-espejo"
+      ],
+      "itemIds": [
+        "T-08"
+      ]
+    },
+    {
+      "id": "IW-06",
+      "listen": "\"dron\", \"halconeo\", \"incursión\", \"narcodron\" in talk of watching patrols",
+      "indicates": "Drones used to watch agents or patrols. Report immediately.",
+      "likelihood": "likely",
+      "confidence": "Moderate",
+      "warrant": "O-05 (B2): federal officials describe repeated cartel-linked drone incursions this fiscal year.",
+      "termIds": [
+        "lx-halconeo-drones",
+        "lx-narcodrones",
+        "lx-inhibidores-jammers"
+      ],
+      "itemIds": [
+        "O-05"
+      ]
+    },
+    {
+      "id": "IW-07",
+      "listen": "\"drones con explosivos\", \"drones armados\", \"AEI\", \"minas artesanales\"",
+      "indicates": "Armed or explosive-drone or improvised-device threats. Report immediately.",
+      "likelihood": "very unlikely",
+      "confidence": "Low",
+      "warrant": "O-08 (B2) is from central Mexico. No explosive-drone event was reported in the El Paso–Juárez corridor in the last 7 days.",
+      "termIds": [
+        "lx-drones-explosivos",
+        "lx-aei-explosivos-artesanales"
+      ],
+      "itemIds": [
+        "O-08"
+      ]
+    },
+    {
+      "id": "IW-08",
+      "listen": "\"narcobloqueos\", \"ponchallantas\", a halcón alert on troop movement (\"los verdes\", \"guachos\"), \"repeler agresión\"",
+      "indicates": "A blockade or attack on security forces being coordinated. Report immediately.",
+      "likelihood": "unlikely",
+      "confidence": "Low",
+      "warrant": "O-07 (B3, single outlet) shows a clash in Sinaloa. No such event was reported in the corridor in the last 7 days.",
+      "termIds": [
+        "lx-narcobloqueos-ponchallantas",
+        "lx-verdes-azules",
+        "lx-guacho",
+        "lx-halcon-halcones-exploradores-punteros",
+        "lx-repeler-agresion"
+      ],
+      "itemIds": [
+        "O-07"
+      ]
+    },
+    {
+      "id": "IW-09",
+      "listen": "\"blindaje\", \"calibre 50\", \"camionetas robadas\"",
+      "indicates": "Movement of armored or weapon-mounted vehicles. Report immediately.",
+      "likelihood": "unlikely",
+      "confidence": "Low",
+      "warrant": "O-06 (B2) is from Sinaloa. No such vehicle was reported in the corridor in the last 7 days.",
+      "termIds": [
+        "lx-blindaje-artesanal",
+        "lx-arsenal-armas-largas"
+      ],
+      "itemIds": [
+        "O-06"
+      ]
+    }
+  ],
+  "iwNote": "Likelihood is the chance that the indicated activity occurs in the corridor over the next 7 days (ATP 2-33.4 first-row scale). Confidence is separate. Each indicator rests on at least one item from the last 7 days. Terms are open-source leads, not confirmed codes; one word alone is not an indicator.",
+  "gaps": [
+    {
+      "text": "Outcome of today's federal hearing in the Juárez human-smuggling case.",
+      "owner": "FGR; Órgano de Administración Judicial (federal courts)"
+    },
+    {
+      "text": "CBP El Paso Field Office: no seizure release dated Dec 11–12 (newest local release found: Dec 10 holiday-travel advisory).",
+      "owner": "CBP El Paso Field Office public affairs"
+    },
+    {
+      "text": "FGR (gob.mx press page returned 404) and the Chihuahua state prosecutor's site (timed out): official releases were read only through FGR Chihuahua's X posts and press.",
+      "owner": "FGR; Fiscalía General del Estado de Chihuahua"
+    },
+    {
+      "text": "SSPC / Security Cabinet daily report for Dec 11: not published by the time of collection.",
+      "owner": "SSPC Gabinete de Seguridad"
+    },
+    {
+      "text": "Primary USAO Northern District of Texas release for the firearms indictment.",
+      "owner": "USAO N.D. Tex."
+    },
+    {
+      "text": "THIN DATA: GPS trackers or beacons on loads, radios and repeaters, scanners and drone cargo drops. No reporting dated Dec 5–12 was found; the lexicon holds sourced reference terms only.",
+      "owner": "Collection tasking: Mexican press, CBP, DEA public releases"
+    }
+  ],
+  "excluded": "Several search results carried a Dec 12 date but were older stories and were excluded. Search-engine dates alone were not trusted. General news (statistics, bridge waits, local crime tallies) was left out as not actionable."
+}

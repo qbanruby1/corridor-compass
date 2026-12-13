@@ -12,7 +12,8 @@ Corridor_Compass_Public.html  one single file with everything embedded: email it
 data/lexicon.json             lexicon terms (variants, dates, source dates)
 data/tcos.json                FTO / OFAC watch profiles
 data/geo.json                 map centre, reference points, public ports of entry, TFR note
-data/meta.json                edition, lastUpdated, changelog, and the brief text
+data/today.json               the daily "Today's activity" summary and I&W list (swap this file each day)
+data/meta.json                edition, lastUpdated and changelog
 data/reference.json           cross-border reporting items and QC checklists
 manifest.webmanifest          install ("Add to Home screen") support
 sw.js                         offline cache (registered only over http/https, never from a file)
@@ -58,7 +59,7 @@ Both hosts serve over HTTPS, which the service worker and install prompt require
 - Lexicon with category filters, search across terms, glosses, context, sources and variants, an epistemic tag and Admiralty grade on each card, the analytic guardrail, and a pronounce button (browser speech: prefers es-MX, then es-US, then any Spanish voice; hidden if the browser has no speech support).
 - Transcript scanner: paste text (it never leaves the device and is not stored), accent- and case-insensitive whole-word matching of terms and variants, highlights, hits by category, and co-occurrence flags for 2+ distinct terms within about 40 words or in the same paragraph. A hit is a lead, not proof.
 - What's New: entries added or updated in the last 7 or 30 days, the changelog, and stale sources.
-- TCO drawer with a live Federal Register refresh (OFAC, term "cartel"), map drawer (OpenStreetMap via Leaflet with an offline SVG fallback), brief drawer (copy and download).
+- TCO drawer with a live Federal Register refresh (OFAC, term "cartel"), map drawer (OpenStreetMap via Leaflet with an offline SVG fallback), Today drawer (daily summary and I&W; copy and download).
 - Day / Night / Auto display (Auto is day from 06:30 to 18:30 America/Denver). Your own terms are saved in this browser; export and import them as JSON.
 
 ## Privacy and network use
@@ -70,3 +71,8 @@ No analytics or cookies. The only network calls are the data files from this sit
 - Likelihood wording uses only: almost no chance, very unlikely, unlikely, roughly even chance, likely, very likely, almost certain. Confidence (high, moderate, low) is stated separately.
 - Map reference points are approximate area points from the original data, not survey data.
 - Source dates are derived from the dates inside each entry's source text (the newest one); the source text itself is unchanged.
+
+## 1.5.0 notes
+- Today's activity and I&W replace the Brief. Items and I&W collapse until tapped. Only items dated in the last 7 days are shown; older items drop off automatically.
+- LEXICON is its own tab again. Ten plain categories, each with an icon and a text label: Drug trafficking, Human smuggling, Money laundering, Messages & custody, Violence & roles, Weapons, Mexican military & police, Drones (Counter-UAS), Equipment & tracking, Force protection. Cards show the term and meaning; source, rating and notes open on a tap.
+- Icons are from Lucide (ISC License, https://github.com/lucide-icons/lucide) and are bundled inline in the app. No network request is needed for them.

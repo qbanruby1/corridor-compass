@@ -44,27 +44,6 @@
       "sourceDate": "2026-12-07"
     },
     {
-      "id": "REP-03",
-      "category": "JUÁREZ–EL PASO CORRIDOR",
-      "date": "26–29 NOV 2026",
-      "title": "Juárez Fracc. Abitalia Raid Seizes ~5M Pesos, Cocaine & Meth Attributed to La Línea",
-      "rating": "B2",
-      "confidence": "Moderate",
-      "observed": "On 26 Nov 2026, Mexican Army, Chihuahua FGE, and AEI personnel executed a search in fraccionamiento Abitalia, Ciudad Juárez, detaining Mónica R. A., 46, and seizing ~5.4–5.6 kg of suspected cocaine, 4.8 kg of suspected methamphetamine, 5,009,200 pesos, $3,174 USD, a vehicle, and a property. Defensa stated the detainee belonged to La Línea (Nuevo Cártel de Juárez).",
-      "judgment": "[INFERRED — Moderate confidence] Co-location of multi-kilogram cocaine/methamphetamine stocks with >5 million pesos in cash inside residential Juárez neighborhoods indicates active local plaza treasury and distribution staging across from El Paso.",
-      "source": "El Universal (27 Nov 2026); Norte Digital / Defensa (29 Nov 2026)",
-      "watchTerms": [
-        "cateo",
-        "numerario",
-        "Nuevo Cártel de Juárez",
-        "La Línea",
-        "FGR"
-      ],
-      "added": "2026-12-10",
-      "updated": "2026-12-10",
-      "sourceDate": "2026-11-29"
-    },
-    {
       "id": "REP-04",
       "category": "UAS & LOOKOUT SURVEILLANCE",
       "date": "16 OCT – 10 DEC 2026",
@@ -211,7 +190,6 @@
   "opPicture": {
     "asOf": "2026-12-12",
     "title": "Operational picture · local corridor (El Paso–Ciudad Juárez, west side emphasis)",
-    "bluf": "On the west side of the local corridor, smuggling crews use Puerto de Anapra, the San Jerónimo road fence line and the hills toward Cristo Rey, while fentanyl moves mainly through the land ports. La Línea remains the main plaza organization facing El Paso, contested by Sinaloa-aligned cells.",
     "actors": [
       {
         "name": "La Línea / Juárez Cartel (with Barrio Azteca)",
@@ -345,20 +323,7 @@
         ]
       }
     ],
-    "judgments": [
-      {
-        "text": "Smuggling crews keep using the Anapra hills and the San Jerónimo road toward Cristo Rey through 31 Mar 2027.",
-        "likelihood": "Likely (55–80%)",
-        "confidence": "Moderate",
-        "warrant": "Two El Diario de Juárez reports (Aug and Nov 2026, B2) describe the same terrain. Single outlet, no official route counts, and the new wall section could shift routes."
-      },
-      {
-        "text": "Fentanyl keeps moving mainly through the land ports rather than between them through 31 Mar 2027.",
-        "likelihood": "Very likely (80–95%)",
-        "confidence": "Moderate",
-        "warrant": "CBP El Paso FY2026 seizure reporting and the Oct 2026 CBP statement (A1). Seizures measure enforcement, not total flow."
-      }
-    ],
+    "judgments": [],
     "gaps": [
       {
         "text": "Crossing counts by route on the west side",
