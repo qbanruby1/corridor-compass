@@ -1,6 +1,6 @@
 /* Corridor Compass service worker: caches the app shell and data for offline use.
    Shell: cache-first. data/*.json: network-first with cache fallback. Cross-origin requests (map tiles, live feed) are not touched. */
-const VERSION = 'cc-public-1.5.0-411807ac';
+const VERSION = 'cc-public-1.5.0-1a049242';
 const PREFIX = VERSION.split('-').slice(0, 2).join('-') + '-';
 const SHELL = [
   './', 'index.html', 'manifest.webmanifest',
