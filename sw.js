@@ -2,7 +2,7 @@
    Caches ONLY the sign-in shell: page, config.js, auth.js, manifest, icons. Never caches lexicon, Today or any other content:
    content comes from Supabase (cross-origin, not touched here) after an approved sign-in and lives in memory only.
    Activating this worker deletes every older Corridor Compass cache, including old caches that held data files. */
-const VERSION = 'cc-public-2.0.0-a411d98b';
+const VERSION = 'cc-public-2.0.0-b73efbce';
 const SHELL = ['./', 'index.html', 'config.js', 'auth.js', 'manifest.webmanifest',
   'icons/icon.svg', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png'];
 

@@ -332,6 +332,7 @@
     });
   }
 
+  function mtTime(ts) { try { return new Date(ts).toLocaleString('en-US', { timeZone: 'America/Denver', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' }) + ' MT'; } catch (e) { return String(ts); } }
   var RATINGS = [['A1', 'OBSERVED'], ['A2', 'OBSERVED'], ['B2', 'OBSERVED'], ['B2', 'INFERRED'], ['C3', 'UNVERIFIED']];
   function openAdmin() {
     var w = modal('ccAdminModal', 'ADMIN // ACCOUNTS AND SUGGESTIONS', '<p>Loading…</p>');
@@ -345,14 +346,14 @@
       var pend = users.filter(function (u) { return u.status === 'pending'; });
       var others = users.filter(function (u) { return u.status !== 'pending' && u.id !== profile.id; });
       var userRow = function (u) {
-        return '<div class="cc-item"><div class="cc-item-h">' + esc(u.username) + ' <span class="cc-meta">' + esc(u.status.toUpperCase()) + (u.role === 'admin' ? ' · ADMIN' : '') + '</span></div><div class="cc-meta">' + esc(u.email) + ' · joined ' + esc(String(u.created_at).slice(0, 10)) + '</div><div class="cc-row">' +
+        return '<div class="cc-item"><div class="cc-item-h">' + esc(u.username) + ' <span class="cc-meta">' + esc(u.status.toUpperCase()) + (u.role === 'admin' ? ' · ADMIN' : '') + '</span></div><div class="cc-meta">' + esc(u.email) + ' · joined ' + esc(mtTime(u.created_at)) + '</div><div class="cc-row">' +
           (u.status !== 'approved' ? '<button type="button" class="small-action-btn solid" data-cc-user="' + esc(u.id) + '" data-st="approved">APPROVE</button>' : '') +
           (u.status !== 'disabled' ? '<button type="button" class="small-action-btn" data-cc-user="' + esc(u.id) + '" data-st="disabled">' + (u.status === 'pending' ? 'DENY' : 'DISABLE') + '</button>' : '') + '</div></div>';
       };
       var catOpts = TEAM.cats.map(function (c) { return '<option value="' + esc(c) + '">' + esc(c) + '</option>'; }).join('');
       var rateOpts = RATINGS.map(function (r, i) { return '<option value="' + r[0] + '|' + r[1] + '"' + (i === 4 ? ' selected' : '') + '>' + r[0] + ' · ' + r[1] + '</option>'; }).join('');
       var sugRow = function (s) {
-        var who = esc(nameOf[s.user_id] || 'member') + ' · ' + esc(String(s.created_at).slice(0, 16).replace('T', ' ')) + ' UTC';
+        var who = esc(nameOf[s.user_id] || 'member') + ' · ' + esc(mtTime(s.created_at));
         if (s.kind === 'improvement') return '<div class="cc-item"><div class="cc-item-h">' + ICON.lightbulb + ' IMPROVEMENT</div><p>' + esc(s.body) + '</p><div class="cc-meta">' + who + '</div><div class="cc-row">' +
           '<button type="button" class="small-action-btn solid" data-cc-sug="' + esc(s.id) + '" data-dec="approved">ACCEPT</button><button type="button" class="small-action-btn" data-cc-sug="' + esc(s.id) + '" data-dec="rejected">DECLINE</button></div></div>';
         return '<div class="cc-item" data-sid="' + esc(s.id) + '"><div class="cc-item-h">' + ICON.star + ' TERM: ' + esc(s.term) + '</div><p>' + esc(s.meaning) + '</p>' +
