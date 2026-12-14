@@ -1,7 +1,7 @@
 {
   "name": "Paso del Norte // Corridor Compass",
   "short_name": "Corridor Compass",
-  "description": "Open-source code-word lexicon, scanner, TCO watch and border-area map. UNCLASSIFIED // OSINT.",
+  "description": "Open-source corridor reference for approved team members. Sign in required. UNCLASSIFIED // OSINT.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
