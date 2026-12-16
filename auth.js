@@ -177,7 +177,7 @@
       (res[1] || []).forEach(function (r) { TEAM.favs[r.term_id] = true; });
       (res[2] || []).forEach(function (r) { TEAM.notes[r.term_id] = r.body; });
       TEAM.terms = (c.lexicon.terms || []); TEAM.cats = c.lexicon.categories || [];
-      window.__CC_DATA = { lexicon: c.lexicon, tcos: c.tcos, geo: c.geo, meta: c.meta, reference: c.reference, today: c.today };
+      window.__CC_DATA = { lexicon: c.lexicon, tcos: c.tcos, geo: c.geo, meta: c.meta, reference: c.reference, today: c.today, map: c.map || null };
       var gate = $('ccGate'); if (gate) gate.parentNode.removeChild(gate);
       document.body.insertAdjacentHTML('afterbegin', String(c.app_body));
       var s = document.createElement('script'); s.textContent = String(c.app_js); document.body.appendChild(s);

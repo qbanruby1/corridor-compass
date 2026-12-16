@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline' https://unpkg.com; style-src 'unsafe-inline' https://unpkg.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://unpkg.com; connect-src 'self' https://*.supabase.co https://www.federalregister.gov https://bwt.cbp.gov; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; frame-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline' https://unpkg.com; style-src 'unsafe-inline' https://unpkg.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://basemap.nationalmap.gov https://a.tile.opentopomap.org https://b.tile.opentopomap.org https://c.tile.opentopomap.org https://unpkg.com; connect-src 'self' https://*.supabase.co https://www.federalregister.gov https://bwt.cbp.gov; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; frame-src 'none'">
 <meta name="color-scheme" content="dark light">
 <meta name="theme-color" content="#070a0f">
 <meta name="description" content="Paso del Norte // Corridor Compass: open-source corridor reference for approved team members. Sign in required. UNCLASSIFIED // OSINT.">
@@ -1399,6 +1399,61 @@ body.lex-min.lex-hdr-open .lex-hdr-toggle { order: 9; }
 .lex-pin .search-row .search-field input { min-height: 40px; }
 .lex-pin .search-row .small-action-btn { min-height: 40px; }
 .lex-tools-panel { padding: 8px 0 0; background: transparent; border-bottom: 0; margin-top: 10px; }
+
+    /* V22 styles */
+    .bm-ctl { position: relative; }
+    .bm-btn { display: inline-flex; align-items: center; gap: 6px; min-height: 40px; padding: 0 10px; border-radius: 10px; border: 1px solid var(--border-subtle, rgba(127,127,127,.45)); background: var(--bg-surface, #111827); color: var(--text-primary, #e5e7eb); font-family: var(--font-mono); font-size: 11px; font-weight: 700; cursor: pointer; box-shadow: 0 1px 4px rgba(0,0,0,.35); }
+    .bm-menu { position: absolute; right: 0; top: 46px; display: flex; flex-direction: column; gap: 4px; padding: 6px; border-radius: 10px; background: var(--bg-surface, #111827); border: 1px solid var(--border-subtle, rgba(127,127,127,.45)); box-shadow: 0 4px 12px rgba(0,0,0,.4); }
+    .bm-menu.hidden { display: none; }
+    .bm-popup-open .bm-ctl { visibility: hidden; }
+    .bm-opt { min-height: 40px; min-width: 120px; text-align: left; padding: 0 10px; border-radius: 8px; border: 1px solid transparent; background: transparent; color: var(--text-primary, #e5e7eb); font-family: var(--font-mono); font-size: 11px; font-weight: 700; cursor: pointer; }
+    .bm-opt.active { border-color: var(--accent-cyan, #38bdf8); color: var(--accent-cyan-text, #38bdf8); }
+    html[data-theme="night"] .bm-satellite .leaflet-tile-pane, html[data-theme="night"] .bm-terrain .leaflet-tile-pane { filter: brightness(80%) contrast(95%); }
+    .lex-tools { display: inline-flex; flex-wrap: wrap; gap: 6px; margin-left: 4px; vertical-align: middle; }
+    .small-action-btn.tool-on { border-color: var(--accent-cyan, #38bdf8); color: var(--accent-cyan-text, #38bdf8); }
+    .lex-cite { margin-top: 8px; }
+    .dock-btn { position: relative; }
+    .nv-badge { position: absolute; top: 2px; right: 6px; min-width: 18px; height: 18px; padding: 0 5px; border-radius: 9px; background: #D4AF37; color: #0b1220; font-family: var(--font-mono); font-size: 10px; font-weight: 800; line-height: 18px; text-align: center; pointer-events: none; }
+    .data-pill.sync-off { border-color: #f59e0b; color: #f59e0b; }
+    .sm-key summary { cursor: pointer; font-family: var(--font-mono); font-size: 11px; padding: 10px 0; min-height: 44px; }
+    .sm-key dl { display: grid; grid-template-columns: max-content 1fr; gap: 4px 10px; margin: 0 0 6px; font-size: 12px; }
+    .sm-key dt { font-family: var(--font-mono); font-weight: 700; }
+    .sm-key dd { margin: 0; color: var(--text-secondary); }
+    .sm-rel { min-height: 40px; }
+    /* SITMAP styles */
+    .sit-panel { display: flex; flex-direction: column; gap: 8px; }
+    .sm-head { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+    .sm-bar { padding: 2px 0; flex-wrap: wrap; overflow: visible; }
+    .sm-chip, .sm-win { min-height: 40px; }
+    .sm-chip .sm-ico { color: var(--smc); flex: 0 0 auto; }
+    .sm-chip.active { border-color: var(--smc); box-shadow: inset 0 -2px 0 var(--smc); }
+    .sm-chip:not(.active) { opacity: 0.55; }
+    .sm-chip:not(.active) .sm-n { text-decoration: line-through; }
+    .sm-n { font-family: var(--font-mono); font-size: 10px; opacity: 0.8; }
+    .sm-frame { height: min(58vh, 520px); min-height: 300px; width: 100%; }
+    .sm-legend { margin-top: 2px; }
+    .sm-list { display: flex; flex-direction: column; gap: 6px; }
+    .sm-item { display: flex; gap: 10px; align-items: flex-start; text-align: left; width: 100%; min-height: 48px; padding: 8px 10px; border-radius: 10px; border: 1px solid var(--border-subtle, rgba(127,127,127,.35)); background: transparent; color: inherit; cursor: pointer; }
+    .sm-item-ico { flex: 0 0 auto; margin-top: 2px; }
+    .sm-item-txt { display: flex; flex-direction: column; gap: 2px; }
+    .sm-item-title { font-size: 13px; font-weight: 600; line-height: 1.3; }
+    .sm-item-meta { font-family: var(--font-mono); font-size: 10.5px; color: var(--text-secondary); }
+    .sm-unplotted summary { cursor: pointer; font-family: var(--font-mono); font-size: 11px; padding: 10px 0; min-height: 44px; }
+    .sm-un { padding: 6px 0; border-top: 1px solid var(--border-subtle, rgba(127,127,127,.25)); }
+    .sm-popup .leaflet-popup-content-wrapper, .sm-popup .leaflet-popup-tip { background: var(--bg-surface, var(--bg-card, #111827)); color: var(--text-primary, #e5e7eb); }
+    .sm-popup .leaflet-popup-content a { color: var(--accent-cyan-text, #38bdf8); }
+    #sitMap .leaflet-top.leaflet-left { top: auto; bottom: 0; }
+    #sitMap .leaflet-control-zoom { margin-bottom: 22px; }
+    .sm-popup .leaflet-popup-content { margin: 10px 12px; max-height: 46vh; overflow: auto; }
+    .sm-pop { font-size: 12.5px; line-height: 1.35; }
+    .sm-pop-cat { font-family: var(--font-mono); font-size: 10.5px; font-weight: 800; display: flex; gap: 5px; align-items: center; }
+    .sm-pop-title { font-weight: 700; margin: 4px 0; }
+    .sm-pop-what { margin-bottom: 6px; }
+    .sm-pop-dl { display: grid; grid-template-columns: max-content 1fr; gap: 3px 8px; margin: 0; }
+    .sm-pop-dl dt { font-family: var(--font-mono); font-size: 10px; color: var(--text-secondary); text-transform: uppercase; padding-top: 2px; }
+    .sm-pop-dl dd { margin: 0; }
+    .sm-pop-note { margin-top: 6px; font-size: 11.5px; color: var(--text-secondary); }
+    .leaflet-container a.leaflet-popup-close-button { width: 32px; height: 32px; font-size: 22px; }
 
     /* ---- sign-in edition (gate + team features) ---- */
     .cc-gate { min-height: 100dvh; display: flex; justify-content: center; padding: 24px 14px calc(24px + env(safe-area-inset-bottom, 0px)); background: var(--bg-canvas); color: var(--text-primary); }
