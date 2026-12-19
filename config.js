@@ -1,4 +1,4 @@
-// Corridor Compass sign-in settings. This is the ONE place to put the Supabase project values.
+// Solstice sign-in settings. This is the ONE place to put the Supabase project values.
 // Both values are public by design: the anon key can only do what row-level security allows.
 // Never put a secret (server) key here (it stays on the box in ~/.config/corridor-compass/supabase_service_key).
 window.CC_CONFIG = {

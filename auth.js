@@ -1,4 +1,4 @@
-/* Corridor Compass sign-in edition: auth gate + team features.
+/* Solstice sign-in edition: auth gate + team features.
    Talks to Supabase Auth (email + password) and the Supabase REST API with the public anon key from config.js.
    Content (the app, lexicon, Today, etc.) is fetched only after an approved sign-in; row-level security enforces it server-side.
    Nothing here stores location. Session tokens are kept in localStorage under "cc_auth_v1" and removed on sign-out.
@@ -301,19 +301,18 @@
     });
   }
 
-  var WELCOME = '<p><strong>Corridor Compass</strong> is a public, unclassified, open-source reference for the El Paso–Juárez corridor, built by Emi Rubio on her own time. It is a reference tool, not an official system.</p>' +
+  var WELCOME = '<p><strong>Solstice</strong> is a private, unclassified, open-source reference built by Emi Rubio on her own time. It is a reference tool, not an official system.</p>' +
     '<h3>THE TABS</h3><ul>' +
-    '<li><strong>Lexicon:</strong> cartel and smuggler code words plus Mexican military and police terms, sorted into category buttons. Tap a category to list its words. Tap a word for its meaning, who uses it, its source and rating. STAR and NOTE save to your account only.</li>' +
-    '<li><strong>Today:</strong> the last 7 days of activity that matters for the corridor, each with why it matters, plus the listen-for list (I&amp;W).</li>' +
-    '<li><strong>Map, Ports and TCOs:</strong> public reference points, ports of entry with public wait times, and the criminal groups active around the corridor.</li>' +
+    '<li><strong>Lexicon:</strong> sourced terms and code words, sorted into category buttons. Tap a category to list its words. Tap a word for its meaning, who uses it, its source and rating. STAR and NOTE save to your account only.</li>' +
+    '<li><strong>Today:</strong> the last 7 days of relevant activity, each with why it matters, plus the listen-for list (I&amp;W).</li>' +
+    '<li><strong>Map, Ports and Groups:</strong> public reference points, crossings with public wait times, and the groups active in the area.</li>' +
     '<li><strong>Scanner:</strong> paste text and it flags known code words. The text stays on your device and is not saved.</li>' +
-    '<li><strong>Handbook:</strong> quick reference for transcription, dialects, the TCO primer and quality checks.</li>' +
-    '<li><strong>Reporting:</strong> dated, sourced cross-border reporting items.</li>' +
+    '<li><strong>Reporting:</strong> dated, sourced reporting items.</li>' +
     '<li><strong>Suggest (in MORE):</strong> send a term from public material or an idea for the app. The admin approves it before anyone else sees it.</li></ul>' +
     '<h3>NEAR ME</h3><ul>' +
     '<li>Off until you tap TURN ON NEAR ME and allow location on your phone.</li>' +
     '<li>Once on, it ranks words, groups, reporting and reference points by how close they are to you, and updates as you move.</li>' +
-    '<li>A "Current area" label near the top shows the closest public reference point, such as a port of entry.</li>' +
+    '<li>A "Current area" label near the top shows the closest public reference point.</li>' +
     '<li>Your position is never sent or saved. It lives only in the open app and is cleared when you tap TURN OFF or close the app.</li>' +
     '<li>The map does not re-center on you, so opening the map does not show where you are.</li></ul>' +
     '<h3>OPSEC AND SECURITY</h3><ul>' +

@@ -5,12 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline' https://unpkg.com; style-src 'unsafe-inline' https://unpkg.com; img-src 'self' data: blob: https://tile.openstreetmap.org https://basemap.nationalmap.gov https://server.arcgisonline.com https://a.tile.opentopomap.org https://b.tile.opentopomap.org https://c.tile.opentopomap.org https://unpkg.com; connect-src 'self' https://*.supabase.co https://www.federalregister.gov https://bwt.cbp.gov; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; frame-src 'none'">
 <meta name="color-scheme" content="dark light">
-<meta name="theme-color" content="#070a0f">
-<meta name="description" content="Paso del Norte // Corridor Compass: open-source corridor reference for approved team members. Sign in required. UNCLASSIFIED // OSINT.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='104' fill='%230b1220'/%3E%3Ccircle cx='256' cy='256' r='176.0' fill='none' stroke='%2338bdf8' stroke-width='16.0'/%3E%3Cline x1='256.0' y1='62.0' x2='256.0' y2='100.0' stroke='%2338bdf8' stroke-width='14.0' stroke-linecap='round'/%3E%3Cline x1='256.0' y1='412.0' x2='256.0' y2='450.0' stroke='%2338bdf8' stroke-width='14.0' stroke-linecap='round'/%3E%3Cline x1='62.0' y1='256.0' x2='100.0' y2='256.0' stroke='%2338bdf8' stroke-width='14.0' stroke-linecap='round'/%3E%3Cline x1='412.0' y1='256.0' x2='450.0' y2='256.0' stroke='%2338bdf8' stroke-width='14.0' stroke-linecap='round'/%3E%3Cpolygon points='256.0,92.0 292.0,256.0 220.0,256.0' fill='%23f59e0b'/%3E%3Cpolygon points='256.0,420.0 292.0,256.0 220.0,256.0' fill='%23e6edf3'/%3E%3Ccircle cx='256' cy='256' r='16.0' fill='%230b1220'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#070B12">
+<meta name="description" content="Solstice. Sign in required.">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="apple-touch-icon" href="icons/icon-192.png">
-<title>PASO DEL NORTE // CORRIDOR COMPASS — UNCLASSIFIED // OSINT</title>
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<meta name="apple-mobile-web-app-title" content="Solstice">
+<meta name="application-name" content="Solstice">
+<title>Solstice</title>
 <style>
     
     :root,
@@ -300,7 +303,7 @@
       color: var(--accent-cyan-text);
     }
 
-    .hdr-drop-btn.tco-btn.open {
+    .hdr-drop-btn.grp-btn.open {
       background: var(--accent-amber-dim);
       border-color: var(--accent-amber);
       color: var(--accent-amber-text);
@@ -405,17 +408,17 @@
     .small-action-btn:active { transform: scale(0.96); }
 
     
-    .tco-grid {
+    .grp-grid {
       display: grid;
       grid-template-columns: 1fr;
       gap: 10px;
     }
 
     @media (min-width: 720px) {
-      .tco-grid { grid-template-columns: repeat(2, 1fr); }
+      .grp-grid { grid-template-columns: repeat(2, 1fr); }
     }
 
-    .tco-card {
+    .grp-card {
       background: var(--bg-input);
       border: 1px solid var(--border-subtle);
       border-radius: 14px;
@@ -425,7 +428,7 @@
       gap: 7px;
     }
 
-    .tco-card.highlight-new {
+    .grp-card.highlight-new {
       border-color: var(--accent-amber);
     }
 
@@ -1171,10 +1174,10 @@
     .drawer-scroll, .scroll-body, .rail-scroll, .pin-list { overscroll-behavior: contain; -webkit-overflow-scrolling: touch; }
 
     
-    .tco-name { margin: 2px 0; font-size: 14.5px; font-weight: 700; color: var(--text-primary); }
-    .tco-corridor { font-family: var(--font-mono); font-size: 10.5px; color: var(--accent-cyan-text); }
-    .tco-summary { margin: 0; font-size: 12px; color: var(--text-secondary); line-height: 1.46; }
-    .tco-meta { font-family: var(--font-mono); font-size: 10px; color: var(--text-secondary); padding-top: 6px; border-top: 1px solid var(--border-subtle); }
+    .grp-name { margin: 2px 0; font-size: 14.5px; font-weight: 700; color: var(--text-primary); }
+    .grp-area { font-family: var(--font-mono); font-size: 10.5px; color: var(--accent-cyan-text); }
+    .grp-summary { margin: 0; font-size: 12px; color: var(--text-secondary); line-height: 1.46; }
+    .grp-meta { font-family: var(--font-mono); font-size: 10px; color: var(--text-secondary); padding-top: 6px; border-top: 1px solid var(--border-subtle); }
     .pin-coord { font-family: var(--font-mono); font-size: 10px; color: var(--text-secondary); }
     .pin-title { text-align: left; font-size: 13px; font-weight: 700; color: var(--text-primary); padding: 2px 0; min-height: 32px; }
     .pin-summary { font-size: 11.5px; color: var(--text-secondary); line-height: 1.4; }
@@ -1195,7 +1198,7 @@
     .feed-list { margin: 6px 0 0; padding-left: 18px; }
     .feed-list li { margin: 4px 0; }
     .feed-list a { color: var(--accent-cyan-text); }
-    #tcoFeedList:empty { display: none; }
+    #grpFeedList:empty { display: none; }
     .map-note { padding: 8px 12px; font-size: 11.5px; color: var(--text-secondary); border-top: 1px solid var(--border-subtle); }
     .map-foot { padding: 8px 12px; font-family: var(--font-mono); font-size: 10px; color: var(--text-secondary); border-top: 1px solid var(--border-subtle); }
     #leafletMap { background: var(--bg-canvas); z-index: 0; }
@@ -1246,7 +1249,7 @@
     @media (max-width: 420px) { .dock-btn span:last-child { font-size: 9px; } .data-bar { font-size: 9px; gap: 5px; } .data-pill { font-size: 8.5px; padding: 1px 5px; } }
 
     .entry-dates { font-family: var(--font-mono); font-size: 10px; color: var(--text-secondary); }
-    .lex-card .entry-dates, .tco-card .entry-dates, .rep-card .entry-dates { padding-top: 2px; }
+    .lex-card .entry-dates, .grp-card .entry-dates, .rep-card .entry-dates { padding-top: 2px; }
     .stale-pill { white-space: nowrap; }
     .variants { font-size: 11.5px; color: var(--text-secondary); display: flex; flex-wrap: wrap; gap: 5px; align-items: center; }
     .variants-label { font-family: var(--font-mono); font-size: 10px; font-weight: 800; color: var(--text-secondary); }
@@ -1495,14 +1498,20 @@ body.lex-min.lex-hdr-open .lex-hdr-toggle { order: 9; }
     details.cc-note { margin-top: 6px; }
 
 </style>
+<style id="solstice-gate">
+.cc-solstice-mark { width: 72px; height: 72px; border-radius: 16px; display: block; margin: 4px auto 8px; box-shadow: 0 0 18px rgba(0,229,255,.30), 0 0 28px rgba(255,46,147,.20); }
+#ccGate .cc-brand { text-align: center; }
+#ccGateTitle.cc-title { letter-spacing: .28em; text-indent: .28em; }
+</style>
 </head>
 <body>
 <div id="ccGate" class="cc-gate">
 <main class="cc-gate-col" aria-labelledby="ccGateTitle">
 <div class="cc-brand">
 <div class="cc-class">UNCLASSIFIED // OSINT</div>
-<h1 id="ccGateTitle" class="cc-title">PASO DEL NORTE // COMPASS</h1>
-<div class="cc-sub">OPEN-SOURCE CORRIDOR REFERENCE · APPROVED MEMBERS ONLY</div>
+<img class="cc-solstice-mark" src="data:image/png;base64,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" alt="" aria-hidden="true" width="72" height="72">
+<h1 id="ccGateTitle" class="cc-title">SOLSTICE</h1>
+<div class="cc-sub">PRIVATE ACCESS · SIGN IN</div>
 </div>
 <div id="ccMsg" class="cc-msg hidden" role="status" aria-live="polite"></div>
 
@@ -1571,7 +1580,7 @@ body.lex-min.lex-hdr-open .lex-hdr-toggle { order: 9; }
 </main>
 </div>
 <div id="ccTeam"></div>
-<noscript><p style="padding:16px;font-family:sans-serif">Corridor Compass needs JavaScript enabled to sign in.</p></noscript>
+<noscript><p style="padding:16px;font-family:sans-serif">Solstice needs JavaScript enabled to sign in.</p></noscript>
 <script src="config.js"></script>
 <script src="auth.js"></script>
 </body>

@@ -1,14 +1,20 @@
 {
-  "name": "Paso del Norte // Corridor Compass",
-  "short_name": "Corridor Compass",
-  "description": "Open-source corridor reference for approved team members. Sign in required. UNCLASSIFIED // OSINT.",
+  "name": "Solstice",
+  "short_name": "Solstice",
+  "description": "Solstice. Sign in required.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "any",
-  "background_color": "#070a0f",
-  "theme_color": "#070a0f",
+  "background_color": "#070B12",
+  "theme_color": "#070B12",
   "icons": [
+    {
+      "src": "icons/icon-180.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    },
     {
       "src": "icons/icon-192.png",
       "sizes": "192x192",
@@ -26,12 +32,6 @@
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"
-    },
-    {
-      "src": "icons/icon.svg",
-      "sizes": "any",
-      "type": "image/svg+xml",
-      "purpose": "any"
     }
   ]
 }
